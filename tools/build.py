@@ -251,10 +251,19 @@ def main():
                               'words': s['words'], 'quiz': len(s['quiz'])} for s in secs]
             if v['status'] == 'writing':
                 done = {c['num'] for c in v['chapters'] if c['kind'] == 'chapter'}
-                v['chapters'] += [{'num': c['num'], 'title': c['title'], 'teaser': c['teaser'], 'kind': 'chapter', 'planned': True}
-                                  for c in plan if c['num'] not in done]
                 rank = {'front': 0, 'prologue': 1, 'chapter': 2, 'interlude': 2, 'epilogue': 3, 'back': 4}
-                v['chapters'].sort(key=lambda c: (rank.get(c['kind'], 2), int(c['num']) if str(c['num']).isdigit() else 0))
+                # written sections keep their file order; an interlude sorts just after the chapter before it
+                last = 0.0
+                for c in v['chapters']:
+                    if c['kind'] == 'chapter' and str(c['num']).isdigit():
+                        last = float(c['num'])
+                    c['_k'] = last if c['kind'] == 'chapter' else last + 0.5
+                v['chapters'] += [{'num': c['num'], 'title': c['title'], 'teaser': c['teaser'], 'kind': 'chapter',
+                                   'planned': True, '_k': float(c['num'])}
+                                  for c in plan if c['num'] not in done]
+                v['chapters'].sort(key=lambda c: (rank.get(c['kind'], 2), c['_k']))
+                for c in v['chapters']:
+                    c.pop('_k', None)
             fn = f"data/vol{v['n']}.json"
             json.dump({'n': v['n'], 'title': v['title'], 'sections': secs},
                       open(os.path.join(ROOT, fn), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
