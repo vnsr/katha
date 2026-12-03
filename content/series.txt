@@ -1,0 +1,269 @@
+# The Sanatana Saga — series plan
+# Format: "=== vol N" starts a volume; "key: value" lines; "ch: number | title | teaser" lines.
+# Volumes with status "ready" take their chapters from manuscript/volN/ instead of the ch: lines.
+
+series: The Sanatana Saga
+series_tag: The stories of the Hindu gods, told in the order of time
+series_intro: Ten volumes, one unbroken thread. We begin before time itself, in a dark ocean where a god sleeps on a serpent, and we end on the first morning of the age we live in now. In between: the churning of the ocean, Shiva and Sati, the nine nights of the Mother, Ganesha and his broken tusk, Vishnu's descents, Rama's exile, Hanuman's leap, Krishna's flute and the eighteen days of Kurukshetra. Every story is retold from the Vedas, the epics and the Puranas, and every chapter shows where the story still lives today.
+
+=== vol 1
+title: The Churning
+subtitle: Creation, Time and the Ocean of Milk
+era: Before time to the early Satya Yuga
+motif: churn
+c1: #12355b
+c2: #071628
+status: ready
+print_pages: 273
+tagline: Before the first dawn, a god slept on a serpent. Then the universe woke up hungry.
+synopsis: A lotus rises from a sleeping god and a creator opens his eyes with no idea who he is. Two demons are born from a god's ear. A pillar of fire with no top and no bottom humbles Brahma and Vishnu. The moon is cursed, the gods lose their luck, and the oldest family feud in the universe ends in the greatest group project ever attempted: churning an ocean of milk with a mountain and a serpent. Out come poison, a goddess, a doctor, a horse, a moon, a pot of immortality and a war. And at the end of the age, a tiny fish asks a king for protection and tows his ship through the flood that begins our own age.
+
+=== vol 2
+title: The Lord of Kailash
+subtitle: Shiva, Sati, Parvati and the Dance That Holds the World
+era: Satya Yuga
+motif: trident
+c1: #3a3f58
+c2: #15172a
+status: writing
+tagline: The gods built a world of rules. Then the outsider on the mountain married the daughter of the man who made them.
+synopsis: Who is the ash-smeared yogi the proper gods do not invite to dinner? Sati defies her father to marry him, and her father's sacrifice becomes a funeral pyre. Grief turns Shiva into a storm, and the pieces of Sati become India's holiest shrines. Then a mountain princess called Parvati sets out to win back the god who has forgotten how to love, even if it costs her everything.
+ch: 1 | The Outsider | The wild god of the Vedas, the howler at the edge of the sacrifice.
+ch: 2 | The Daughter of the Proud King | Sati chooses the one man her father despises.
+ch: 3 | The Insult | Shiva does not stand up when Daksha enters. A curse follows.
+ch: 4 | The Sacrifice Without Shiva | Sati walks uninvited into her father's fire.
+ch: 5 | Virabhadra | A single lock of hair hits the ground and becomes an army.
+ch: 6 | The Dance of Grief | Shiva carries Sati across the sky; her body becomes the Shakti Peethas.
+ch: 7 | Daughter of the Mountain | A demon wins a boon only a son of Shiva can break.
+ch: 8 | Ashes of Desire | Kamadeva aims his flower arrow at a meditating god.
+ch: 9 | Aparna | Parvati's penance goes further than any sage dared.
+ch: 10 | The Strangest Wedding Procession | Ghosts, ganas and a groom wearing snakes arrive at the palace.
+ch: 11 | Half Woman, Half Man | Ardhanarishvara, and the devotee who wanted only half his god.
+ch: 12 | The Forest of Proud Sages | A naked beggar humbles the rishis; the dance of Nataraja begins.
+ch: 13 | Three Flying Cities | One arrow, one moment, three cities aligned.
+ch: 14 | The Boy Who Defeated Death | Markandeya clings to the lingam as Yama's noose falls.
+ch: 15 | The City Shiva Never Leaves | Kashi, Avimukta, where Kala Bhairava keeps watch.
+ch: 16 | Twelve Pillars of Light | The Jyotirlingas and the hunter who offered his own eyes.
+
+=== vol 3
+title: The Mother of All
+subtitle: Amba, Durga, Kali and the Thousand Faces of Shakti
+era: Satya Yuga, told across many ages
+motif: lamp
+c1: #7a1c1c
+c2: #2e0a0a
+status: planned
+tagline: The gods had weapons. They did not have her.
+synopsis: When a buffalo demon who can be killed by no man and no god takes heaven, the fury of all the gods pours into one blazing form: Durga, riding a lion, ten arms, ten weapons. Nine nights of battle become Navratri. Then come Kali, who drinks a demon's blood before it can multiply, the ten Great Wisdoms, Lakshmi and Saraswati, Annapurna who feeds even Shiva, the warrior queen of Madurai, and Amba of the Arasur hills, whose lamp-lit Garba circles still turn every autumn.
+ch: 1 | The King, the Merchant and the Sage | A deposed king asks why he still loves those who betrayed him.
+ch: 2 | The Buffalo Who Wanted Heaven | Mahishasura's boon, and the gods driven out.
+ch: 3 | Born of Fury | Every god gives a weapon; a goddess takes form.
+ch: 4 | Nine Nights | The battle with Mahishasura, origin of Navratri and Vijayadashami.
+ch: 5 | The Proposal | Shumbha wants to marry the goddess. She names one condition.
+ch: 6 | Kali Rises | From the Mother's frown steps Chamunda.
+ch: 7 | The Demon of a Thousand Drops | Raktabija, and why Kali's tongue is red.
+ch: 8 | Alone in the World | The final duel: "Who else is there besides me?"
+ch: 9 | Ten Great Wisdoms | Sati's ten forms, the Mahavidyas.
+ch: 10 | The Queen of the City of Jewels | Lalita Tripurasundari and the demon born from Kama's ashes.
+ch: 11 | The Lotus Goddess | Lakshmi, her eight forms, and why the lamps burn at Diwali.
+ch: 12 | The River of Words | Saraswati, speech, and the river that went underground.
+ch: 13 | Mother of Food | Annapurna fills Shiva's empty bowl in Kashi.
+ch: 14 | The Warrior Princess of Madurai | Meenakshi conquers the world and meets her match.
+ch: 15 | Mothers of the Hills | Vaishno Devi, Kamakhya, Jwalamukhi and Hinglaj.
+ch: 16 | Amba of the Arasur Hills | Ambaji, Pavagadh, the lamp in the pot, and the Garba.
+
+=== vol 4
+title: The Sons of Kailash
+subtitle: Ganesha, Kartikeya and the Children of the Gods
+era: Satya Yuga
+motif: om
+c1: #b5541c
+c2: #4a1d06
+status: planned
+tagline: One son was born of fire and six mothers. The other was made from turmeric by a lonely goddess.
+synopsis: The gods need a general, and only a son of Shiva can defeat the demon Taraka; Kartikeya is born to win that war. Meanwhile Parvati shapes a boy from turmeric paste to guard her door, and the son who will not let Shiva pass ends up with an elephant's head and the first place in every prayer. Races around the world, a cursed moon, a broken tusk that writes the Mahabharata, eight demons who are really eight vices, and the god who brought the festival onto the streets.
+ch: 1 | Six Mothers for One Child | Agni, Ganga, a reed forest and the Krittika stars.
+ch: 2 | The General of the Gods | Kartikeya's spear meets Tarakasura.
+ch: 3 | The Boy Made of Turmeric | Parvati makes a son to guard her door.
+ch: 4 | The Head of an Elephant | Shiva's trident, a mother's grief, a new head.
+ch: 5 | First Among Gods | Why every prayer begins with Ganesha.
+ch: 6 | The Race Around the World | One brother flies; the other walks around his parents.
+ch: 7 | The Moon Who Laughed | Why you should not look at the moon on Ganesh Chaturthi.
+ch: 8 | Kubera's Feast | The richest god cannot fill one small boy.
+ch: 9 | The Broken Tusk | Vyasa dictates; Ganesha writes the Mahabharata.
+ch: 10 | Eight Demons, Eight Vices | Ganesha's avatars against pride, anger, greed and lust.
+ch: 11 | The Stone That Would Not Move | Ravana, the atmalinga and the cowherd boy of Gokarna.
+ch: 12 | Valli of the Hills | Murugan woos a tribal girl in the millet fields.
+ch: 13 | Son of Two Fathers | Ayyappa, born of Shiva and Mohini, and the vow of Sabarimala.
+ch: 14 | Riddhi, Siddhi, Shubh and Labh | Ganesha's family and the goddess of contentment.
+ch: 15 | From Home Shrine to Street Festival | How Ganeshotsav became public in 1893.
+ch: 16 | Ganesha Around the World | From Japan to Indonesia, the elephant god travels.
+
+=== vol 5
+title: The Ten Descents
+subtitle: Vishnu's Avatars and the Kings of the Sun
+era: Satya Yuga to Treta Yuga
+motif: discus
+c1: #1f5f5b
+c2: #0a2321
+status: planned
+tagline: Two gatekeepers were cursed to be born as Vishnu's enemies. They chose to be born three times as his enemies rather than seven times as his friends.
+synopsis: Jaya and Vijaya's curse sets off a chain that runs through the whole saga. A boar dives to the bottom of the cosmic ocean, a lion-man bursts from a pillar at twilight, and a dwarf measures the universe in three steps. Prahlada, Dhruva, Gajendra and Ambarisha show what devotion can do. Then the line of the Sun: Harishchandra who would not lie, Trishanku hanging upside down in his private heaven, sixty thousand princes burned to ash, and Bhagiratha bringing the Ganga down from the sky. And far to the south, a ten-headed child is born.
+ch: 1 | The Cursed Gatekeepers | Jaya and Vijaya bar the door to the wrong visitors.
+ch: 2 | Twins of Twilight | Diti's untimely sons, and the earth drowned.
+ch: 3 | The Boar Who Lifted the World | Varaha's thousand-year duel with Hiranyaksha.
+ch: 4 | The Unkillable King | Hiranyakashipu's boon has no gaps. Or does it?
+ch: 5 | A Child Who Would Not Bow | Prahlada survives poison, elephants and cliffs.
+ch: 6 | The Bonfire of Holika | Why we light fires and throw colours.
+ch: 7 | Neither Man Nor Beast | Narasimha at twilight, on the threshold, on his lap.
+ch: 8 | The Pole Star | Dhruva's anger becomes the fixed point of the sky.
+ch: 9 | The Elephant and the Crocodile | Gajendra's last flower.
+ch: 10 | The King Who Fasted | Durvasa's anger meets the Sudarshana chakra.
+ch: 11 | Three Steps | Vamana and Bali, and the king who returns at Onam.
+ch: 12 | The Axe-Bearer | Parashurama's vow, and the land he took back from the sea.
+ch: 13 | The King Who Would Not Lie | Harishchandra loses everything but the truth.
+ch: 14 | A Heaven Built for One | Vishwamitra, Vasishtha and Trishanku.
+ch: 15 | Sixty Thousand Sons | King Sagara's horse and the sage Kapila.
+ch: 16 | The River from the Sky | Bhagiratha, Ganga and Shiva's matted locks.
+ch: 17 | Ten Heads | The birth, penance and boons of Ravana.
+
+=== vol 6
+title: The Exile
+subtitle: The Ramayana, Book One: Rama, Sita and the Road into the Forest
+era: Treta Yuga
+motif: bow
+c1: #2f5d2a
+c2: #0f230d
+status: planned
+tagline: A prince wakes up on his coronation day and walks into the forest instead, for fourteen years.
+synopsis: Dasharatha has everything but an heir; then he has four. Rama learns from Vishwamitra, frees a woman turned to stone and lifts a bow no king could string. A servant's whisper and two old promises turn the crowning into an exile, and Rama, Sita and Lakshmana walk into Dandaka forest. There they meet sages, demons, a lovestruck rakshasi, a golden deer and a vulture who gives his life. The book ends with the abduction, and with an old woman's berries.
+ch: 1 | The King Without an Heir | Dasharatha's sacrifice and the pot of sweet rice.
+ch: 2 | Four Princes | Childhood in Ayodhya; Vishwamitra comes to take Rama away.
+ch: 3 | The Forest of Tataka | The first battle and the secret mantras.
+ch: 4 | The Stone Woman | Ahalya waits for a footstep.
+ch: 5 | The Bow of Shiva | Sita's swayamvara and Parashurama's fury.
+ch: 6 | Two Boons | Manthara whispers; Kaikeyi remembers.
+ch: 7 | Fourteen Years | Ayodhya weeps; Urmila stays behind.
+ch: 8 | The Sandals on the Throne | Bharata refuses the crown.
+ch: 9 | Into Dandaka | Atri, Anasuya and Agastya's gifts.
+ch: 10 | Panchavati | A hut by the Godavari and a visitor called Surpanakha.
+ch: 11 | Fourteen Thousand | Khara and Dushana attack.
+ch: 12 | The Golden Deer | Maricha's last disguise.
+ch: 13 | The Line | Lakshmana's warning and a mendicant at the door.
+ch: 14 | Jatayu's Last Flight | An old vulture against the king of Lanka.
+ch: 15 | The Headless Giant | Kabandha points the way.
+ch: 16 | Berries Tasted First | Shabari's long wait ends.
+
+=== vol 7
+title: The Son of the Wind
+subtitle: The Ramayana, Book Two: Hanuman, the Bridge and the War for Lanka
+era: Treta Yuga
+motif: mace
+c1: #b23a12
+c2: #3d1205
+status: planned
+tagline: As a baby he tried to eat the sun. As a hero he forgot his own strength, until an old bear reminded him.
+synopsis: Hanuman, son of Anjana and the wind god, grows up mischievous, cursed to forget his powers until the moment the world needs them. He meets Rama in the forest of Kishkindha and becomes the bridge between a broken prince and a monkey kingdom. Then the leap across the ocean, Sita under the ashoka tree, Lanka in flames, a floating bridge, a sleeping giant, a mountain carried through the night and a ten-headed king who will not give in. And after victory, the hardest chapter of all.
+ch: 1 | The Monkey Who Swallowed the Sun | Hanuman's birth and his breakfast in the sky.
+ch: 2 | The Curse of Forgetting | Why the strongest being alive did not know it.
+ch: 3 | Kishkindha | Two archers in bark cloth, and a messenger in disguise.
+ch: 4 | The Brothers' War | Vali, Sugriva and the arrow from behind the tree.
+ch: 5 | The Search | Monkeys in every direction and a wingless vulture.
+ch: 6 | Remember Who You Are | Jambavan wakes Hanuman's power.
+ch: 7 | Mountains, Mothers and Monsters | Mainaka, Surasa and Simhika.
+ch: 8 | The Golden City | Lanka at night, and the guardian at the gate.
+ch: 9 | Under the Ashoka Tree | A ring, a jewel and a promise.
+ch: 10 | Lanka Burns | They set his tail on fire. That was a mistake.
+ch: 11 | The Brother Who Crossed Over | Vibhishana chooses dharma over blood.
+ch: 12 | Floating Stones | Ram Setu, and the squirrel's stripes.
+ch: 13 | The Sleeping Giant | Kumbhakarna wakes hungry.
+ch: 14 | The Conqueror of Indra | Indrajit's serpent arrows and Garuda's rescue.
+ch: 15 | Carrying a Mountain | Sanjeevani, before the sun rises.
+ch: 16 | Ten Heads Fall | Rama and Ravana, at last.
+ch: 17 | Fire and Homecoming | Agni, the flying chariot and the first Diwali.
+ch: 18 | The Unfinished Ending | Sita, Lava and Kusha, and the immortal who stays.
+
+=== vol 8
+title: The Flute and the Wheel
+subtitle: Krishna, from the Prison to Dwarka
+era: End of the Dvapara Yuga
+motif: flute
+c1: #1b3a6b
+c2: #07152b
+status: planned
+tagline: He was born in a prison at midnight and carried across a flooded river in a basket. The tyrant never saw him coming.
+synopsis: A voice from the sky tells Kamsa that his sister's eighth child will kill him, so he locks her away and murders six babies. The eighth is smuggled to a village of cowherds, where he steals butter, swallows forest fires, dances on a serpent's hoods and lifts a mountain like an umbrella. His flute empties every house in Vrindavan. Then the chariot comes to take him to Mathura, and the boy of the forest becomes a king, a strategist and the friend who never forgot a poor classmate.
+ch: 1 | The Voice in the Sky | Kamsa hears his death foretold at his sister's wedding.
+ch: 2 | Midnight in the Prison | Chains fall, gates open, the Yamuna parts.
+ch: 3 | Poison Milk | Putana, the cart demon and the whirlwind.
+ch: 4 | The Butter Thief | Yashoda looks into her son's mouth and sees the universe.
+ch: 5 | Tied to a Mortar | Damodara and the two cursed trees.
+ch: 6 | Serpent in the River | The dance on Kaliya's hoods.
+ch: 7 | The Day Brahma Stole the Calves | The creator tests the cowherd.
+ch: 8 | The Mountain Umbrella | Govardhan and Indra's last tantrum.
+ch: 9 | The Flute | The Rasa Lila and Radha.
+ch: 10 | The Chariot to Mathura | Akrura, the wrestlers and the end of Kamsa.
+ch: 11 | The Teacher's Son | Sandipani's ashram and a lifelong friendship.
+ch: 12 | The King Who Attacked Seventeen Times | Jarasandha, Kalayavana and the sleeping king.
+ch: 13 | A City in the Sea | The founding of Dwarka.
+ch: 14 | The Letter from Rukmini | A princess writes to the man she wants.
+ch: 15 | The Cursed Jewel | Syamantaka, and an old bear from the Ramayana.
+ch: 16 | The Demon of the Night of Lamps | Narakasura and the sixteen thousand captives.
+ch: 17 | A Handful of Beaten Rice | Sudama visits Dwarka.
+
+=== vol 9
+title: The House of Kuru
+subtitle: The Mahabharata, Book One: Vows, Curses and a Game of Dice
+era: Dvapara Yuga
+motif: dice
+c1: #5a2a6e
+c2: #1f0c27
+status: planned
+tagline: One terrible vow, one forgotten promise, one throw of the dice. That is how you start a war.
+synopsis: A king falls in love with a river, and his son gives up the throne and every hope of children so his father can marry again. That vow casts its shadow over three generations. Princesses are abducted, a sun-child is set adrift, a blind king and a pale king raise rival sons, a tribal archer gives his thumb, a house of lac burns and a princess with five husbands is dragged into a hall of men who say nothing. The dice decide everything.
+ch: 1 | The River Wife | Shantanu, Ganga and the seven drowned sons.
+ch: 2 | The Terrible Vow | Devavrata becomes Bhishma.
+ch: 3 | Amba's Revenge | A rejected princess vows to be reborn as Bhishma's death.
+ch: 4 | The Blind King, the Pale King and the Wise Servant | Vyasa's three sons.
+ch: 5 | Kunti's Secret | A sage's mantra, the sun god and a basket on the river.
+ch: 6 | The Curse of the Deer | Pandu's curse and the five sons of the gods.
+ch: 7 | Cousins | Bhima, Duryodhana and the poisoned sweets.
+ch: 8 | The Guru's Price | Drona, Ekalavya and a thumb.
+ch: 9 | The Tournament | Arjuna's arrow, Karna's challenge, a question of birth.
+ch: 10 | The House of Lac | A palace designed to burn.
+ch: 11 | Forest Brides | Hidimba, Ghatotkacha and the demon Baka.
+ch: 12 | The Fish in the Water | Draupadi's swayamvara.
+ch: 13 | Five Husbands | A mother's careless word.
+ch: 14 | The Palace of Illusions | Khandava burns; Maya builds; Duryodhana falls in the water.
+ch: 15 | The Emperor's Sacrifice | Jarasandha and Shishupala.
+ch: 16 | The Dice | Shakuni's loaded game.
+ch: 17 | The Endless Sari | Draupadi's question, and the vow of her unbound hair.
+
+=== vol 10
+title: Kurukshetra
+subtitle: The Mahabharata, Book Two: The Song of God, the Great War and the Dawn of Kali Yuga
+era: End of Dvapara Yuga, dawn of Kali Yuga
+motif: wheel
+c1: #6b4a12
+c2: #241805
+status: planned
+tagline: On the first morning of the war, the greatest archer alive put down his bow. What his charioteer told him next became the Bhagavad Gita.
+synopsis: Twelve years in the forest bring the Pandavas face to face with Shiva as a hunter, with Hanuman as an old monkey blocking the path, with a python who was once king of heaven, and with a lake that kills anyone who drinks without answering. Peace is offered and refused. On the field of Kurukshetra Krishna sings the Gita, and then eighteen days unmake a generation. The saga ends with a broken arrow in Krishna's heel, the sea swallowing Dwarka, a dog walking beside a king to heaven, and the first morning of our own age.
+ch: 1 | The Hunter on the Mountain | Arjuna fights Shiva disguised as a Kirata.
+ch: 2 | The Old Monkey on the Path | Bhima tries to lift Hanuman's tail.
+ch: 3 | The Python and the Lake | Nahusha's riddle and the Yaksha's questions.
+ch: 4 | Stories in the Forest | Savitri, Nala and Damayanti, told by Markandeya.
+ch: 5 | The Year in Disguise | A eunuch dance teacher, a cook and a queen's maid.
+ch: 6 | The Last Embassy | Krishna's peace mission and Karna's secret.
+ch: 7 | The Song of God | The Bhagavad Gita on the battlefield.
+ch: 8 | The Bed of Arrows | Bhishma falls but does not die.
+ch: 9 | The Wheel of Death | Abhimanyu enters the Chakravyuha.
+ch: 10 | Sunset | Jayadratha, Ghatotkacha and "Ashwatthama is dead".
+ch: 11 | The Chariot Wheel | Karna, Arjuna and the earth that held a wheel.
+ch: 12 | The Mace and the Thigh | Duryodhana's last stand.
+ch: 13 | The Night Raid | Ashwatthama's massacre and his endless curse.
+ch: 14 | A Mother's Curse | Gandhari, Krishna and Bhishma's last teachings.
+ch: 15 | The Arrow in the Heel | The fall of the Yadavas and the end of Krishna's life on earth.
+ch: 16 | The Road to Heaven | Five brothers, a wife and a dog.
+ch: 17 | The Age of Kali | Parikshit, the first day of Kali Yuga and the promise of Kalki.
+ch: 18 | Epilogue: The Storyteller Rises | The circle closes at Naimisha.
