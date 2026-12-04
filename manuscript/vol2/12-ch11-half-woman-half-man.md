@@ -95,7 +95,7 @@ Parvati did not run. She threw her arms around the lingam and held it against he
 
 When the water went down, the lingam was still there. And pressed into the sand, the story says, were the marks of her bangles and her breast, where she had held it.
 
-Shiva appeared beside her, smiling. The Tamil name for him at Kanchi means, roughly, *the Lord who melted in her embrace*. The temple there, Ekambareshvara, "the Lord of the single mango tree", still keeps an ancient mango tree in its courtyard. And the lingam in its sanctum is said to be made of earth.
+Shiva appeared beside her, smiling. The Tamil name for him at Kanchi means, roughly, *the Lord who melted in her embrace*. The temple there, Ekambareshvara, "the Lord of the single mango tree", still tends a sacred mango tree behind its sanctum, which people say is three and a half thousand years old. And the lingam in its sanctum is said to be made of earth.
 
 "Not yet," said Shiva. "Go south. To the red hill. I will meet you there."
 
