@@ -279,10 +279,14 @@ def epub():
             typ, title, inner = m.group(1), m.group(2).strip(), m.group(3).strip('\n')
             label = CALLOUT.get(typ, typ) + (f' · {title}' if title else '')
             return '\n'.join(['> **' + label + '**', '>'] + ['> ' + l if l.strip() else '>' for l in inner.split('\n')]) + '\n'
-        return re.sub(r'^:::(\w+)[ \t]*(.*)\n(.*?)^:::[ \t]*$', repl, text, flags=re.S | re.M)
+        return re.sub(r'^:::(\w+)[ \t]*([^\n]*)\n(.*?)^:::[ \t]*$', repl, text, flags=re.S | re.M)
     for s in vol['sections']:
         lbl = f'Chapter {s["num"]}: ' if s['kind'] == 'chapter' else (s['num'] + ': ' if s['kind'] in ('prologue', 'epilogue', 'interlude') else '')
-        lines += [f'# {lbl}{s["title"]}', '', f'*{s["era"]}*', '', callout_md(s['md']), '']
+        src_md = s['md'].split('\n')
+        for k in range(len(src_md) - 1):  # keep verse lines apart: hard line break inside a quoted block
+            if src_md[k].startswith('> ') and src_md[k + 1].startswith('> '):
+                src_md[k] += '\\'
+        lines += [f'# {lbl}{s["title"]}', '', f'*{s["era"]}*', '', callout_md('\n'.join(src_md)), '']
         if s['quiz']:
             lines += ['## Test yourself', '']
             for k, q in enumerate(s['quiz']):
@@ -300,7 +304,7 @@ def epub():
     cover = os.path.join(OUT, '_cover.png')
     if os.path.exists(cover): cmd.append(f'--epub-cover-image={cover}')
     subprocess.run(cmd, check=True)
-    os.remove(src); os.remove(css)
+    if not os.environ.get("KEEP_MD"): os.remove(src); os.remove(css)
     return dst
 
 async def cover_png():
