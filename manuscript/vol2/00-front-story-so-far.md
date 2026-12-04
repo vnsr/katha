@@ -42,5 +42,11 @@ This volume is the answer.
 - **Bhrigu**, the sage who takes Daksha's side.
 - **Kama**, the god of desire, with his bow of sugarcane and his arrows of flowers, and his wife **Rati**.
 - **Tarakasura**, a demon with a boon that only a son of Shiva can break.
+- **Bhringi**, a sage who wants to worship only half of his god.
+- **Patanjali** and **Vyaghrapada**, a serpent-sage and a tiger-footed sage who wait years to see a dance.
+- **Tarakaksha**, **Kamalaksha** and **Vidyunmali**, three demon brothers, and **Maya**, the architect who builds them three flying cities.
+- **Yama**, the god of death, with his buffalo and his noose.
 - **Markandeya**, a boy who is told he will die at sixteen.
+- **Divodasa**, a king who sends the gods away from Kashi.
 - **Kannappa**, a hunter who loves Shiva in his own rough way.
+- And, in an interlude out of time, **Ravana**, a ten-headed king who tries to move a mountain.

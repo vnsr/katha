@@ -31,6 +31,13 @@ def inline(s):
     s = re.sub(r'([ऀ-ॿ][ऀ-ॿ\s]*[ऀ-ॿ]|[ऀ-ॿ])', r'<span class="deva">\1</span>', s)
     return s
 
+_DROPCAP = re.compile(r'^(\s*<p>)((?:&quot;|&#34;|&#39;|&ldquo;|&lsquo;|&#8220;|&#8216;|["\'\u201c\u2018(])*)([A-Za-z0-9])')
+
+def dropcap(h):
+    """Wrap the first letter (and any opening quote) of the first paragraph in a span.
+    WeasyPrint does not shorten the first line for a floated ::first-letter, so the cap is a real element."""
+    return _DROPCAP.sub(lambda m: f'{m.group(1)}<span class="dropcap">{m.group(2)}{m.group(3)}</span>', h, count=1)
+
 def md(src):
     lines = (src or '').replace('\r', '').split('\n')
     out, para, lst, quote = [], [], None, []
@@ -144,7 +151,7 @@ def build_html():
         if s['kind'] in ('chapter', 'prologue', 'epilogue', 'interlude'):
             body.append(f'''<section class="opener" id="{s["id"]}"><div class="op-num">{esc(lbl)}</div><h1 class="op-title">{esc(s["title"])}</h1>
               <div class="op-era">{esc(s["era"])}</div><div class="op-orn">❖</div><div class="op-teaser">{esc(s["teaser"])}</div></section>''')
-            body.append(f'<section class="chapter" data-title="{esc(s["title"])}"><div class="prose">{md(s["md"])}</div>{quiz_html(s["quiz"])}</section>')
+            body.append(f'<section class="chapter" data-title="{esc(s["title"])}"><div class="prose">{dropcap(md(s["md"]))}</div>{quiz_html(s["quiz"])}</section>')
         else:
             body.append(f'<section class="plain" id="{s["id"]}" data-title="{esc(s["title"])}"><h1 class="plain-h">{esc(s["title"])}</h1><div class="plain-era">{esc(s["era"])}</div><div class="prose">{md(s["md"])}</div></section>')
     # glossary
@@ -170,7 +177,14 @@ def build_html():
         chs = ''.join(f'<li><b>{esc(c["title"])}</b>: {esc(c["teaser"])}</li>' for c in NEXT['chapters'])
         body.append(f'<section class="plain" id="next" data-title="Coming next"><h1 class="plain-h">Coming next</h1><div class="plain-era">Volume {WORDS[NEXT["n"]-1]}: {esc(NEXT["title"])}. {esc(NEXT["subtitle"])}</div><p class="tagline">{esc(NEXT["tagline"])}</p><div class="prose"><p>{esc(NEXT["synopsis"])}</p></div><ol class="nextch">{chs}</ol></section>')
     css = CSS.replace("/*FACES*/", font_faces()).replace("\"THE CHURNING\"", "\"" + V["title"].upper() + "\"") + cover_css
-    return f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>{esc(series["series"])} · Volume {N}: {esc(V["title"])}</title><style>{css}</style></head><body>{"".join(body)}</body></html>'
+    page = f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>{esc(series["series"])} · Volume {N}: {esc(V["title"])}</title><style>{css}</style></head><body>{"".join(body)}</body></html>'
+    try:  # typographer's quotes in the printed book; the source text keeps plain ASCII quotes
+        import smartypants
+        page = page.replace('&#x27;', "'").replace('&#39;', "'")
+        page = smartypants.smartypants(page, smartypants.Attr.q | smartypants.Attr.w | smartypants.Attr.u)
+    except ImportError:
+        pass
+    return page
 
 CSS = r'''/*FACES*/
 @page { size: 5.5in 8.5in; margin: 0.72in 0.62in 0.8in 0.62in;
@@ -218,7 +232,7 @@ section.plain { break-before: page; string-set: chap attr(data-title); }
 .plain-era { font-style: italic; text-align: center; color: #555; margin-bottom: 18pt; font-size: 10.5pt; }
 .prose p { margin: 0; text-indent: 1.2em; text-align: justify; orphans: 2; widows: 2; }
 .prose h3 + p, .prose h4 + p, .prose blockquote + p, .prose aside + p, .prose ul + p, .prose ol + p, .prose .scene + p, .prose > p:first-child { text-indent: 0; }
-section.chapter .prose > p:first-child::first-letter { float: left; font-size: 2.85em; line-height: .86; padding: .06em .07em 0 0; color: #7a2e12; font-weight: 700; }
+.dropcap { float: left; font-size: 3.1em; line-height: .8; padding: .08em .08em 0 0; color: #7a2e12; font-weight: 700; }
 section.chapter .prose > p:first-child { text-indent: 0; }
 .prose h3 { font-size: 12.5pt; text-align: center; margin: 16pt 0 6pt; font-weight: 700; break-after: avoid; }
 .prose h4 { font-size: 11.6pt; margin: 12pt 0 4pt; break-after: avoid; }

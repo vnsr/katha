@@ -50,7 +50,7 @@ symbols: Trishula (trident), damaru (drum), linga, rudraksha beads, crescent moo
 mantra: ॐ नमः शिवाय · Om Namah Shivaya
 festivals: Maha Shivaratri; Mondays of Shravan; Kartik Purnima
 temples: Kashi Vishwanath (Varanasi); Somnath (Gujarat); Kedarnath (Uttarakhand); Chidambaram Nataraja (Tamil Nadu); Pashupatinath (Kathmandu)
-stories: v1c03 | Born weeping from Brahma's anger; v1c04 | The Pillar Without End; v1c06 | The moon on his head; v1c12 | The Blue Throat; vol2 | The Lord of Kailash
+stories: v1c03 | Born weeping from Brahma's anger; v1c04 | The Pillar Without End; v1c06 | The moon on his head; v1c12 | The Blue Throat; v2c01 | The Outsider; v2c06 | The Dance of Grief; v2c11 | Half Woman, Half Man; v2c12 | The dance at Chidambaram; v2c14 | The Boy Who Defeated Death
 fact: Shiva means "auspicious". He is the only god who keeps the poison of the universe in his throat, neither swallowing it nor spitting it out.
 
 === deity saraswati
@@ -101,7 +101,7 @@ symbols: Lotus, mirror, trident; the red of the married woman
 mantra: ॐ उमायै नमः · Om Umayai Namah
 festivals: Navratri; Teej; Gauri Puja; Karva Chauth
 temples: Kamakhya (Assam); Meenakshi (Madurai); Annapurna (Varanasi)
-stories: vol2 | Ashes of Desire and Aparna; vol3 | The Mother of All; vol4 | The Boy Made of Turmeric
+stories: v2c07 | Daughter of the Mountain; v2c09 | Aparna; v2c11 | Gauri, and the left half of Shiva; v2c15 | Annapurna feeds Shiva in Kashi; vol3 | The Mother of All; vol4 | The Boy Made of Turmeric
 fact: Her name Aparna means "without even a leaf": during her penance for Shiva she stopped eating even fallen leaves.
 
 === deity durga
@@ -390,7 +390,7 @@ symbols: Pasha (noose), danda (staff)
 mantra: ॐ यमाय नमः · Om Yamaya Namah
 festivals: Yama Dwitiya (Bhai Dooj); a lamp for Yama on Dhanteras night
 temples: Dharmeshwar shrine in the Chaurasi temples of Bharmour (Himachal Pradesh), one of very few for Yama
-stories: vol2 | The Boy Who Defeated Death; vol10 | Savitri and Satyavan; roots-3 | Nachiketa meets Yama (Learn session)
+stories: v2c14 | The Boy Who Defeated Death; vol10 | Savitri and Satyavan; roots-3 | Nachiketa meets Yama (Learn session)
 fact: According to the Rig Veda, Yama was the first mortal to die, and so he found the path for everyone after him.
 
 === deity narada
@@ -458,7 +458,7 @@ symbols: Patience, devotion, attention
 mantra: ॐ नन्दिकेश्वराय नमः · Om Nandikeshvaraya Namah
 festivals: Maha Shivaratri; Pola (bull festival in Maharashtra)
 temples: The monolithic Nandi at Thanjavur and Lepakshi; Nandi Hills (Karnataka)
-stories: v2c03 | The Insult; v2c04 | Escorting Sati to the sacrifice
+stories: v2c03 | The Insult; v2c04 | Escorting Sati to the sacrifice; v2c08 | Silencing the forest; v2i1 | Cursing Ravana
 fact: Devotees whisper their wishes into Nandi's ear, trusting him to pass them on.
 
 ## avatars
@@ -485,13 +485,18 @@ Age of the first Manu | Sati and Daksha's sacrifice | Sati gives up her body; Sh
 Age of the first Manu | Dhruva becomes the pole star | A five-year-old's penance fixes a star in the sky. | vol5
 Satya Yuga | The children of Kashyapa | Devas, asuras, nagas and birds are born: one family, many feuds. | v1c07
 Satya Yuga | Varaha and Narasimha | Vishnu as boar and lion-man defeats the twin sons of Diti. | vol5
-Satya Yuga | Parvati and Shiva | Parvati's penance; Kama burned; the wedding; Kartikeya and Ganesha are born. | vol2
+Satya Yuga | Parvati and Shiva | Parvati's penance; Kama burned; the strangest wedding in creation. | v2c10
+Satya Yuga | Half woman, half man | Parvati becomes the left half of Shiva at the hill of fire, Arunachala. | v2c11
+Satya Yuga | The dance in the pine forest | Shiva humbles proud sages and dances the Ananda Tandava; the dance at Chidambaram begins. | v2c12
+After Taraka's fall | Tripura burns | One arrow, in one moment, destroys three flying cities. | v2c13
+A later age | Markandeya defeats Death | Shiva bursts from the lingam and kicks Yama to save a boy of sixteen. | v2c14
 Satya Yuga | The Devi's battles | Durga slays Mahishasura; Kali drinks Raktabija's blood. | vol3
 Age of the sixth Manu | The churning of the ocean | Gods and asuras churn the ocean of milk with Mount Mandara and Vasuki. | v1c11
 Age of the seventh Manu | The great flood | Matsya guides Manu's boat through the flood; our present age of Manu begins. | v1c17
 Treta Yuga | Vamana and Bali | Three steps cover the universe. | vol5
 Treta Yuga | Parashurama | The axe-bearer avatar sweeps the earth of tyrant kings. | vol5
 Treta Yuga | Ganga descends | Bhagiratha brings the river down; Shiva catches her in his hair. | vol5
+Treta Yuga | Ravana lifts Kailash | Shiva's big toe humbles the ten-headed king, who gets his name and his sword. | v2i1
 Treta Yuga | The Ramayana | Rama's exile, Sita's abduction, Hanuman's leap, the war for Lanka. | vol6
 Dvapara Yuga | Krishna | Born in a prison, raised in Vrindavan, king of Dwarka. | vol8
 Dvapara Yuga | The Mahabharata | Bhishma's vow, the game of dice, the Gita and eighteen days at Kurukshetra. | vol9
@@ -544,17 +549,17 @@ Early 12th century | Angkor Wat | King Suryavarman II builds the largest religio
 ## places
 # name | category | location | deity | note | ref
 Somnath | Jyotirlinga | Prabhas Patan, Gujarat | Shiva | The first Jyotirlinga, where the cursed Moon was healed. Rebuilt many times, most recently in 1951. | v1c06
-Mallikarjuna | Jyotirlinga | Srisailam, Andhra Pradesh | Shiva and Parvati | Where Shiva and Parvati came to be near Kartikeya after he left Kailash in hurt. | vol4
-Mahakaleshwar | Jyotirlinga | Ujjain, Madhya Pradesh | Shiva as Lord of Time | Famous for the dawn Bhasma Aarti, offered with sacred ash. | vol2
-Omkareshwar | Jyotirlinga | Mandhata island, Madhya Pradesh | Shiva | An island in the Narmada said to be shaped like the syllable Om. | vol2
-Kedarnath | Jyotirlinga | Rudraprayag, Uttarakhand | Shiva | Shiva hid as a bull from the Pandavas; here his hump remained. | vol10
-Bhimashankar | Jyotirlinga | Pune district, Maharashtra | Shiva | Shiva defeated the demon Bhima, son of Kumbhakarna; source of the Bhima river. | vol2
-Kashi Vishwanath | Jyotirlinga | Varanasi, Uttar Pradesh | Shiva as Lord of the Universe | Avimukta, the city Shiva never leaves. | vol2
-Trimbakeshwar | Jyotirlinga | Nashik, Maharashtra | Shiva | Near the source of the Godavari; the lingam has three faces for the Trimurti. | vol2
-Vaidyanath | Jyotirlinga | Deoghar, Jharkhand | Shiva the Physician | Linked to Ravana's devotion; Shiva as the healer. | vol2
-Nageshwar | Jyotirlinga | Near Dwarka, Gujarat | Shiva | Shiva freed his devotee Supriya from the demon Daruka. | vol2
-Rameswaram | Jyotirlinga · Char Dham | Ramanathapuram, Tamil Nadu | Shiva | Rama worshipped Shiva here; the temple has some of the longest corridors in India. | vol7
-Grishneshwar | Jyotirlinga | Near Ellora, Maharashtra | Shiva | Shiva restored the son of his devotee Ghushma. | vol2
+Mallikarjuna | Jyotirlinga | Srisailam, Andhra Pradesh | Shiva and Parvati | Where Shiva and Parvati came to be near Kartikeya after he left Kailash in hurt. | v2c16
+Mahakaleshwar | Jyotirlinga | Ujjain, Madhya Pradesh | Shiva as Lord of Time | Famous for the dawn Bhasma Aarti, offered with sacred ash. | v2c16
+Omkareshwar | Jyotirlinga | Mandhata island, Madhya Pradesh | Shiva | An island in the Narmada said to be shaped like the syllable Om. | v2c16
+Kedarnath | Jyotirlinga | Rudraprayag, Uttarakhand | Shiva | Shiva hid as a bull from the Pandavas; here his hump remained. | v2c16
+Bhimashankar | Jyotirlinga | Pune district, Maharashtra | Shiva | Shiva defeated the demon Bhima, son of Kumbhakarna; source of the Bhima river. | v2c16
+Kashi Vishwanath | Jyotirlinga | Varanasi, Uttar Pradesh | Shiva as Lord of the Universe | Avimukta, the city Shiva never leaves. | v2c15
+Trimbakeshwar | Jyotirlinga | Nashik, Maharashtra | Shiva | Near the source of the Godavari; the lingam has three faces for the Trimurti. | v2c16
+Vaidyanath | Jyotirlinga | Deoghar, Jharkhand | Shiva the Physician | Linked to Ravana's devotion; Shiva as the healer. | v2c16
+Nageshwar | Jyotirlinga | Near Dwarka, Gujarat | Shiva | Shiva freed his devotee Supriya from the demon Daruka. | v2c16
+Rameswaram | Jyotirlinga · Char Dham | Ramanathapuram, Tamil Nadu | Shiva | Rama worshipped Shiva here; the temple has some of the longest corridors in India. | v2c16
+Grishneshwar | Jyotirlinga | Near Ellora, Maharashtra | Shiva | Shiva restored the son of his devotee Ghushma. | v2c16
 Badrinath | Char Dham | Chamoli, Uttarakhand | Vishnu as Badrinarayan | Where Nara and Narayana performed penance; Lakshmi shaded Vishnu as a badri tree. | vol5
 Dwarka | Char Dham | Devbhumi Dwarka, Gujarat | Krishna as Dwarkadhish | Krishna's city on the sea; the temple flag is changed several times a day. | vol8
 Puri | Char Dham | Odisha | Jagannath | Home of the Rath Yatra, when the deities ride huge chariots through the street. | vol8
@@ -575,9 +580,9 @@ Tirumala Tirupati | Temple | Andhra Pradesh | Venkateswara | One of the most vis
 Ayodhya | Sacred city | Uttar Pradesh | Rama | Birthplace of Rama, on the Sarayu river. | vol6
 Mathura and Vrindavan | Sacred city | Uttar Pradesh | Krishna | Krishna's birthplace and the forest of his childhood. | vol8
 Pushkar | Temple | Ajmer, Rajasthan | Brahma | Home of one of the very few Brahma temples, beside a sacred lake. | v1c04
-Kailash–Mansarovar | Sacred mountain | Tibet | Shiva | The abode of Shiva; pilgrims walk around the mountain, never climb it. | vol2
-Pashupatinath | Temple | Kathmandu, Nepal | Shiva as Lord of Animals | Nepal's greatest Shiva temple, on the Bagmati river. | vol2
-Chidambaram | Temple | Tamil Nadu | Nataraja | Where Shiva performs his cosmic dance; the sanctum holds "space" itself. | vol2
+Kailash–Mansarovar | Sacred mountain | Tibet | Shiva | The abode of Shiva; pilgrims walk around the mountain, never climb it. | v2c11
+Pashupatinath | Temple | Kathmandu, Nepal | Shiva as Lord of Animals | Nepal's greatest Shiva temple, on the Bagmati river. | v2c01
+Chidambaram | Temple | Tamil Nadu | Nataraja | Where Shiva performs his cosmic dance; the sanctum holds "space" itself. | v2c12
 Sabarimala | Temple | Pathanamthitta, Kerala | Ayyappa | A forest pilgrimage undertaken after a 41-day vow. | vol4
 Palani | Temple | Tamil Nadu | Murugan | Where the young god settled after losing the race around the world. | vol4
 Gokarna | Temple | Karnataka | Shiva (Mahabaleshwar) | Where Ganesha tricked Ravana into setting down the atmalinga. | vol4
@@ -588,12 +593,18 @@ Konark | Temple | Odisha | Surya | The sun's chariot carved in stone, with twelv
 Angkor Wat | Temple | Siem Reap, Cambodia | Vishnu | The largest religious monument on earth, with a famous relief of the churning of the ocean. | v1c11
 Prambanan | Temple | Java, Indonesia | Shiva, Vishnu, Brahma | A 9th-century temple complex with Ramayana reliefs. | vol6
 Batu Caves | Temple | Selangor, Malaysia | Murugan | A giant golden statue at the foot of 272 steps; centre of Thaipusam. | vol4
+Tiruvannamalai | Temple · Fire lingam | Tamil Nadu | Shiva as Arunachaleshvara | The red hill said to be the pillar of fire; the Karthigai Deepam beacon is lit on its summit. | v2c11
+Kanchipuram Ekambareshvara | Temple · Earth lingam | Tamil Nadu | Shiva, Lord of the single mango tree | Where Parvati held a sand lingam through a flood. | v2c11
+Thirukkadaiyur | Temple | Mayiladuthurai, Tamil Nadu | Shiva as Amritaghateshvara | Markandeya held the lingam here as Yama's noose fell; famous for 60th and 80th birthday rites. | v2c14
+Srikalahasti | Temple · Air lingam | Tirupati district, Andhra Pradesh | Shiva as Kalahastishvara | Named for a spider, a serpent and an elephant; the hunter Kannappa gave his eye here. | v2c16
+Ellora Kailasa temple | Rock-cut temple | Chhatrapati Sambhajinagar district, Maharashtra | Shiva | A whole temple carved down into a hill in the 8th century; Ravana shakes Kailash on its wall. | v2i1
+Triyuginarayan | Temple | Rudraprayag, Uttarakhand | Vishnu; the wedding of Shiva and Parvati | A fire said to have burned since it witnessed Shiva and Parvati's wedding. | v2c10
 
 ## festivals
 # name | hindu month | approx | months | deity | story | how | ref
 Makar Sankranti · Uttarayan · Pongal | Paush–Magh (solar) | Around 14 January | 1 | Surya | The sun begins its northward journey; Bhishma waited on his bed of arrows for this day to die. | Kites over Gujarat, til-gud sweets, Pongal rice boiling over in Tamil Nadu, bonfires for Lohri. | vol10
 Vasant Panchami | Magha, bright 5th | January–February | 1,2 | Saraswati | The goddess of learning is honoured as spring begins. | Yellow clothes, books and instruments placed before Saraswati; children write their first letters. | vol3
-Maha Shivaratri | Magha or Phalguna, dark 14th | February–March | 2,3 | Shiva | The night the pillar of light appeared; also the night of Shiva and Parvati's wedding. | Fasting, night-long vigil, water and milk poured on the lingam. | v1c04
+Maha Shivaratri | Magha or Phalguna, dark 14th | February–March | 2,3 | Shiva | The night the pillar of light appeared; also the night of Shiva and Parvati's wedding. | Fasting, night-long vigil, water and milk poured on the lingam. | v2e0
 Holi | Phalguna full moon | March | 3 | Vishnu, Krishna | Holika burns while Prahlada survives; Krishna colours Radha's face. | Bonfires the night before, then colours, water and sweets. | vol5
 Ram Navami | Chaitra, bright 9th | March–April | 3,4 | Rama | Rama's birth at noon in Ayodhya. | Ramayana readings, processions; ends Chaitra Navratri. | vol6
 Hanuman Jayanti | Chaitra full moon (varies by region) | March–April | 3,4 | Hanuman | The birth of the son of the wind. | Hanuman Chalisa recitations, sindoor offerings, processions. | vol7
@@ -611,9 +622,12 @@ Dussehra · Vijayadashami | Ashvin, bright 10th | September–October | 9,10 | R
 Sharad Purnima | Ashvin full moon | October | 10 | Lakshmi, Krishna | The night of Krishna's Rasa dance; Lakshmi asks "who is awake?" | Rice pudding left in the moonlight; night vigils. | vol8
 Diwali | Ashvin or Kartik new moon | October–November | 10,11 | Lakshmi, Rama, Krishna | Dhanvantari rises from the ocean; Rama returns home; Krishna defeats Narakasura. | Five days of lamps, rangoli, sweets and new beginnings. | v1c13
 Chhath | Kartik, bright 6th | October–November | 10,11 | Surya, Chhathi Maiya | Thanks to the sun, as in the days of Karna and Draupadi. | Standing in rivers at sunset and sunrise, especially in Bihar. | v1c15
-Dev Deepawali | Kartik full moon | November | 11 | Shiva Tripurari | Shiva destroys the three flying cities. | The ghats of Varanasi lit with countless lamps. | vol2
+Dev Deepawali | Kartik full moon | November | 11 | Shiva Tripurari | Shiva destroys the three flying cities. | The ghats of Varanasi lit with countless lamps. | v2c13
 Gita Jayanti | Margashirsha, bright 11th | November–December | 11,12 | Krishna | The day Krishna spoke the Bhagavad Gita to Arjuna. | Gita recitations; celebrations at Kurukshetra. | vol10
 Vaikuntha Ekadashi | Margashirsha or Pausha, bright 11th | December–January | 12,1 | Vishnu | The gates of Vaikuntha are said to open. | Fasting, night vigil; devotees pass through the "northern gate" of Vishnu temples. | vol5
+Karthigai Deepam | Karttika full moon (Tamil Karthigai) | November–December | 11,12 | Shiva and Parvati | The pillar of fire; Parvati becomes Shiva's left half at Arunachala. | A beacon on Arunachala hill and rows of clay lamps in every home. | v2c11
+Hartalika Teej | Bhadrapada bright 3rd | August–September | 8,9 | Parvati and Shiva | Parvati's penance to win Shiva. | Women fast, often without water, and worship Shiva and Parvati together. | v2c09
+Arudra Darshan | Margazhi, Thiruvathirai star | December–January | 12,1 | Shiva Nataraja | The cosmic dance at Chidambaram. | Nataraja is bathed and carried out at dawn; a sweet called kali. | v2c12
 
 ## glossary
 # term | devanagari | meaning
@@ -712,6 +726,16 @@ Yaksha | यक्ष | Nature spirit and guardian of treasure.
 Yoga | योग | "Yoking": union; a path of practice.
 Yoganidra | योगनिद्रा | The yogic sleep of Vishnu; also the Goddess who is that sleep.
 Yuga | युग | An age of the world.
+Ardhanarishvara | अर्धनारीश्वर | "The Lord who is half woman": Shiva and Parvati in one body.
+Nataraja | नटराज | "King of dancers": Shiva dancing the Ananda Tandava in a ring of fire.
+Tandava | ताण्डव | Shiva's vigorous cosmic dance, of grief (Rudra) or of bliss (Ananda).
+Damaru | डमरु | Shiva's small hourglass drum, whose beat is the rhythm of creation.
+Tripura | त्रिपुर | The three flying cities of gold, silver and iron burned by Shiva's single arrow.
+Mrityunjaya | मृत्युञ्जय | "Conqueror of death", a name of Shiva; also the great death-conquering mantra.
+Avimukta | अविमुक्त | "Never forsaken": Kashi, the city Shiva and Parvati never leave.
+Bhasma | भस्म | Sacred ash, worn by Shiva and his devotees as three lines on the forehead.
+Aparna | अपर्णा | "She who did not take even a leaf": Parvati during her penance.
+Ananga | अनङ्ग | "The bodiless one": Kama after Shiva's third eye burned him.
 
 ## seeds
 # title | text | ref
@@ -739,15 +763,22 @@ The thumb | Ekalavya learned archery by practising before a clay image of Drona.
 The pole star | A five-year-old named Dhruva, hurt by his stepmother, went to the forest to find God. His stillness shook the heavens, and he became the fixed star the whole sky turns around. | vol5
 Three steps | A tiny brahmin asked King Bali for land he could cover in three steps, then grew until two steps covered heaven and earth. Bali offered his own head for the third. | vol5
 Bhagiratha's effort | King Bhagiratha spent so many years in penance to bring the Ganga to earth that "Bhagirath prayas" (in Gujarati, "Bhagirath prayatna") still means a superhuman effort. | vol5
-The boy who defeated Death | Destined to die at sixteen, Markandeya hugged the Shiva lingam as Yama's noose fell. Shiva burst out of the stone and kicked Death away. | vol2
+The boy who defeated Death | Destined to die at sixteen, Markandeya hugged the Shiva lingam as Yama's noose fell. Shiva burst out of the stone and kicked Death away. | v2c14
 The earwax demons | Two demons were born from the wax in sleeping Vishnu's ears. They nearly killed Brahma before the Goddess woke Vishnu up. | v1c02
 The Ganga in Shiva's hair | The Ganga fell from heaven with such force she would have shattered the earth. Shiva caught her in his matted locks and released her gently, in seven streams. | vol5
 Why Brahma has few temples | In one story, Brahma lied about reaching the top of an endless pillar of fire. Shiva's verdict: the creator would never be widely worshipped. | v1c04
-Nandi's patience | In every Shiva temple, Nandi sits facing the sanctum, waiting. He is the image of a devotee's attention: unhurried, unbroken. | vol2
+Nandi's patience | In every Shiva temple, Nandi sits facing the sanctum, waiting. He is the image of a devotee's attention: unhurried, unbroken. | v2c08
 The fish who kept growing | A king lifted water from a river and found a tiny fish in his palms, begging for protection. Every night it outgrew its home: a pot, a jar, a well, a lake, the ocean. Then it told him the world would drown in seven days. | v1c17
 A house above the clouds | When the monsoon came, Sati asked Shiva where their house was. He had none. So he took her up above the clouds, to the summit of Kailash, where no rain could reach them. | v2c02
 The goat-headed king | Daksha's head was burned in his own sacrificial fire, so Shiva gave him the head of the sacrificial goat. The proud king's first words with it were a bleating apology. | v2c05
 A tusk for a pen | When Ganesha's pen broke while writing the Mahabharata, he snapped off his own tusk to keep writing, because he had promised not to stop. | vol4
+Half a god | A sage who worshipped only Shiva flew between him and Parvati as a bee. She became his left half, and the sage ended up a skeleton with three legs. | v2c11
+Why the dwarf lives | Under Nataraja's foot lies Apasmara, the demon of forgetting. He is never killed: if ignorance died, no one would ever have to search for wisdom. | v2c12
+A cow and her calf | A magic well kept bringing dead demons back to life, until Vishnu and Brahma wandered in at noon as a cow and calf and drank it dry. | v2c13
+The toe | Ravana put twenty arms under Kailash and lifted. Shiva did not even stand up. He pressed down with one big toe. | v2i1
+Ten horse sacrifices | Brahma came to Kashi to find fault with a king, performed ten perfect horse sacrifices with his help, and never left. The busiest ghat is named after them. | v2c15
+Stop, Kannappa | A hunter who had given one eye to a bleeding lingam put his foot on it to mark the spot for the other. A hand came out of the stone and caught his wrist. | v2c16
+The earring moon | A priest called a new-moon night a full moon. To save him, the goddess Abhirami threw her earring into the sky. | v2c14
 
 === tree kashyapa
 title: The Family of Creation

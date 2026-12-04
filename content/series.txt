@@ -14,7 +14,7 @@ motif: churn
 c1: #12355b
 c2: #071628
 status: ready
-print_pages: 273
+print_pages: 276
 tagline: Before the first dawn, a god slept on a serpent. Then the universe woke up hungry.
 synopsis: A lotus rises from a sleeping god and a creator opens his eyes with no idea who he is. Two demons are born from a god's ear. A pillar of fire with no top and no bottom humbles Brahma and Vishnu. The moon is cursed, the gods lose their luck, and the oldest family feud in the universe ends in the greatest group project ever attempted: churning an ocean of milk with a mountain and a serpent. Out come poison, a goddess, a doctor, a horse, a moon, a pot of immortality and a war. And at the end of the age, a tiny fish asks a king for protection and tows his ship through the flood that begins our own age.
 
@@ -25,9 +25,10 @@ era: Satya Yuga
 motif: trident
 c1: #3a3f58
 c2: #15172a
-status: writing
+status: ready
+print_pages: 235
 tagline: The gods built a world of rules. Then the outsider on the mountain married the daughter of the man who made them.
-synopsis: Who is the ash-smeared yogi the proper gods do not invite to dinner? Sati defies her father to marry him, and her father's sacrifice becomes a funeral pyre. Grief turns Shiva into a storm, and the pieces of Sati become India's holiest shrines. Then a mountain princess called Parvati sets out to win back the god who has forgotten how to love, even if it costs her everything.
+synopsis: Who is the ash-smeared yogi the proper gods do not invite to dinner? Sati defies her father to marry him, and her father's sacrifice becomes a funeral pyre. Grief turns Shiva into a storm, and the pieces of Sati become India's holiest shrines. Then a mountain princess called Parvati sets out to win back the god who has forgotten how to love, even if it costs her everything. After the strangest wedding in creation come his many forms: half woman and half man, the dancer who humbles proud sages, the archer of the three flying cities, the god who kicks Death to save a boy, the Lord of Kashi and the twelve pillars of light. And all night, at the edge of the firelight, a silent stranger smeared with ash is listening.
 ch: 1 | The Outsider | The wild god of the Vedas, the howler at the edge of the sacrifice.
 ch: 2 | The Daughter of the Proud King | Sati chooses the one man her father despises.
 ch: 3 | The Insult | Shiva does not stand up when Daksha enters. A curse follows.
@@ -54,7 +55,7 @@ c1: #7a1c1c
 c2: #2e0a0a
 status: planned
 tagline: The gods had weapons. They did not have her.
-synopsis: When a buffalo demon who can be killed by no man and no god takes heaven, the fury of all the gods pours into one blazing form: Durga, riding a lion, ten arms, ten weapons. Nine nights of battle become Navratri. Then come Kali, who drinks a demon's blood before it can multiply, the ten Great Wisdoms, Lakshmi and Saraswati, Annapurna who feeds even Shiva, the warrior queen of Madurai, and Amba of the Arasur hills, whose lamp-lit Garba circles still turn every autumn.
+synopsis: When a buffalo demon who can be killed by no man and no god takes heaven, the fury of all the gods pours into one blazing form: Durga, riding a lion, ten arms, ten weapons. Nine nights of battle become Navratri. Then come Kali, who drinks a demon's blood before it can multiply, the ten Great Wisdoms, Lakshmi and Saraswati, Shakambhari who feeds a starving world from her own body, the warrior queen of Madurai, and Amba of the Arasur hills, whose lamp-lit Garba circles still turn every autumn.
 ch: 1 | The King, the Merchant and the Sage | A deposed king asks why he still loves those who betrayed him.
 ch: 2 | The Buffalo Who Wanted Heaven | Mahishasura's boon, and the gods driven out.
 ch: 3 | Born of Fury | Every god gives a weapon; a goddess takes form.
@@ -67,7 +68,7 @@ ch: 9 | Ten Great Wisdoms | Sati's ten forms, the Mahavidyas.
 ch: 10 | The Queen of the City of Jewels | Lalita Tripurasundari and the demon born from Kama's ashes.
 ch: 11 | The Lotus Goddess | Lakshmi, her eight forms, and why the lamps burn at Diwali.
 ch: 12 | The River of Words | Saraswati, speech, and the river that went underground.
-ch: 13 | Mother of Food | Annapurna fills Shiva's empty bowl in Kashi.
+ch: 13 | Mother of Food | Shakambhari feeds a starving world from her own body.
 ch: 14 | The Warrior Princess of Madurai | Meenakshi conquers the world and meets her match.
 ch: 15 | Mothers of the Hills | Vaishno Devi, Kamakhya, Jwalamukhi and Hinglaj.
 ch: 16 | Amba of the Arasur Hills | Ambaji, Pavagadh, the lamp in the pot, and the Garba.

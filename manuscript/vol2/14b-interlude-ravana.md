@@ -110,7 +110,7 @@ He sang hymns he knew and hymns he made up. And he was, whatever else he was, on
 Tradition says that the song he sang is the one still known as the **Shiva Tandava Stotram**, the hymn of Shiva's dance. It thunders along in a rhythm like a war drum, its long words tumbling over one another like water over rocks. It begins with the river Ganga pouring down through the forest of Shiva's hair and making the ground holy where it falls, and the serpent hanging around his neck like a garland, and the drum going *damad damad damad* as he dances his fierce dance:
 
 > *jaṭāṭavī-galaj-jala-pravāha-pāvita-sthale*
-> *gale 'valambya lambitāṃ bhujaṅga-tuṅga-mālikām*
+> *gale ’valambya lambitāṃ bhujaṅga-tuṅga-mālikām*
 
 *Where the flood that streams from the forest of his matted locks has made the ground holy, with a towering garland of serpents hanging at his throat...*
 
