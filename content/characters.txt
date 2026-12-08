@@ -1,0 +1,107 @@
+# Who's who. The build finds every chapter where a name or alias appears (whole words, case-sensitive)
+# and lists those chapters on the character's page.
+# name | aliases (comma-separated, may be empty) | group | one line
+# groups: gods, goddesses, sages, mortals, asuras, beings, frame
+
+## gods
+Brahma |  | gods | The creator, born on a lotus from Vishnu's navel: four faces, a swan, and a habit of granting dangerous boons.
+Vishnu | Narayana, Hari, Madhusudana | gods | The preserver who sleeps on the cosmic serpent and comes down as an avatar whenever dharma falters.
+Shiva | Rudra, Mahadeva, Shankara, Bholenath, Nataraja, Pashupati, Neelakantha, Tripurantaka, Kalantaka, Mrityunjaya, Bhikshatana, Ardhanarishvara | gods | The outsider at the edge of the sacrifice: ascetic, destroyer, dancer, husband, and the guest nobody invited.
+Indra | Shakra | gods | King of the gods, wielder of the thunderbolt, forever losing his throne and needing someone else to win it back.
+Agni |  | gods | The fire god, the mouth of the gods: every offering reaches heaven through him.
+Vayu |  | gods | The wind and the breath of life, and in a later age the father of Hanuman.
+Surya |  | gods | The sun god, crossing the sky every day in a chariot driven by Aruna.
+Varuna |  | gods | Lord of the waters and of the order that keeps the world true.
+Chandra | Soma | gods | The Moon, husband of the twenty-seven star sisters, cursed by Daksha to wane and cured at Somnath.
+Yama |  | gods | The first being who ever died, now king of the dead and judge of dharma; Shiva kicked him at Tirukkadaiyur.
+Kama | Ananga, Madana, Manmatha | gods | The god of desire, with a sugarcane bow and five flower arrows, burned to ash by Shiva's third eye.
+Kubera |  | gods | Keeper of the earth's treasures, Shiva's friend and neighbour, and Ravana's elder half-brother.
+Brihaspati |  | gods | Guru of the gods, master of sacred speech and of strategy.
+Dhanvantari |  | gods | Physician of the gods, who rose from the churning ocean holding the pot of nectar.
+Vishvakarma |  | gods | The architect and craftsman of the gods.
+Ganesha | Vinayaka, Ganapati, Dhundhiraj | gods | Parvati's elephant-headed son, remover of obstacles, who hides things from those who forget him.
+Kartikeya | Skanda, Murugan | gods | Shiva's six-faced son, born to defeat the demon Taraka.
+Virabhadra |  | gods | The terrible warrior born from Shiva's matted lock to destroy Daksha's sacrifice.
+Bhairava | Kala Bhairava | gods | Shiva's fearsome form who cut off Brahma's fifth head and now guards Kashi as its police chief.
+Rama |  | gods | Vishnu's seventh avatar, prince of Ayodhya, who worshipped Shiva at Rameshwaram.
+Krishna |  | gods | Vishnu's eighth avatar, whose son Pradyumna is Kama born again.
+Hanuman |  | gods | The son of the Wind, whom many traditions call Shiva himself; he flew a lingam from Kailash for Rama.
+
+## goddesses
+Lakshmi |  | goddesses | Goddess of fortune and beauty, who rose from the churning ocean and chose Vishnu.
+Saraswati |  | goddesses | Goddess of learning, music and speech, Brahma's consort.
+Sati | Dakshayani | goddesses | Daksha's youngest daughter, who married Shiva against her father's will and gave up her body at his sacrifice.
+Parvati | Uma, Gauri, Aparna, Annapurna | goddesses | Daughter of the mountain and Sati reborn, who won Shiva by tapas and became his left half.
+Kaushiki |  | goddesses | The goddess who stepped out of Parvati's dark sheath and went to wait in the Vindhya mountains.
+Kali | Bhadrakali, Kalika | goddesses | The dark, fierce Mother; at Tillai she lost a dance contest because she would not lift her leg.
+Ganga |  | goddesses | The heavenly river, caught and tamed in Shiva's matted hair.
+Aditi |  | goddesses | Kashyapa's wife and mother of the Adityas, the gods of light.
+Diti |  | goddesses | Kashyapa's wife and Aditi's sister, mother of the daityas.
+Vinata |  | goddesses | Mother of Aruna and Garuda, enslaved by her sister Kadru over a wager.
+Kadru |  | goddesses | Mother of the serpents, who won a wager about a horse's tail by cheating.
+Bhudevi | Earth | goddesses | The Earth herself, who groans when the world grows too crowded or too cruel.
+Rati |  | goddesses | Kama's wife, whose lament over his ashes is one of the saddest poems in Sanskrit.
+Mohini |  | goddesses | Vishnu's enchanting female form, who served the nectar and walked into the pine forest.
+
+## sages
+Narada |  | sages | The wandering sage with a veena, who carries news, starts quarrels and read Parvati's palm.
+Bhrigu |  | sages | A mind-born son of Brahma and father of the asuras' guru; at Daksha's sacrifice he paid for mocking Shiva.
+Markandeya |  | sages | The boy who should have died at sixteen, saved from Yama by Shiva, sixteen for ever after.
+Agastya |  | sages | The short, fierce sage sent south to balance the earth, who told the Vindhya mountains to bow.
+Kashyapa |  | sages | The sage whose wives became the mothers of gods, demons, birds and serpents.
+Vasishtha |  | sages | One of the seven great sages, Arundhati's husband, and one day the family priest of Rama.
+Arundhati |  | sages | Vasishtha's wife, the faint star beside the bright one, who came with the seven sages to ask for Parvati's hand.
+Dadhichi |  | sages | The sage who gave his own bones to make Indra's thunderbolt.
+Durvasa |  | sages | The most short-tempered sage in the universe, whose curse set the churning of the ocean in motion.
+Shukra | Shukracharya | sages | Guru of the asuras, master of the secret of bringing the dead back to life.
+Kacha |  | sages | Brihaspati's son, sent to learn the secret of revival from the asuras' guru.
+Gautama |  | sages | The sage whose penance brought the Godavari down at Trimbakeshwar; Parvati did her tapas in his hermitage at Arunachala.
+Patanjali |  | sages | The serpent Adishesha born as a sage, who waited in the forest of Tillai to see Shiva dance.
+Vyaghrapada |  | sages | Tiger-foot, the sage with a tiger's claws for picking flowers before the bees woke.
+Bhringi |  | sages | The devotee who wanted to worship only half his god, and ended up a skeleton with three legs.
+Mrikandu |  | sages | Markandeya's father, who chose a good son for sixteen years over a dull one for a hundred.
+The four Kumaras | Kumaras, Sanaka, Sanatkumara | sages | Brahma's first sons, eternal children who refused to have children of their own.
+
+## mortals
+Daksha |  | mortals | Brahma's son and Sati's father, whose pride turned a sacrifice into a funeral; he ended up with a goat's head.
+Prasuti |  | mortals | Daksha's wife and Sati's mother.
+Himavan | Himavat | mortals | King of the Himalaya, the mountain who became Parvati's father.
+Mena |  | mortals | Queen of the Himalaya and Parvati's mother, who fainted twice at her daughter's wedding.
+Manu | Vaivasvata Manu, Satyavrata | mortals | The king who saved a tiny fish and rode out the great flood to begin humanity again.
+Prithu |  | mortals | The first true king, who chased the Earth as a cow and milked her for the good of all.
+Vena |  | mortals | Prithu's cruel father, who banned worship and was struck down by the sages.
+Nahusha |  | mortals | A human king who sat on Indra's throne for a while, grew proud and was cursed into a python.
+Yayati |  | mortals | The great king who married Devayani and later borrowed his son's youth.
+Devayani |  | mortals | Shukra's daughter, who loved Kacha and married King Yayati.
+Divodasa |  | mortals | The king who ruled the earth from Kashi on condition that the gods stay away.
+Marudvati |  | mortals | Markandeya's mother.
+Kannappa | Thinnan | mortals | The hunter of Kalahasti who gave Shiva his own eye.
+
+## asuras
+Taraka |  | asuras | The demon whose boon said only a son of Shiva could kill him; he sat on Indra's throne.
+Tarakaksha |  | asuras | Taraka's eldest son, lord of the golden city that flew in heaven.
+Kamalaksha |  | asuras | Taraka's son, lord of the silver city in the sky.
+Vidyunmali |  | asuras | Taraka's son, lord of the iron city on earth.
+Maya |  | asuras | The asura architect who built the three flying cities and later the Pandavas' wonderful hall.
+Ravana | Dashagriva | asuras | The ten-headed king of Lanka who tried to lift Kailash and was pinned by Shiva's big toe.
+Vritra |  | asuras | The serpent who swallowed the waters of the world until Indra struck him with Dadhichi's bones.
+Bali |  | asuras | The generous king of the asuras, grandson of the devotee Prahlada.
+Hiranyakashipu |  | asuras | Diti's elder son, the demon king with the golden cushion.
+Hiranyaksha |  | asuras | Diti's younger son, the golden-eyed demon.
+Svarbhanu | Rahu, Ketu | asuras | The asura who sneaked a sip of nectar and lost his head, becoming Rahu and Ketu.
+Madhu and Kaitabha | Madhu, Kaitabha | asuras | Two demons born from the wax in the sleeping Vishnu's ears.
+Apasmara | Muyalakan | asuras | The dwarf of forgetfulness, held for ever under the dancing foot of Nataraja.
+
+## beings
+Nandi |  | beings | Shiva's bull and gatekeeper, the image of patient devotion, who cursed Ravana.
+Garuda |  | beings | The great eagle, Vinata's son and Vishnu's mount, enemy of the serpents.
+Aruna |  | beings | Garuda's elder brother, born too early, who became the dawn and the Sun's charioteer.
+Vasuki |  | beings | King of the serpents, the churning rope, and the necklace around Shiva's throat.
+Shesha | Adishesha, Ananta | beings | The thousand-headed serpent on whom Vishnu sleeps, who was born as the sage Patanjali.
+Airavata |  | beings | Indra's white elephant, who rose from the churning ocean and trampled Durvasa's garland.
+Uchchaihshravas |  | beings | The seven-headed white horse that rose from the churning ocean.
+Kamadhenu | Surabhi | beings | The wish-granting cow that rose from the churning ocean.
+
+## frame
+Sauti | Ugrashravas | frame | The storyteller at the fire, son of a bard, who has heard the whole Mahabharata and tells the saga night by night.
+Shaunaka |  | frame | Head of the sages of the Naimisha forest, who asks the questions everyone else is thinking.

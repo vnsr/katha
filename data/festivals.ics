@@ -1,0 +1,337 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Katha//Festival calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Katha festivals
+X-WR-TIMEZONE:Asia/Kolkata
+BEGIN:VEVENT
+UID:makar-sankranti-uttarayan-pongal-2027-01-15@katha
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Makar Sankranti / Uttarayan / Pongal
+DESCRIPTION:The sun begins its northward journey\; Bhishma waited on his be
+ d of arrows for this day to die. Kites over Gujarat\, til-gud sweets\, Pon
+ gal rice boiling over in Tamil Nadu\, bonfires for Lohri. Lohri the evenin
+ g before.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vasant-panchami-2027-02-11@katha
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Vasant Panchami
+DESCRIPTION:The goddess of learning is honoured as spring begins. Yellow cl
+ othes\, books and instruments placed before Saraswati\; children write the
+ ir first letters.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:maha-shivaratri-2027-03-06@katha
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Maha Shivaratri
+DESCRIPTION:The night the pillar of light appeared\; also the night of Shiv
+ a and Parvati's wedding. Fasting\, night-long vigil\, water and milk poure
+ d on the lingam. The vigil runs through the night.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:holi-2027-03-21@katha
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270323
+SUMMARY:Holi
+DESCRIPTION:Holika burns while Prahlada survives\; Krishna colours Radha's 
+ face. Bonfires the night before\, then colours\, water and sweets. Main da
+ y: 22 March. Holika Dahan bonfires on the evening of 21 March.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ram-navami-2027-04-15@katha
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Ram Navami
+DESCRIPTION:Rama's birth at noon in Ayodhya. Ramayana readings\, procession
+ s\; ends Chaitra Navratri.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hanuman-jayanti-2027-04-20@katha
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:Hanuman Jayanti
+DESCRIPTION:The birth of the son of the wind. Hanuman Chalisa recitations\,
+  sindoor offerings\, processions. North India\; Telugu states keep it on 3
+ 1 May\, Tamil Nadu in Margazhi.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:akshaya-tritiya-2027-05-09@katha
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Akshaya Tritiya
+DESCRIPTION:Parashurama's birthday\; tradition says Ganesha began writing t
+ he Mahabharata. An auspicious day for new beginnings and buying gold.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rath-yatra-2027-07-05@katha
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+SUMMARY:Rath Yatra
+DESCRIPTION:Krishna\, Balarama and Subhadra ride to their aunt's house. Hug
+ e chariots pulled through Puri\, and through Ahmedabad. Puri.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:guru-purnima-2027-07-18@katha
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:Guru Purnima
+DESCRIPTION:The birthday of Vyasa\, who arranged the Vedas and composed the
+  Mahabharata. Honouring teachers and gurus.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shravan-mondays-2027-07-19@katha
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270720
+SUMMARY:Shravan Mondays
+DESCRIPTION:Shiva's throat burned with poison\; devotees cool him with wate
+ r. Fasts\, Kanwar pilgrims carrying Ganga water to Shiva temples. North In
+ dian calendar\; Gujarat and Maharashtra start Shravan two weeks later.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shravan-mondays-2027-07-26@katha
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270727
+SUMMARY:Shravan Mondays
+DESCRIPTION:Shiva's throat burned with poison\; devotees cool him with wate
+ r. Fasts\, Kanwar pilgrims carrying Ganga water to Shiva temples. North In
+ dian calendar\; Gujarat and Maharashtra start Shravan two weeks later.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shravan-mondays-2027-08-02@katha
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:Shravan Mondays
+DESCRIPTION:Shiva's throat burned with poison\; devotees cool him with wate
+ r. Fasts\, Kanwar pilgrims carrying Ganga water to Shiva temples. North In
+ dian calendar\; Gujarat and Maharashtra start Shravan two weeks later.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shravan-mondays-2027-08-09@katha
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270809
+DTEND;VALUE=DATE:20270810
+SUMMARY:Shravan Mondays
+DESCRIPTION:Shiva's throat burned with poison\; devotees cool him with wate
+ r. Fasts\, Kanwar pilgrims carrying Ganga water to Shiva temples. North In
+ dian calendar\; Gujarat and Maharashtra start Shravan two weeks later.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shravan-mondays-2027-08-16@katha
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270817
+SUMMARY:Shravan Mondays
+DESCRIPTION:Shiva's throat burned with poison\; devotees cool him with wate
+ r. Fasts\, Kanwar pilgrims carrying Ganga water to Shiva temples. North In
+ dian calendar\; Gujarat and Maharashtra start Shravan two weeks later.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nag-panchami-2027-08-06@katha
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270807
+SUMMARY:Nag Panchami
+DESCRIPTION:Kadru's serpent children\, and Shesha who holds up the world. M
+ ilk and flowers offered to snake images and anthills.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:raksha-bandhan-2027-08-17@katha
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+SUMMARY:Raksha Bandhan
+DESCRIPTION:Draupadi tore her sari to bind Krishna's bleeding finger\; he p
+ romised to protect her. Sisters tie rakhi threads on brothers' wrists.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:janmashtami-2027-08-25@katha
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+SUMMARY:Janmashtami
+DESCRIPTION:Krishna born at midnight in Kamsa's prison. Fasting until midni
+ ght\, cradles\, dahi handi human pyramids. Some calendars keep 24 August.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ganesh-chaturthi-2027-09-04@katha
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270915
+SUMMARY:Ganesh Chaturthi
+DESCRIPTION:Ganesha's birthday\; the night the moon laughed at him. Ten day
+ s of worship\, then immersion of the murti. Main day: 4 September. Ends wi
+ th Anant Chaturdashi and the immersion.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:onam-2027-09-12@katha
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:Onam
+DESCRIPTION:The generous asura king Bali visits his people once a year. Flo
+ wer carpets (pookalam)\, boat races\, a great vegetarian feast. Thiruvonam
+  day.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:navratri-durga-puja-garba-2027-09-30@katha
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271009
+SUMMARY:Navratri / Durga Puja / Garba
+DESCRIPTION:Nine nights of the Goddess's battle against Mahishasura. Garba 
+ and Dandiya in Gujarat\, Durga Puja pandals in Bengal\, Golu dolls in the 
+ South. Main day: 30 September. Durga Puja in Bengal 5–9 October.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dussehra-vijayadashami-2027-10-09@katha
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:Dussehra / Vijayadashami
+DESCRIPTION:Rama defeats Ravana\; Durga defeats Mahishasura. Ravana effigie
+ s burned after Ramlila plays\; weapons and tools honoured.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sharad-purnima-2027-10-14@katha
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271015
+SUMMARY:Sharad Purnima
+DESCRIPTION:The night of Krishna's Rasa dance\; Lakshmi asks "who is awake?
+ " Rice pudding left in the moonlight\; night vigils.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:diwali-2027-10-27@katha
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271101
+SUMMARY:Diwali
+DESCRIPTION:Dhanvantari rises from the ocean\; Rama returns home\; Krishna 
+ defeats Narakasura. Five days of lamps\, rangoli\, sweets and new beginnin
+ gs. Main day: 29 October. Lakshmi Puja on 29 October\; Dhanteras 27\, Bhai
+  Dooj 31.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chhath-2027-11-04@katha
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+SUMMARY:Chhath
+DESCRIPTION:Thanks to the sun\, as in the days of Karna and Draupadi. Stand
+ ing in rivers at sunset and sunrise\, especially in Bihar. Evening offerin
+ g to the setting sun.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dev-deepawali-2027-11-14@katha
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+SUMMARY:Dev Deepawali
+DESCRIPTION:Shiva destroys the three flying cities. The ghats of Varanasi l
+ it with countless lamps. Kartika Purnima\, Varanasi.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gita-jayanti-2026-12-20@katha
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Gita Jayanti
+DESCRIPTION:The day Krishna spoke the Bhagavad Gita to Arjuna. Gita recitat
+ ions\; celebrations at Kurukshetra. Same day as Mokshada Ekadashi.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gita-jayanti-2027-12-09@katha
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
+SUMMARY:Gita Jayanti
+DESCRIPTION:The day Krishna spoke the Bhagavad Gita to Arjuna. Gita recitat
+ ions\; celebrations at Kurukshetra. Same day as Mokshada Ekadashi.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vaikuntha-ekadashi-2026-12-20@katha
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Vaikuntha Ekadashi
+DESCRIPTION:The gates of Vaikuntha are said to open. Fasting\, night vigil\
+ ; devotees pass through the "northern gate" of Vishnu temples. The next on
+ e falls in January 2028.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:karthigai-deepam-2027-12-11@katha
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20271211
+DTEND;VALUE=DATE:20271212
+SUMMARY:Karthigai Deepam
+DESCRIPTION:The pillar of fire\; Parvati becomes Shiva's left half at Aruna
+ chala. A beacon on Arunachala hill and rows of clay lamps in every home. M
+ aha Deepam on Arunachala at dusk.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hartalika-teej-2027-09-03@katha
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270904
+SUMMARY:Hartalika Teej
+DESCRIPTION:Parvati's penance to win Shiva. Women fast\, often without wate
+ r\, and worship Shiva and Parvati together.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arudra-darshan-2026-12-24@katha
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Arudra Darshan
+DESCRIPTION:The cosmic dance at Chidambaram. Nataraja is bathed and carried
+  out at dawn\; a sweet called kali. Thiruvathirai star in Margazhi.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

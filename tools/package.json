@@ -1,0 +1,11 @@
+{
+  "name": "katha-tools",
+  "private": true,
+  "description": "Build helpers for the Katha app (map generation).",
+  "type": "module",
+  "dependencies": {
+    "d3-geo": "^3.1.2",
+    "topojson-client": "^3.1.0",
+    "world-atlas": "^2.0.2"
+  }
+}

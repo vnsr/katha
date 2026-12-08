@@ -2,3 +2,4 @@ __pycache__/
 *.pyc
 books/
 .DS_Store
+tools/node_modules/

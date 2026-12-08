@@ -7,9 +7,14 @@ Sources:
   content/series.txt     the ten-volume plan
   content/learn.txt      interactive sessions
   content/explore.txt    gods, timelines, places, festivals, glossary, trees
+  content/characters.txt who's who (appearances are found in the chapters)
+  content/festival_dates.txt  festival dates for the calendar and data/festivals.ics
   manuscript/volN/*.md   chapters of every volume marked "status: ready"
+
+The pilgrim map (data/map.json) is drawn by tools/make_map.mjs when Node is available
+(run `npm install` in tools/ once).
 """
-import json, re, sys, glob, os, math
+import json, re, sys, glob, os, math, shutil, subprocess, unicodedata, datetime
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 VERSION = open(os.path.join(ROOT, 'VERSION')).read().strip()
@@ -19,6 +24,10 @@ errors = []
 
 def err(msg):
     errors.append(msg)
+
+def slug(s):
+    s = unicodedata.normalize('NFKD', s).encode('ascii', 'ignore').decode().lower()
+    return re.sub(r'[^a-z0-9]+', '-', s).strip('-')
 
 def kv(line):
     k, _, v = line.partition(':')
@@ -188,7 +197,7 @@ def parse_explore():
         'avatars': ['name', 'dev', 'form', 'yuga', 'deed', 'ref'],
         'mythic': ['when', 'title', 'text', 'ref'],
         'history': ['year', 'title', 'text'],
-        'places': ['name', 'cat', 'loc', 'deity', 'note', 'ref'],
+        'places': ['name', 'cat', 'loc', 'deity', 'note', 'ref', 'geo'],
         'festivals': ['name', 'month', 'approx', 'months', 'deity', 'story', 'how', 'ref'],
         'glossary': ['term', 'dev', 'meaning'],
         'seeds': ['title', 'text', 'ref'],
@@ -202,6 +211,12 @@ def parse_explore():
             d = dict(zip(c, r))
             if k == 'festivals':
                 d['months'] = [int(x) for x in d['months'].split(',')]
+            if k == 'places':
+                try:
+                    d['lat'], d['lon'] = (round(float(x), 4) for x in d.pop('geo').split(','))
+                except ValueError:
+                    err(f'explore places: bad lat,lon for {d["name"]}'); continue
+                d['id'] = slug(d['name'])
             rows.append(d)
         out[k] = rows
     # deity and tree blocks
@@ -230,12 +245,118 @@ def parse_explore():
             out['trees'].append({'id': ident, **meta, 'nodes': nodes})
     return out
 
+# ---------------------------------------------------------------- who's who
+STORY_KINDS = ('prologue', 'chapter', 'interlude', 'epilogue')
+
+def parse_characters(story_secs, explore):
+    rows = []
+    for line in open(os.path.join(ROOT, 'content/characters.txt'), encoding='utf-8'):
+        line = line.rstrip('\n')
+        if not line.strip() or line.startswith('#'):
+            continue
+        parts = [c.strip() for c in line.split('|')]
+        if len(parts) != 4:
+            err(f'characters: expected 4 columns: {line[:50]}'); continue
+        name, aliases, group, desc = parts
+        rows.append({'id': slug(name), 'name': name, 'group': group, 'desc': desc,
+                     'aliases': [a.strip() for a in aliases.split(',') if a.strip()]})
+    # only the story itself counts, not the boxes that name sources and festivals
+    bodies = [(sid, re.sub(r'^:::\w+.*?^:::[ \t]*$', '', md, flags=re.S | re.M)) for sid, md in story_secs]
+    deity_by_name = {d['name']: d['id'] for d in explore['deities']}
+    for c in rows:
+        pats = sorted([c['name']] + c['aliases'], key=len, reverse=True)
+        rx = re.compile(r'(?<![\w-])(?:' + '|'.join(re.escape(x) for x in pats) + r')(?![\w-])'
+                        r'(?! (?:Purana|Upapurana|Yuga|Samhita|Upanishad|Sukta|Khanda|Stotram))')
+        c['refs'] = [[sid, n] for sid, body in bodies if (n := len(rx.findall(body)))]
+        if not c['refs']:
+            err(f"characters: {c['name']} appears in no chapter")
+        if c['name'] in deity_by_name:
+            c['deity'] = deity_by_name[c['name']]
+    groups = {'gods', 'goddesses', 'sages', 'mortals', 'asuras', 'beings', 'frame'}
+    for c in rows:
+        if c['group'] not in groups:
+            err(f"characters: {c['name']} has unknown group {c['group']}")
+    if len({c['id'] for c in rows}) != len(rows):
+        err('characters: duplicate names')
+    return rows
+
+# ---------------------------------------------------------------- festival dates and calendar file
+def parse_festival_dates(explore):
+    by_name = {f['name']: f for f in explore['festivals']}
+    source = ''
+    for line in open(os.path.join(ROOT, 'content/festival_dates.txt'), encoding='utf-8'):
+        line = line.rstrip('\n')
+        if line.startswith('source:'):
+            source = line.split(':', 1)[1].strip(); continue
+        if not line.strip() or line.startswith('#'):
+            continue
+        parts = [c.strip() for c in line.split('|')]
+        if len(parts) != 3 or parts[0] not in by_name:
+            err(f'festival_dates: unknown festival or bad line: {line[:60]}'); continue
+        name, dates, note = parts
+        occ = []
+        for part in dates.split(';'):
+            part = part.strip(); main = None
+            if '@' in part:
+                part, main = part.split('@')
+            s, _, e = part.partition('..')
+            e = e or s
+            try:
+                ds, de = datetime.date.fromisoformat(s), datetime.date.fromisoformat(e)
+                dm = datetime.date.fromisoformat(main) if main else ds
+            except ValueError:
+                err(f'festival_dates: bad date in {name}: {part}'); continue
+            if not ds <= dm <= de:
+                err(f'festival_dates: {name}: dates out of order'); continue
+            occ.append({'s': s, 'e': e, 'main': dm.isoformat()})
+        by_name[name]['dates'] = occ
+        if note:
+            by_name[name]['note'] = note
+    return source
+
+def ics_text(s):
+    return s.replace('\\', '\\\\').replace(';', '\\;').replace(',', '\\,').replace('\n', '\\n')
+
+def ics_fold(line):
+    out, cur = [], b''
+    for ch in line:
+        b = ch.encode('utf-8')
+        if len(cur) + len(b) > (75 if not out else 74):
+            out.append(cur.decode('utf-8')); cur = b''
+        cur += b
+    out.append(cur.decode('utf-8'))
+    return '\r\n '.join(out)
+
+def write_ics(explore):
+    stamp = '20261201T000000Z'   # fixed, so rebuilding does not change the file
+    lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Katha//Festival calendar//EN', 'CALSCALE:GREGORIAN',
+             'METHOD:PUBLISH', 'X-WR-CALNAME:Katha festivals', 'X-WR-TIMEZONE:Asia/Kolkata']
+    n = 0
+    for f in explore['festivals']:
+        for o in f.get('dates', []):
+            end = datetime.date.fromisoformat(o['e']) + datetime.timedelta(days=1)
+            desc = f['story'] + ' ' + f['how']
+            if o['s'] != o['e']:
+                desc += ' Main day: ' + datetime.date.fromisoformat(o['main']).strftime('%-d %B') + '.'
+            if f.get('note'):
+                desc += ' ' + f['note'] + '.'
+            lines += ['BEGIN:VEVENT', f"UID:{slug(f['name'])}-{o['s']}@katha", f'DTSTAMP:{stamp}',
+                      f"DTSTART;VALUE=DATE:{o['s'].replace('-', '')}", f"DTEND;VALUE=DATE:{end.strftime('%Y%m%d')}",
+                      'SUMMARY:' + ics_text(f['name'].replace(' · ', ' / ')), 'DESCRIPTION:' + ics_text(desc),
+                      'TRANSP:TRANSPARENT', 'END:VEVENT']
+            n += 1
+    lines.append('END:VCALENDAR')
+    open(os.path.join(ROOT, 'data/festivals.ics'), 'w', encoding='utf-8', newline='').write(
+        '\r\n'.join(ics_fold(l) for l in lines) + '\r\n')
+    return n
+
 # ---------------------------------------------------------------- main
 def main():
     os.makedirs(os.path.join(ROOT, 'data'), exist_ok=True)
     series = parse_series()
     vol_files = []
     total_words = 0
+    story_secs = []
     for v in series['volumes']:
         if v.get('status') in ('ready', 'writing'):
             secs = parse_manuscript(v['n'])
@@ -264,6 +385,7 @@ def main():
                 v['chapters'].sort(key=lambda c: (rank.get(c['kind'], 2), c['_k']))
                 for c in v['chapters']:
                     c.pop('_k', None)
+            story_secs += [(s['id'], s['md']) for s in secs if s['kind'] in STORY_KINDS]
             fn = f"data/vol{v['n']}.json"
             json.dump({'n': v['n'], 'title': v['title'], 'sections': secs},
                       open(os.path.join(ROOT, fn), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
@@ -272,12 +394,27 @@ def main():
     series['version'] = VERSION
     learn = parse_learn()
     explore = parse_explore()
+    explore['characters'] = parse_characters(story_secs, explore)
+    explore['meta'] = {'festival_source': parse_festival_dates(explore)}
+    if len({p['id'] for p in explore['places']}) != len(explore['places']):
+        err('explore places: duplicate ids')
     for name, obj in (('series', series), ('learn', learn), ('explore', explore)):
         json.dump(obj, open(os.path.join(ROOT, f'data/{name}.json'), 'w', encoding='utf-8'),
                   ensure_ascii=False, separators=(',', ':'))
     print(f"learn: {len(learn['tracks'])} tracks, {len(learn['sessions'])} sessions, "
           f"{sum(len(s['steps']) for s in learn['sessions'])} steps")
-    print('explore: ' + ', '.join(f'{k} {len(v)}' for k, v in explore.items()))
+    print('explore: ' + ', '.join(f'{k} {len(v)}' for k, v in explore.items() if k != 'meta'))
+    print(f"festival calendar: {write_ics(explore)} events in data/festivals.ics")
+    # pilgrim map (needs Node + tools/node_modules; otherwise the committed data/map.json is checked)
+    if shutil.which('node') and os.path.isdir(os.path.join(ROOT, 'tools/node_modules/d3-geo')):
+        subprocess.run(['node', os.path.join(ROOT, 'tools/make_map.mjs')], check=True)
+    try:
+        mp = json.load(open(os.path.join(ROOT, 'data/map.json'), encoding='utf-8'))
+        missing = [p['id'] for p in explore['places'] if p['id'] not in mp['pins'] and p['id'] not in mp['off']]
+        if missing:
+            err('map.json is out of date (run `npm install` in tools/ and build again): ' + ', '.join(missing))
+    except FileNotFoundError:
+        err('data/map.json is missing (run `npm install` in tools/ and build again)')
     # cross-check references
     ready = {c['id'] for v in series['volumes'] if v.get('status') == 'ready' for c in v['chapters']}
     in_progress = {v['n'] for v in series['volumes'] if v.get('status') == 'writing'}
@@ -299,7 +436,7 @@ def main():
     for t in explore['trees']: check_ref(t.get('ref'), 'tree ' + t['id'])
     # service worker
     assets = ['./', 'index.html', 'manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'icon-512.png',
-              'data/series.json', 'data/learn.json', 'data/explore.json'] + vol_files
+              'data/series.json', 'data/learn.json', 'data/explore.json', 'data/map.json', 'data/festivals.ics'] + vol_files
     sw = open(os.path.join(ROOT, 'tools/sw.template.js'), encoding='utf-8').read()
     sw = sw.replace('__VERSION__', VERSION).replace('__ASSETS__', json.dumps(assets))
     open(os.path.join(ROOT, 'sw.js'), 'w', encoding='utf-8').write(sw)

@@ -21,11 +21,11 @@
   --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,"Noto Serif","Kohinoor Devanagari","Noto Serif Devanagari",serif;
   --sans:-apple-system,system-ui,"Segoe UI",Roboto,"Noto Sans","Kohinoor Devanagari","Nirmala UI",sans-serif;
   --deva:"Kohinoor Devanagari","Noto Serif Devanagari","Devanagari Sangam MN","Nirmala UI",Mangal,serif;
-  --read-size:19px;--read-font:var(--serif);--r:16px;
+  --read-size:19px;--read-font:var(--serif);--r:16px;--land:#fdf8ee;--sea:#d3e1e4;
 }
-html[data-theme=sepia]{--bg:#efe2c6;--surface:#f7ecd5;--surface2:#e6d6b5;--ink:#3a2a18;--muted:#7b6548;--line:#dcc9a3;--accent-soft:#ecd0b3}
-html[data-theme=dark]{--bg:#121016;--surface:#1b1820;--surface2:#25212c;--ink:#ece4d6;--muted:#a3978a;--line:#302a37;--accent:#f0894a;--accent-ink:#1b1209;--accent-soft:#3a2518;--teal:#59b3a9;--gold:#e3b75a;--good:#5cc489;--good-soft:#173324;--bad:#ff8a80;--bad-soft:#3a1c1a;--shadow:0 1px 2px rgba(0,0,0,.4)}
-@media (prefers-color-scheme:dark){html[data-theme=auto]{--bg:#121016;--surface:#1b1820;--surface2:#25212c;--ink:#ece4d6;--muted:#a3978a;--line:#302a37;--accent:#f0894a;--accent-ink:#1b1209;--accent-soft:#3a2518;--teal:#59b3a9;--gold:#e3b75a;--good:#5cc489;--good-soft:#173324;--bad:#ff8a80;--bad-soft:#3a1c1a;--shadow:0 1px 2px rgba(0,0,0,.4)}}
+html[data-theme=sepia]{--bg:#efe2c6;--surface:#f7ecd5;--surface2:#e6d6b5;--ink:#3a2a18;--muted:#7b6548;--line:#dcc9a3;--accent-soft:#ecd0b3;--land:#f7ecd5;--sea:#cdd8d0}
+html[data-theme=dark]{--bg:#121016;--surface:#1b1820;--surface2:#25212c;--ink:#ece4d6;--muted:#a3978a;--line:#302a37;--accent:#f0894a;--accent-ink:#1b1209;--accent-soft:#3a2518;--teal:#59b3a9;--gold:#e3b75a;--good:#5cc489;--good-soft:#173324;--bad:#ff8a80;--bad-soft:#3a1c1a;--shadow:0 1px 2px rgba(0,0,0,.4);--land:#2b2631;--sea:#121a21}
+@media (prefers-color-scheme:dark){html[data-theme=auto]{--bg:#121016;--surface:#1b1820;--surface2:#25212c;--ink:#ece4d6;--muted:#a3978a;--line:#302a37;--accent:#f0894a;--accent-ink:#1b1209;--accent-soft:#3a2518;--teal:#59b3a9;--gold:#e3b75a;--good:#5cc489;--good-soft:#173324;--bad:#ff8a80;--bad-soft:#3a1c1a;--shadow:0 1px 2px rgba(0,0,0,.4);--land:#2b2631;--sea:#121a21}}
 *{box-sizing:border-box}
 [hidden]{display:none!important}
 html{-webkit-text-size-adjust:100%;height:100%;overflow:hidden;overscroll-behavior:none}
@@ -237,6 +237,29 @@ details.pl .pbody{padding:0 0 14px;font-size:15px}
 .seed{font-family:var(--serif);font-size:17px;line-height:1.55}
 .word-dev{font-family:var(--deva);font-size:26px;color:var(--accent)}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* v1.3: search, who's who, pilgrim map, festival calendar, share cards */
+mark{background:var(--accent-soft);color:inherit;border-radius:3px;padding:0 1px}
+.res-h{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:700;margin:18px 2px 4px}
+.snip{display:block;color:var(--muted);font-size:14px;margin-top:4px;line-height:1.45;font-family:var(--serif)}
+.map-wrap{position:relative;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:var(--sea);margin:8px 0 6px;box-shadow:var(--shadow)}
+.map-wrap svg{display:block;width:100%;height:auto;touch-action:none;-webkit-user-select:none;user-select:none;cursor:grab}
+.map-wrap .land{fill:var(--land);stroke:var(--line);stroke-width:1.2;vector-effect:non-scaling-stroke}
+.map-zoom{position:absolute;right:8px;top:8px;display:flex;flex-direction:column;gap:6px}
+.map-zoom button{width:38px;height:38px;border-radius:11px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-size:20px;font-weight:700;box-shadow:var(--shadow);display:grid;place-items:center;padding:0}
+.map-credit{position:absolute;left:8px;bottom:5px;font-size:10px;color:var(--muted);pointer-events:none}
+.pin{stroke:var(--land);stroke-width:1.5;vector-effect:non-scaling-stroke}
+.pin.v{stroke:var(--good);stroke-width:3}
+.pin.sel{stroke:var(--ink);stroke-width:3}
+.plabel{font-family:var(--sans);font-weight:700;fill:var(--ink);paint-order:stroke;stroke:var(--land);stroke-linejoin:round;pointer-events:none}
+.legend{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:12px;color:var(--muted);margin:2px 2px 8px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:-1px}
+.datebox{flex:none;width:54px;text-align:center;border-radius:12px;background:var(--accent-soft);color:var(--accent);padding:7px 0 6px;line-height:1.1}
+.datebox b{display:block;font-size:21px;font-family:var(--serif)}
+.datebox small{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em}
+.share-btn{border:0;background:transparent;color:var(--accent);font-weight:700;font-size:14px;padding:10px 0 2px;display:inline-flex;align-items:center;gap:6px}
+.vtoggle{display:flex;align-items:center;gap:8px;width:100%;border:1.5px solid var(--line);background:var(--surface);border-radius:14px;padding:13px 14px;font-weight:700;font-size:15px;text-align:left;color:var(--ink)}
+.vtoggle.on{border-color:var(--good);background:var(--good-soft);color:var(--good)}
 </style>
 </head>
 <body>
@@ -273,7 +296,7 @@ const fmtDate = iso => new Date(iso + (iso.length === 10 ? 'T12:00:00' : '')).to
 /* ================================================================ state */
 const KEY = 'katha.state.v1';
 const DEFAULT = {xp: 0, streak: {n: 0, last: null}, days: {}, read: {}, last: null, quiz: {}, sessions: {}, cards: {},
-  bookmarks: [], journal: [], badges: {}, seen: {places: {}, deities: {}}, stats: {ok: 0, total: 0},
+  bookmarks: [], journal: [], badges: {}, seen: {places: {}, deities: {}}, visited: {}, stats: {ok: 0, total: 0},
   prefs: {theme: 'auto', size: 19, font: 'serif', hideInstall: false}};
 const clone = o => JSON.parse(JSON.stringify(o));
 function merge(base, add) {
@@ -332,6 +355,7 @@ const BADGES = [
   {id: 'darshan', i: '👁️', n: 'Darshan', d: 'Meet 15 deities in Explore', t: () => Object.keys(S.seen.deities).length >= 15},
   {id: 'lexicon', i: '📜', n: 'Word Keeper', d: 'Master 25 flashcards', t: () => mastered() >= 25},
   {id: 'journal', i: '✍️', n: 'Reflective', d: 'Write 5 reflections', t: () => S.journal.length >= 5},
+  {id: 'yatri', i: '🧭', n: 'Yatri', d: 'Mark 3 places you have visited', t: () => Object.keys(S.visited || {}).length >= 3},
 ];
 function checkBadges() {
   if (!D.series || !D.learn) return;
@@ -462,6 +486,298 @@ function mountQuiz(el, qs, {onAnswer, onDone, xpEach = 0, label = 'Quiz'} = {}) 
   render();
 }
 
+/* ================================================================ v1.3: icons, search text, festivals, share cards */
+const SEARCH_SVG = '<svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>';
+const SHARE_SVG = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7.5 7.5 12 3l4.5 4.5"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg>';
+const searchBtn = () => `<a class="hbtn" href="#/search" aria-label="Search">${SEARCH_SVG}</a>`;
+const norm = s => String(s ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+// looser form, for matching only: Shiva = Siva = Śiva, Raam = Ram, Meenakshi = Minakshi
+const fold = s => norm(s).replace(/sh/g, 's').replace(/aa/g, 'a').replace(/ee/g, 'i').replace(/oo/g, 'u').replace(/w/g, 'v');
+const plainText = src => String(src || '').replace(/^:::\w*.*$/gm, ' ').replace(/^#{1,4}\s+/gm, '').replace(/^>\s?/gm, '')
+  .replace(/\*\*|\*/g, '').replace(/\[([^\]]+)\]\([^)]*\)/g, '$1').replace(/\s+/g, ' ').trim();
+function highlight(text, terms) {
+  text = String(text ?? ''); const n = norm(text);
+  if (n.length !== text.length) return esc(text);
+  const marks = [];
+  for (const t of terms) { let i = n.indexOf(t); while (t && i >= 0) { marks.push([i, i + t.length]); i = n.indexOf(t, i + t.length); } }
+  if (!marks.length) return esc(text);
+  marks.sort((a, b) => a[0] - b[0]); const merged = [];
+  for (const m of marks) { const l = merged[merged.length - 1]; if (l && m[0] <= l[1]) l[1] = Math.max(l[1], m[1]); else merged.push(m.slice()); }
+  let out = '', p = 0;
+  for (const [a, b] of merged) { out += esc(text.slice(p, a)) + '<mark>' + esc(text.slice(a, b)) + '</mark>'; p = b; }
+  return out + esc(text.slice(p));
+}
+function snippet(text, terms) {
+  const n = norm(text); let i = -1;
+  for (const t of terms) { const j = n.indexOf(t); if (j >= 0 && (i < 0 || j < i)) i = j; }
+  if (i < 0) i = 0;
+  let a = Math.max(0, i - 70), b = Math.min(text.length, i + 120);
+  if (a > 0) { const s = text.indexOf(' ', a); if (s > 0 && s < i) a = s + 1; }
+  if (b < text.length) { const s = text.lastIndexOf(' ', b); if (s > i) b = s; }
+  return {html: (a > 0 ? '…' : '') + highlight(text.slice(a, b), terms) + (b < text.length ? '…' : ''), pct: text.length ? i / text.length : 0};
+}
+function refHref(ref) {
+  if (/^v\d+[a-z]\d+$/.test(ref || '')) { const v = volume(volOfId(ref)); return v && readable(v) && chapMeta(ref) ? '#/read/' + ref : '#/vol/' + volOfId(ref); }
+  if (/^vol\d+$/.test(ref || '')) return '#/vol/' + ref.slice(3);
+  if (sessionById(ref)) return '#/session/' + ref;
+  return '';
+}
+
+/* festivals with real dates */
+function festOccurrences() {
+  const out = [];
+  for (const f of D.explore.festivals) for (const o of (f.dates || [])) out.push({f, ...o});
+  return out.sort((a, b) => a.s.localeCompare(b.s) || a.f.name.localeCompare(b.f.name));
+}
+const upcomingFests = (n = 999) => { const t = today(); return festOccurrences().filter(o => o.e >= t).slice(0, n); };
+const daysUntil = iso => Math.round((new Date(iso + 'T12:00:00') - new Date(today() + 'T12:00:00')) / 864e5);
+const fmtDay = iso => new Date(iso + 'T12:00:00').toLocaleDateString(undefined, {weekday: 'short', day: 'numeric', month: 'short'});
+const fmtRange = o => o.s === o.e ? `${fmtDay(o.s)} ${o.s.slice(0, 4)}` : `${fmtDay(o.s)} – ${fmtDay(o.e)} ${o.e.slice(0, 4)}`;
+function whenLabel(o) {
+  const t = today();
+  if (o.s <= t && t <= o.e) return o.s === o.e || o.main === t ? 'Today' : 'On now';
+  const d = daysUntil(o.s); return d === 1 ? 'Tomorrow' : `In ${d} days`;
+}
+function dateBox(iso) { const d = new Date(iso + 'T12:00:00'); return `<div class="datebox"><b>${d.getDate()}</b><small>${esc(d.toLocaleDateString(undefined, {month: 'short'}))}</small></div>`; }
+function nextFestivalCard() {
+  const up = upcomingFests(3); if (!up.length) return '';
+  const o = up[0], f = o.f;
+  return `<div class="card"><div class="kicker">Next festival · ${whenLabel(o)}</div><div class="row" style="gap:12px;align-items:flex-start">${dateBox(o.main)}<div style="flex:1;min-width:0"><h3 style="margin:0 0 2px">${esc(f.name)}</h3><div class="sub">${esc(fmtRange(o))}${o.s !== o.e ? ' · main day ' + esc(fmtDay(o.main)) : ''}</div></div></div>
+    <p style="margin:10px 0 6px">${esc(f.story)}</p>${refLink(f.ref, 'Read the story')}
+    ${up.length > 1 ? `<p class="sub" style="margin:10px 0 0">Then ${up.slice(1).map(x => `${esc(x.f.name.split(' · ')[0])}, ${esc(fmtDay(x.main))}`).join(' · ')}</p>` : ''}
+    <a href="#/explore/festivals" style="display:inline-block;margin-top:8px;font-weight:700;text-decoration:none">Festival calendar →</a></div>`;
+}
+
+/* share cards: an image drawn on a canvas, sent to the share sheet */
+function wrapLines(ctx, text, maxW) {
+  const lines = []; let line = '';
+  for (const w of String(text).split(/\s+/)) { const t = line ? line + ' ' + w : w; if (line && ctx.measureText(t).width > maxW) { lines.push(line); line = w; } else line = t; }
+  if (line) lines.push(line); return lines;
+}
+const siteLabel = () => location.host + location.pathname.replace(/index\.html$/, '').replace(/\/$/, '');
+async function shareCard({kicker = '', title = '', text = '', name = 'katha'}) {
+  const W = 1080, H = 1350, c = document.createElement('canvas'); c.width = W; c.height = H;
+  const x = c.getContext('2d'), cs = getComputedStyle(document.documentElement);
+  const serif = cs.getPropertyValue('--serif').trim() || 'Georgia,serif', sans = cs.getPropertyValue('--sans').trim() || 'system-ui,sans-serif';
+  const g = x.createLinearGradient(0, 0, W, H); g.addColorStop(0, '#2e1408'); g.addColorStop(1, '#7a3b12');
+  x.fillStyle = g; x.fillRect(0, 0, W, H);
+  x.strokeStyle = 'rgba(233,196,106,.55)'; x.lineWidth = 3; x.strokeRect(44, 44, W - 88, H - 88); x.lineWidth = 1.5; x.strokeRect(58, 58, W - 116, H - 116);
+  x.fillStyle = '#e9c46a';                                   // a small diya
+  x.beginPath(); x.moveTo(540, 112); x.bezierCurveTo(578, 160, 578, 200, 540, 224); x.bezierCurveTo(502, 200, 502, 160, 540, 112); x.fill();
+  x.beginPath(); x.moveTo(466, 238); x.quadraticCurveTo(540, 300, 614, 238); x.closePath(); x.fill();
+  x.textAlign = 'center'; x.textBaseline = 'alphabetic';
+  x.font = `700 28px ${sans}`; x.fillStyle = '#e9c46a';
+  wrapLines(x, kicker.toUpperCase(), W - 240).slice(0, 2).forEach((l, i) => x.fillText(l, W / 2, 350 + i * 38));
+  let ts = 80, tl;
+  do { x.font = `700 ${ts}px ${serif}`; tl = wrapLines(x, title, W - 220); if (tl.length <= 3) break; ts -= 4; } while (ts > 44);
+  let y = 470; x.fillStyle = '#fbf3e4';
+  tl.slice(0, 4).forEach(l => { x.fillText(l, W / 2, y); y += ts * 1.12; });
+  y += 24; x.fillStyle = '#e9c46a'; x.fillRect(W / 2 - 40, y - 12, 80, 3); y += 52;
+  const room = H - 210 - y; let bs = 44, bl;
+  do { x.font = `400 ${bs}px ${serif}`; bl = wrapLines(x, text, W - 250); if (bl.length * bs * 1.42 <= room) break; bs -= 2; } while (bs > 24);
+  x.fillStyle = 'rgba(251,243,228,.92)';
+  bl.forEach(l => { if (y < H - 210) x.fillText(l, W / 2, y); y += bs * 1.42; });
+  x.fillStyle = '#e9c46a'; x.font = `700 36px ${serif}`; x.fillText('Katha', W / 2, H - 140);
+  x.fillStyle = 'rgba(251,243,228,.7)'; x.font = `400 25px ${sans}`; x.fillText(siteLabel(), W / 2, H - 100);
+  const blob = await new Promise(r => c.toBlob(r, 'image/png'));
+  const file = new File([blob], `${name}.png`, {type: 'image/png'});
+  if (navigator.canShare && navigator.canShare({files: [file]})) {
+    try { await navigator.share({files: [file], title}); return; } catch (e) { if (e && e.name === 'AbortError') return; }
+  }
+  const url = URL.createObjectURL(blob);
+  openSheet(`<h3>Share card</h3><img src="${url}" alt="${esc(title)}" style="width:100%;border-radius:12px;display:block"><p class="sub" style="margin:10px 0">Press and hold the picture to save or share it.</p><a class="btn block" href="${url}" download="${esc(name)}.png">Download image</a>`);
+}
+
+/* ================================================================ SEARCH */
+let SEARCH_IDX = null, lastQ = '', lastHash = '#/home';
+async function searchIndex() {
+  if (SEARCH_IDX) return SEARCH_IDX;
+  const items = [], E = D.explore, add = (type, title, sub, body, href, extra = {}) => items.push({type, title, sub, href, n: fold(title + ' ' + body), ...extra});
+  for (const v of D.series.volumes) {
+    if (!readable(v)) continue;
+    let vol; try { vol = await getVol(v.n); } catch (e) { continue; }
+    for (const s of vol.sections) {
+      if (!chapMeta(s.id)) continue;
+      const text = plainText(s.md);
+      const label = s.kind === 'chapter' ? 'Chapter ' + s.num : (s.num || '');
+      add('chapter', s.title, `Vol ${v.n} · ${v.title}${label ? ' · ' + label : ''}`, text, '#/read/' + s.id, {text});
+    }
+  }
+  for (const c of E.characters) add('person', c.name, c.desc, [...c.aliases, c.desc].join(' '), '#/who/' + c.id);
+  for (const d of E.deities) add('deity', d.name, d.title, [d.names, d.title, d.look, d.symbols, d.vahana].join(' '), '#/deity/' + d.id);
+  for (const p of E.places) add('place', p.name, `${p.loc} · ${p.cat}`, [p.loc, p.cat, p.deity, p.note].join(' '), '#/place/' + p.id);
+  for (const f of E.festivals) add('festival', f.name, `${f.approx} · ${f.deity}`, [f.month, f.deity, f.story, f.how].join(' '), '#/explore/festivals');
+  for (const g of E.glossary) add('word', g.term, g.dev, g.meaning, '#/explore/glossary', {text: g.meaning});
+  for (const s of E.seeds) add('seed', s.title, 'Story seed', s.text, refHref(s.ref) || '#/explore/seeds', {text: s.text});
+  for (const s of D.learn.sessions) add('session', s.title, s.blurb, s.blurb, '#/session/' + s.id);
+  return SEARCH_IDX = items;
+}
+const RESULT_GROUPS = {chapter: 'Chapters', person: "Who's who", deity: 'Gods & Goddesses', place: 'Sacred places', festival: 'Festivals', word: 'Glossary', seed: 'Story seeds', session: 'Learn sessions'};
+function drawSearch(idx, q) {
+  const box = $('#sr'); if (!box) return;
+  const terms = [...new Set(norm(q).split(/[\s,.;:!?"“”]+/).filter(t => t.length > 1))], fterms = terms.map(fold);
+  if (!terms.length) { box.innerHTML = `<p class="sub" style="margin:14px 2px">Search the whole saga: chapters, characters, gods, places, festivals and words. Try <i>Kannappa</i>, <i>third eye</i>, <i>Kashi</i> or <i>nectar</i>.</p>`; return; }
+  const hits = [];
+  for (const it of idx) {
+    if (!fterms.every(t => it.n.includes(t))) continue;
+    const tn = fold(it.title); let score = 0;
+    for (const t of fterms) {
+      score += tn === t ? 100 : tn.startsWith(t) ? 40 : tn.includes(t) ? 20 : 0;
+      let i = it.n.indexOf(t), k = 0; while (i >= 0 && k < 60) { k++; i = it.n.indexOf(t, i + t.length); } score += k;
+    }
+    hits.push({it, score});
+  }
+  if (!hits.length) { box.innerHTML = `<div class="empty">Nothing found for “${esc(q.trim())}”.</div>`; return; }
+  let html = `<p class="sub" style="margin:12px 2px 0">${hits.length} result${hits.length === 1 ? '' : 's'}</p>`;
+  for (const g of Object.keys(RESULT_GROUPS)) {
+    const gh = hits.filter(h => h.it.type === g).sort((a, b) => b.score - a.score); if (!gh.length) continue;
+    html += `<div class="res-h">${RESULT_GROUPS[g]} · ${gh.length}</div><div class="card" style="padding:2px 14px;margin-top:4px">` + gh.slice(0, g === 'chapter' ? 30 : 12).map(({it}) => {
+      if (it.type === 'chapter') { const s = snippet(it.text, terms); return `<a class="li" href="${it.href}" data-pct="${s.pct.toFixed(3)}"><span class="lt"><b>${highlight(it.title, terms)}</b><small>${esc(it.sub)}</small><span class="snip">${s.html}</span></span></a>`; }
+      const extra = it.text ? `<span class="snip">${snippet(it.text, terms).html}</span>` : '';
+      return `<a class="li" href="${it.href}"><span class="lt"><b>${highlight(it.title, terms)}</b><small>${highlight(it.sub || '', terms)}</small>${extra}</span></a>`;
+    }).join('') + '</div>';
+  }
+  box.innerHTML = html;
+}
+async function viewSearch() {
+  setHeader({title: 'Search', sub: 'The whole saga, in one place', back: lastHash});
+  render(`<input class="search" type="search" placeholder="Search chapters, people, places…" id="q" value="${esc(lastQ)}" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"><div id="sr"><p class="sub" style="margin:14px 2px">Loading…</p></div>`);
+  main.onclick = e => { const a = e.target.closest('[data-pct]'); if (a) pendingPct = Math.max(0, +a.dataset.pct - 0.02); };
+  const input = $('#q'), idx = await searchIndex();
+  if (!$('#sr')) return;
+  let timer; const run = () => { lastQ = input.value; drawSearch(idx, input.value); };
+  input.oninput = () => { clearTimeout(timer); timer = setTimeout(run, 120); };
+  input.onkeydown = e => { if (e.key === 'Enter') { input.blur(); run(); } };
+  run(); if (!lastQ) input.focus();
+}
+
+/* ================================================================ WHO'S WHO */
+const WHO = {gods: 'Gods', goddesses: 'Goddesses', sages: 'Sages', mortals: 'Kings, queens and mortals', asuras: 'Asuras and rakshasas', beings: 'Creatures and companions', frame: "At the storyteller's fire"};
+const WHO_SHORT = {gods: 'Gods', goddesses: 'Goddesses', sages: 'Sages', mortals: 'Mortals', asuras: 'Asuras', beings: 'Creatures', frame: 'Storytellers'};
+const WHO_COLOR = {gods: '#7a3b12', goddesses: '#8c1c3a', sages: '#5a3e7a', mortals: '#1f5f5b', asuras: '#45403a', beings: '#7a5a12', frame: '#a87a22'};
+const initial = c => `<span class="mono" style="--g:${WHO_COLOR[c.group]};width:44px;height:44px;font-family:var(--serif);font-size:19px">${esc([...c.name.replace(/^The /, '')][0])}</span>`;
+function viewWhoList() {
+  const C = D.explore.characters;
+  setHeader({title: "Who's who", sub: `${C.length} characters across the saga`, back: '#/explore'});
+  main.onclick = null; let g = 'all', q = '';
+  const draw = () => {
+    const list = C.filter(c => (g === 'all' || c.group === g) && (!q || fold([c.name, ...c.aliases, c.desc].join(' ')).includes(q)));
+    $('#wl').innerHTML = list.length ? Object.keys(WHO).map(k => {
+      const xs = list.filter(c => c.group === k);
+      return xs.length ? `<div class="res-h">${WHO[k]}</div><div class="card" style="padding:2px 12px;margin-top:4px">${xs.map(c => `<a class="li" href="#/who/${c.id}">${initial(c)}<span class="lt"><b>${esc(c.name)}</b><small>${esc(c.desc)}</small></span><span class="pill" title="Parts of the saga">${c.refs.length}</span></a>`).join('')}</div>` : '';
+    }).join('') : '<div class="empty">No match</div>';
+  };
+  render(`<input class="search" placeholder="Search names and other names…" id="q"><div class="chips" style="margin-top:10px"><button class="chip on" data-g="all">All</button>${Object.keys(WHO).map(k => `<button class="chip" data-g="${k}">${WHO_SHORT[k]}</button>`).join('')}</div><div id="wl"></div>`);
+  $('#q').oninput = e => { q = fold(e.target.value.trim()); draw(); };
+  $$('[data-g]').forEach(b => b.onclick = () => { g = b.dataset.g; $$('[data-g]').forEach(x => x.classList.toggle('on', x === b)); draw(); });
+  draw();
+}
+function viewWho(id) {
+  const c = D.explore.characters.find(x => x.id === id); if (!c) return location.replace('#/who');
+  main.onclick = null;
+  setHeader({title: c.name, sub: WHO[c.group], back: '#/who'});
+  const byVol = new Map();
+  for (const [cid, n] of c.refs) { const vn = volOfId(cid); if (!byVol.has(vn)) byVol.set(vn, []); byVol.get(vn).push([cid, n]); }
+  const top = c.refs.slice().sort((a, b) => b[1] - a[1]).slice(0, Math.min(3, c.refs.length > 3 ? 3 : 1)).map(r => r[0]);
+  render(`<div class="dhead"><span class="mono lg" style="--g:${WHO_COLOR[c.group]};font-family:var(--serif)">${esc([...c.name.replace(/^The /, '')][0])}</span><div><h1>${esc(c.name)}</h1>${c.aliases.length ? `<div class="sub">Also ${esc(c.aliases.join(', '))}</div>` : ''}</div></div>
+    <div class="card"><p style="margin:0;font-family:var(--serif);font-size:18px;line-height:1.5">${esc(c.desc)}</p>
+      ${c.deity ? `<a class="ref" href="#/deity/${c.deity}" style="border-bottom:0;margin-top:6px"><span class="ref-tag">Profile</span><span>Symbols, vahana, temples and festivals</span></a>` : ''}
+      <button class="share-btn" data-share>${SHARE_SVG} Share card</button></div>
+    <h2 class="sec">In ${c.refs.length} part${c.refs.length === 1 ? '' : 's'} of the saga</h2>
+    ${[...byVol].map(([vn, rs]) => { const v = volume(vn); return `<div class="card" style="padding:4px 14px"><div class="kicker" style="margin-top:10px">Volume ${vn} · ${esc(v ? v.title : '')}</div>${rs.map(([cid, n]) => {
+      const m = chapMeta(cid); if (!m) return '';
+      const label = m.kind === 'chapter' ? 'Chapter ' + m.num : m.num;
+      return `<a class="li" href="#/read/${cid}"><span class="lt"><b>${esc(label)} · ${esc(m.title)}</b><small>${n} mention${n === 1 ? '' : 's'}${top.includes(cid) && c.refs.length > 1 ? ' · a main chapter' : ''}</small></span>${S.read[cid] && S.read[cid].done ? '<span class="pill ok">Read</span>' : ''}</a>`;
+    }).join('')}</div>`; }).join('')}`);
+  $('[data-share]').onclick = () => shareCard({kicker: "Who's who · " + WHO_SHORT[c.group], title: c.name, text: c.desc, name: c.id});
+}
+
+/* ================================================================ PILGRIM MAP and PLACES */
+let MAP = null, mapFocus = null;
+const getMap = async () => MAP || (MAP = await getJSON('data/map.json'));
+const PIN_CATS = [['Jyotirlinga', '#b4471c', 'Jyotirlinga'], ['Shakti', '#a3123a', 'Goddess'], ['Devi', '#a3123a', 'Goddess'], ['Char Dham', '#1f5f5b', 'Char Dham'], ['Kumbh', '#2b5a8a', 'Kumbh']];
+const pinColor = p => (PIN_CATS.find(([k]) => p.cat.includes(k)) || [0, '#8a6a1c'])[1];
+const placeIcon = p => p.cat.includes('Jyotir') ? '🔱' : p.cat.includes('Shakti') || p.cat.includes('Devi') ? '🌺' : p.cat.includes('Kumbh') ? '🏺' : p.cat.includes('Char') ? '🧭' : '🛕';
+async function viewMap() {
+  const E = D.explore, M = await getMap();
+  const visitedN = () => E.places.filter(p => S.visited[p.id]).length;
+  setHeader({title: 'Pilgrim map', sub: `${E.places.length} sacred places · ${visitedN()} visited`, back: '#/explore'});
+  let filter = 'all', sel = [];
+  const filters = [['all', 'All'], ['Jyotirlinga', 'Jyotirlingas'], ['goddess', 'Goddess'], ['Char Dham', 'Char Dham'], ['Kumbh', 'Kumbh'], ['visited', 'Visited']];
+  render(`<div class="chips">${filters.map(([k, l]) => `<button class="chip ${k === 'all' ? 'on' : ''}" data-f="${k}">${l}</button>`).join('')}</div>
+    <div class="map-wrap"><svg id="map" viewBox="0 0 ${M.w} ${M.h}" role="img" aria-label="Map of sacred places in South Asia"><path class="land" d="${M.land}"/><g id="pins"></g><g id="labels"></g></svg>
+      <div class="map-zoom"><button data-z="1.7" aria-label="Zoom in">+</button><button data-z="0.59" aria-label="Zoom out">−</button><button data-z="0" aria-label="Show everything" style="font-size:16px">⤢</button></div><div class="map-credit">${esc(M.credit)}</div></div>
+    <div class="legend">${[['#b4471c', 'Jyotirlinga'], ['#a3123a', 'Goddess'], ['#1f5f5b', 'Char Dham'], ['#2b5a8a', 'Kumbh'], ['#8a6a1c', 'Other']].map(([c, l]) => `<span><i style="background:${c}"></i>${l}</span>`).join('')}<span><i style="background:transparent;box-shadow:inset 0 0 0 2px var(--good)"></i>Visited</span></div>
+    <div id="mapsel"></div>
+    ${M.off.length ? `<div class="card"><div class="kicker">Further east</div>${M.off.map(id => { const p = E.places.find(x => x.id === id); return p ? `<a class="li" href="#/place/${p.id}"><span style="font-size:22px">${placeIcon(p)}</span><span class="lt"><b>${esc(p.name)}</b><small>${esc(p.loc)}</small></span></a>` : ''; }).join('')}</div>` : ''}`);
+  const svg = $('#map'), W = M.w, H = M.h, vb = {x: 0, y: 0, w: W, h: H};
+  const shown = () => E.places.filter(p => M.pins[p.id] && (filter === 'all' || (filter === 'visited' ? S.visited[p.id] : filter === 'goddess' ? /Shakti|Devi/.test(p.cat) : p.cat.includes(filter))));
+  const drawPins = () => {
+    const k = vb.w / W, r = 15 * Math.pow(k, 0.62), cw = svg.getBoundingClientRect().width || 360, fs = 12.5 * vb.w / cw;
+    const list = shown().sort((a, b) => (sel.includes(a.id) ? 1 : 0) - (sel.includes(b.id) ? 1 : 0));
+    $('#pins', svg).innerHTML = list.map(p => { const [x, y] = M.pins[p.id]; return `<circle class="pin${S.visited[p.id] ? ' v' : ''}${sel.includes(p.id) ? ' sel' : ''}" cx="${x}" cy="${y}" r="${r.toFixed(2)}" fill="${pinColor(p)}"/>`; }).join('');
+    $('#labels', svg).innerHTML = k <= 0.42 ? list.map(p => { const [x, y] = M.pins[p.id]; return `<text class="plabel" x="${(x + r * 1.25).toFixed(1)}" y="${(y + fs * 0.36).toFixed(1)}" font-size="${fs.toFixed(1)}" style="stroke-width:${(fs * 0.24).toFixed(2)}">${esc(p.name)}</text>`; }).join('') : '';
+  };
+  const showSel = () => {
+    const box = $('#mapsel'); if (!box) return;
+    if (!sel.length) { box.innerHTML = `<p class="sub" style="margin:2px 2px 8px">Tap a dot for the place and its story. Pinch, drag, or use + and − to zoom.</p>`; return; }
+    box.innerHTML = `<div class="card" style="padding:4px 14px">${sel.map(id => { const p = E.places.find(x => x.id === id); return `<div style="padding:10px 0;border-bottom:1px solid var(--line)"><div class="row" style="align-items:flex-start;gap:10px"><span style="font-size:22px">${placeIcon(p)}</span><div style="flex:1;min-width:0"><b>${esc(p.name)}</b>${S.visited[p.id] ? ' <span class="pill ok">Visited</span>' : ''}<div class="sub">${esc(p.loc)} · ${esc(p.cat)}</div><p style="margin:6px 0 4px">${esc(p.note)}</p><a href="#/place/${p.id}" style="font-weight:700;text-decoration:none">Open →</a></div></div></div>`; }).join('')}</div>`;
+  };
+  const apply = () => { vb.w = Math.max(W / 12, Math.min(W, vb.w)); vb.h = vb.w * H / W; vb.x = Math.max(0, Math.min(W - vb.w, vb.x)); vb.y = Math.max(0, Math.min(H - vb.h, vb.y)); svg.setAttribute('viewBox', `${vb.x.toFixed(1)} ${vb.y.toFixed(1)} ${vb.w.toFixed(1)} ${vb.h.toFixed(1)}`); drawPins(); };
+  const toMap = (cx, cy) => { const r = svg.getBoundingClientRect(); return {x: vb.x + (cx - r.left) / r.width * vb.w, y: vb.y + (cy - r.top) / r.height * vb.h, s: r.width / vb.w}; };
+  const zoomAt = (f, cx, cy) => { const p = toMap(cx, cy), nw = Math.max(W / 12, Math.min(W, vb.w / f)), k = nw / vb.w; vb.x = p.x - (p.x - vb.x) * k; vb.y = p.y - (p.y - vb.y) * k; vb.w = nw; apply(); };
+  const tap = (cx, cy) => {
+    const p = toMap(cx, cy);
+    sel = shown().map(pl => ({id: pl.id, d: Math.hypot(M.pins[pl.id][0] - p.x, M.pins[pl.id][1] - p.y) * p.s})).filter(o => o.d < 22).sort((a, b) => a.d - b.d).slice(0, 4).map(o => o.id);
+    drawPins(); showSel();
+  };
+  const ptrs = new Map(); let pan = null, pinch = null, moved = 0;
+  svg.addEventListener('pointerdown', e => {
+    try { svg.setPointerCapture(e.pointerId); } catch (_) {}
+    ptrs.set(e.pointerId, {x: e.clientX, y: e.clientY}); if (ptrs.size === 1) moved = 0;
+    if (ptrs.size === 1) pan = {x: e.clientX, y: e.clientY, vx: vb.x, vy: vb.y};
+    if (ptrs.size === 2) { const [a, b] = [...ptrs.values()]; pinch = {d: Math.hypot(a.x - b.x, a.y - b.y) || 1, w: vb.w}; pan = null; moved = 99; }
+  });
+  svg.addEventListener('pointermove', e => {
+    if (!ptrs.has(e.pointerId)) return; ptrs.set(e.pointerId, {x: e.clientX, y: e.clientY});
+    if (ptrs.size === 2 && pinch) { const [a, b] = [...ptrs.values()]; const d = Math.hypot(a.x - b.x, a.y - b.y) || 1; zoomAt(vb.w / (pinch.w * pinch.d / d), (a.x + b.x) / 2, (a.y + b.y) / 2); }
+    else if (pan) { const r = svg.getBoundingClientRect(), dx = e.clientX - pan.x, dy = e.clientY - pan.y; moved = Math.max(moved, Math.hypot(dx, dy)); vb.x = pan.vx - dx / r.width * vb.w; vb.y = pan.vy - dy / r.height * vb.h; apply(); }
+  });
+  const end = e => {
+    const isTap = e.type === 'pointerup' && ptrs.size === 1 && moved < 7;
+    ptrs.delete(e.pointerId); if (ptrs.size < 2) pinch = null;
+    if (ptrs.size === 1) { const [p] = [...ptrs.values()]; pan = {x: p.x, y: p.y, vx: vb.x, vy: vb.y}; } else pan = null;
+    if (isTap) tap(e.clientX, e.clientY);
+  };
+  svg.addEventListener('pointerup', end); svg.addEventListener('pointercancel', end);
+  svg.addEventListener('wheel', e => { e.preventDefault(); zoomAt(e.deltaY < 0 ? 1.25 : 0.8, e.clientX, e.clientY); }, {passive: false});
+  main.onclick = e => {
+    const z = e.target.closest('[data-z]');
+    if (z) { const f = +z.dataset.z; if (!f) { vb.x = 0; vb.y = 0; vb.w = W; apply(); } else { const r = svg.getBoundingClientRect(), s = sel[0] && M.pins[sel[0]]; zoomAt(f, s ? r.left + (s[0] - vb.x) / vb.w * r.width : r.left + r.width / 2, s ? r.top + (s[1] - vb.y) / vb.h * r.height : r.top + r.height / 2); } }
+    const fb = e.target.closest('[data-f]');
+    if (fb) { filter = fb.dataset.f; $$('[data-f]').forEach(x => x.classList.toggle('on', x === fb)); sel = sel.filter(id => shown().some(p => p.id === id)); drawPins(); showSel(); }
+  };
+  if (mapFocus && M.pins[mapFocus]) {
+    const [fx, fy] = M.pins[mapFocus]; vb.w = W / 4; vb.x = fx - vb.w / 2; vb.y = fy - vb.w * H / W / 2; sel = [mapFocus];
+  }
+  mapFocus = null; apply(); showSel();
+}
+function viewPlace(id) {
+  const p = D.explore.places.find(x => x.id === id); if (!p) return location.replace('#/explore/places');
+  if (!S.seen.places[p.name]) { S.seen.places[p.name] = today(); save(); checkBadges(); }
+  setHeader({title: p.name, sub: p.cat, back: '#/explore/places'});
+  const html = () => `<div class="card"><div class="kicker">${esc(p.cat)}</div><h3 style="font-size:25px;margin-bottom:2px">${esc(p.name)}</h3><div class="sub">${esc(p.loc)}</div>
+      <p style="margin:12px 0 4px"><b>${esc(p.deity)}</b></p><p style="margin:0 0 6px;font-family:var(--serif);font-size:17px;line-height:1.5">${esc(p.note)}</p>${refLink(p.ref, 'The story')}</div>
+    <button class="vtoggle ${S.visited[p.id] ? 'on' : ''}" data-v>${S.visited[p.id] ? `✓ You have been here <span style="font-weight:500;margin-left:auto;font-size:13px">marked ${esc(fmtDate(S.visited[p.id]))}</span>` : '○ I have been here'}</button>
+    <div class="row wrap" style="margin-top:12px;gap:10px">${p.lon > 99 || p.lat < 5 ? '' : '<a class="btn soft" href="#/map" data-focus>See on the map</a>'}<a class="btn soft" target="_blank" rel="noopener" href="https://maps.apple.com/?q=${encodeURIComponent(p.name)}&ll=${p.lat},${p.lon}">Open in Maps</a><button class="btn soft" data-share>${SHARE_SVG} Share</button></div>`;
+  render(html());
+  main.onclick = e => {
+    if (e.target.closest('[data-v]')) { if (S.visited[p.id]) delete S.visited[p.id]; else { S.visited[p.id] = today(); toast('Marked as visited'); } save(); checkBadges(); render(html(), true); }
+    if (e.target.closest('[data-share]')) shareCard({kicker: 'Sacred place · ' + p.cat, title: p.name, text: p.note, name: p.id});
+    if (e.target.closest('[data-focus]')) mapFocus = p.id;
+  };
+}
+
 /* ================================================================ router */
 let onMainScroll = null, speechOn = false;
 main.addEventListener('scroll', () => { if (onMainScroll) onMainScroll(); }, {passive: true});
@@ -471,10 +787,13 @@ const routes = [
   [/^#\/cards$/, viewCards, 'learn'], [/^#\/quiz$/, viewQuickQuiz, 'learn'], [/^#\/explore$/, viewExplore, 'explore'],
   [/^#\/explore\/(\w+)$/, viewExploreSection, 'explore'], [/^#\/deity\/([\w-]+)$/, viewDeity, 'explore'],
   [/^#\/me$/, viewMe, 'me'], [/^#\/journal$/, viewJournal, 'me'], [/^#\/settings$/, viewSettings, 'me'],
+  [/^#\/search$/, viewSearch, ''], [/^#\/who$/, viewWhoList, 'explore'], [/^#\/who\/([\w-]+)$/, viewWho, 'explore'],
+  [/^#\/map$/, viewMap, 'explore'], [/^#\/place\/([\w-]+)$/, viewPlace, 'explore'],
 ];
 async function route() {
   stopSpeech(); onMainScroll = null;
   const h = location.hash || '#/home';
+  if (!h.startsWith('#/search')) lastHash = h;
   for (const [re, fn, tab] of routes) {
     const m = h.match(re);
     if (m) {
@@ -492,7 +811,7 @@ function render(html, keepScroll) { main.innerHTML = html; if (!keepScroll) main
 function nextSession() { for (const t of D.learn.tracks) for (const id of t.sessions) if (!(S.sessions[id] && S.sessions[id].done)) return sessionById(id); return null; }
 function dueCards() { const t = today(); return buildDeck().filter(c => S.cards[c.id] && S.cards[c.id].due <= t).length; }
 async function viewHome() {
-  setHeader({title: 'Katha', sub: D.series.series + ' · ' + greeting(), actions: streakChip()});
+  setHeader({title: 'Katha', sub: D.series.series + ' · ' + greeting(), actions: searchBtn() + streakChip()});
   const lv = level(), E = D.explore, dn = dayNum();
   const seed = E.seeds[dn % E.seeds.length], word = E.glossary[(dn * 7) % E.glossary.length];
   const month = new Date().getMonth() + 1;
@@ -518,11 +837,14 @@ async function viewHome() {
       <a class="tile" href="#/cards"><div class="ti">🃏</div><b>Daily cards</b><span>${dueCards() ? dueCards() + ' due today' : 'Learn new words'}</span></a>
       <a class="tile" href="#/quiz"><div class="ti">⚡</div><b>Quick quiz</b><span>7 questions, 3 min</span></a>
     </div>
-    <div class="card"><div class="kicker">Story seed of the day</div><h3>${esc(seed.title)}</h3><p class="seed" style="margin:0 0 6px">${esc(seed.text)}</p>${refLink(seed.ref, 'Read the full story')}</div>
+    <div class="card"><div class="kicker">Story seed of the day</div><h3>${esc(seed.title)}</h3><p class="seed" style="margin:0 0 6px">${esc(seed.text)}</p>${refLink(seed.ref, 'Read the full story')}<button class="share-btn" data-act="shareSeed">${SHARE_SVG} Share</button></div>
     <div class="card"><div class="kicker">Word of the day</div><div class="row" style="gap:12px;align-items:baseline"><b style="font-family:var(--serif);font-size:24px">${esc(word.term)}</b><span class="word-dev">${esc(word.dev)}</span></div><p style="margin:6px 0 0">${esc(word.meaning)}</p></div>
-    ${fests.length ? `<div class="card"><div class="kicker">Festivals around this month</div>${fests.map(f => `<div style="margin:8px 0"><b>${esc(f.name)}</b><div class="sub">${esc(f.approx)} · ${esc(f.deity)}</div></div>`).join('')}<a href="#/explore/festivals" style="font-weight:700;text-decoration:none">All festivals →</a></div>` : ''}
+    ${nextFestivalCard() || (fests.length ? `<div class="card"><div class="kicker">Festivals around this month</div>${fests.map(f => `<div style="margin:8px 0"><b>${esc(f.name)}</b><div class="sub">${esc(f.approx)} · ${esc(f.deity)}</div></div>`).join('')}<a href="#/explore/festivals" style="font-weight:700;text-decoration:none">All festivals →</a></div>` : '')}
   `);
-  main.onclick = e => { const a = e.target.closest('[data-act=hideInstall]'); if (a) { S.prefs.hideInstall = true; save(); viewHome(); } };
+  main.onclick = e => {
+    const a = e.target.closest('[data-act=hideInstall]'); if (a) { S.prefs.hideInstall = true; save(); viewHome(); }
+    if (e.target.closest('[data-act=shareSeed]')) shareCard({kicker: 'Story seed', title: seed.title, text: seed.text, name: 'katha-story'});
+  };
 }
 function greeting() { const h = new Date().getHours(); return h < 5 ? 'Shubh ratri' : h < 12 ? 'Shubh prabhat' : h < 17 ? 'Namaste' : 'Shubh sandhya'; }
 function ring(pct, label) {
@@ -537,7 +859,7 @@ function volProgress(v) {
   return w.filter(c => S.read[c.id] && S.read[c.id].done).length / w.length;
 }
 function viewLibrary() {
-  setHeader({title: 'Library', sub: D.series.series + ' · ten volumes', actions: streakChip()});
+  setHeader({title: 'Library', sub: D.series.series + ' · ten volumes', actions: searchBtn() + streakChip()});
   main.onclick = null;
   render(`
     <p class="tagline">${esc(D.series.series_intro)}</p>
@@ -579,7 +901,7 @@ async function viewReader(id) {
   const idx = vol.sections.indexOf(sec), prev = vol.sections[idx - 1], next = vol.sections[idx + 1];
   const label = sec.kind === 'chapter' ? `Chapter ${sec.num}` : (sec.num || '');
   setHeader({title: sec.title, sub: `Vol ${n} · ${v.title}${label ? ' · ' + label : ''}`, back: '#/vol/' + n, lined: true,
-    actions: `<button class="hbtn" data-act="bookmark" aria-label="Bookmark">🔖</button><button class="hbtn" data-act="settings" aria-label="Reading settings" style="font-family:var(--serif);font-weight:700">Aa</button>`});
+    actions: `<button class="hbtn" data-act="share" aria-label="Share">${SHARE_SVG}</button><button class="hbtn" data-act="bookmark" aria-label="Bookmark">🔖</button><button class="hbtn" data-act="settings" aria-label="Reading settings" style="font-family:var(--serif);font-weight:700">Aa</button>`});
   S.last = {id, t: Date.now()}; save();
   render(`<article class="reader">
     <div class="ch-head">${sec.part ? `<div class="ch-part">${esc(sec.part)}</div>` : ''}${label ? `<div class="ch-num">${esc(label)}</div>` : ''}<h1>${esc(sec.title)}</h1>${sec.era ? `<div class="ch-era">${esc(sec.era)}</div>` : ''}
@@ -619,6 +941,7 @@ async function viewReader(id) {
   $('#hactions').onclick = e => {
     const a = e.target.closest('[data-act]'); if (!a) return;
     if (a.dataset.act === 'settings') readerSettings();
+    if (a.dataset.act === 'share') shareCard({kicker: `Volume ${n} · ${v.title}${label ? ' · ' + label : ''}`, title: sec.title, text: meta.teaser || sec.era || '', name: id});
     if (a.dataset.act === 'bookmark') { S.bookmarks.unshift({id, title: sec.title, pct: rec.pct || 0, t: Date.now()}); S.bookmarks = S.bookmarks.slice(0, 50); save(); toast('Bookmarked at ' + Math.round((rec.pct || 0) * 100) + '%'); }
   };
 }
@@ -660,7 +983,7 @@ function toggleSpeech(btn) {
 
 /* ================================================================ LEARN */
 function viewLearn() {
-  setHeader({title: 'Learn', sub: 'Interactive sessions · roots to the present', actions: streakChip()});
+  setHeader({title: 'Learn', sub: 'Interactive sessions · roots to the present', actions: searchBtn() + streakChip()});
   main.onclick = null;
   const due = dueCards();
   render(`<div class="grid2" style="margin-top:6px">
@@ -837,13 +1160,14 @@ async function viewQuickQuiz() {
 /* ================================================================ EXPLORE */
 const GROUPS = {trimurti: ['Trimurti', '#7a3b12'], devi: ['The Goddess', '#8c1c3a'], kailash: ['Family of Kailash', '#3e4a7a'], epic: ['Epic heroes', '#1f5f5b'], vedic: ['Vedic gods', '#7a5a12'], beings: ['Sages & beings', '#5a3e7a']};
 function viewExplore() {
-  setHeader({title: 'Explore', sub: 'Gods, places, festivals and the shape of time', actions: streakChip()});
+  setHeader({title: 'Explore', sub: 'Gods, places, festivals and the shape of time', actions: searchBtn() + streakChip()});
   main.onclick = null;
   const E = D.explore;
-  const tiles = [['gods', '🔱', 'Gods & Goddesses', E.deities.length + ' profiles'], ['avatars', '🐟', 'The Ten Avatars', 'Fish to Kalki'], ['timeline', '🕰', 'Timelines', 'Mythic and historical'],
-    ['places', '🛕', 'Sacred Places', E.places.length + ' tirthas'], ['festivals', '🪔', 'Festivals', E.festivals.length + ' through the year'], ['trees', '🌳', 'Family Trees', 'Who is whose child'],
+  const tiles = [['#/who', '👥', "Who's who", E.characters.length + ' characters'], ['#/map', '🗺️', 'Pilgrim Map', E.places.length + ' places, offline'],
+    ['gods', '🔱', 'Gods & Goddesses', E.deities.length + ' profiles'], ['avatars', '🐟', 'The Ten Avatars', 'Fish to Kalki'], ['timeline', '🕰', 'Timelines', 'Mythic and historical'],
+    ['places', '🛕', 'Sacred Places', E.places.length + ' tirthas'], ['festivals', '🪔', 'Festivals', 'Calendar and stories'], ['trees', '🌳', 'Family Trees', 'Who is whose child'],
     ['glossary', '📜', 'Glossary', E.glossary.length + ' Sanskrit words'], ['seeds', '🌱', 'Story Seeds', E.seeds.length + ' one-minute stories']];
-  render(`<div class="grid2" style="margin-top:8px">${tiles.map(t => `<a class="tile" href="#/explore/${t[0]}"><div class="ti">${t[1]}</div><b>${t[2]}</b><span>${t[3]}</span></a>`).join('')}</div>`);
+  render(`<div class="grid2" style="margin-top:8px">${tiles.map(t => `<a class="tile" href="${t[0].startsWith('#') ? t[0] : '#/explore/' + t[0]}"><div class="ti">${t[1]}</div><b>${t[2]}</b><span>${t[3]}</span></a>`).join('')}</div>`);
 }
 function viewExploreSection(sec) {
   const E = D.explore; main.onclick = null;
@@ -874,21 +1198,34 @@ function viewExploreSection(sec) {
     draw();
   } else if (sec === 'places') {
     setHeader({title: 'Sacred Places', sub: 'Tirthas: places to cross over', back});
-    const cats = ['All', 'Jyotirlinga', 'Char Dham', 'Shakti Peetha', 'Devi temple', 'Kumbh', 'Temple', 'Sacred'];
+    const cats = ['All', 'Jyotirlinga', 'Char Dham', 'Shakti Peetha', 'Devi temple', 'Kumbh', 'Temple', 'Sacred', 'Visited'];
     let c = 'All', q = '';
     const draw = () => {
-      const list = E.places.filter(p => (c === 'All' || p.cat.includes(c)) && (!q || (p.name + p.loc + p.deity).toLowerCase().includes(q)));
-      $('#pl').innerHTML = list.map(p => `<details class="pl" data-id="${esc(p.name)}"><summary><span style="font-size:22px">${p.cat.includes('Jyotir') ? '🔱' : p.cat.includes('Shakti') || p.cat.includes('Devi') ? '🌺' : p.cat.includes('Kumbh') ? '🏺' : p.cat.includes('Char') ? '🧭' : '🛕'}</span><span style="flex:1"><b>${esc(p.name)}</b><small>${esc(p.loc)} · ${esc(p.cat)}</small></span>${S.seen.places[p.name] ? '<span class="pill ok">✓</span>' : ''}</summary><div class="pbody"><p style="margin:0 0 6px"><b>${esc(p.deity)}</b></p><p style="margin:0 0 8px">${esc(p.note)}</p><div class="row wrap"><a class="btn soft" style="min-height:38px;padding:8px 12px;font-size:14px" target="_blank" rel="noopener" href="https://maps.apple.com/?q=${encodeURIComponent(p.name + ', ' + p.loc)}">Open in Maps</a></div>${refLink(p.ref, 'The story')}</div></details>`).join('') || '<div class="empty">No match</div>';
-      $$('details.pl').forEach(d => d.addEventListener('toggle', () => { if (d.open && !S.seen.places[d.dataset.id]) { S.seen.places[d.dataset.id] = today(); save(); checkBadges(); } }));
+      const list = E.places.filter(p => (c === 'All' || (c === 'Visited' ? S.visited[p.id] : p.cat.includes(c))) && (!q || fold(p.name + ' ' + p.loc + ' ' + p.deity).includes(q)));
+      $('#pl').innerHTML = list.length ? `<div class="card" style="padding:2px 12px">${list.map(p => `<a class="li" href="#/place/${p.id}"><span style="font-size:22px">${placeIcon(p)}</span><span class="lt"><b>${esc(p.name)}</b><small>${esc(p.loc)} · ${esc(p.cat)}</small></span>${S.visited[p.id] ? '<span class="pill ok">Visited</span>' : S.seen.places[p.name] ? '<span class="pill">Seen</span>' : ''}</a>`).join('')}</div>` : '<div class="empty">No match</div>';
     };
-    render(`<input class="search" placeholder="Search places, states, deities…" id="q"><div class="chips" style="margin-top:10px">${cats.map(x => `<button class="chip ${x === c ? 'on' : ''}" data-c="${x}">${x}</button>`).join('')}</div><div id="pl"></div>`);
-    $('#q').oninput = e => { q = e.target.value.toLowerCase().trim(); draw(); };
+    render(`<a class="card" href="#/map" style="display:flex;gap:12px;align-items:center;text-decoration:none;color:inherit"><span style="font-size:28px">🗺️</span><span style="flex:1"><b>See them on the map</b><span class="sub" style="display:block">${Object.keys(S.visited).length} of ${E.places.length} visited · works offline</span></span><span style="color:var(--accent);font-weight:700">→</span></a><input class="search" placeholder="Search places, states, deities…" id="q"><div class="chips" style="margin-top:10px">${cats.map(x => `<button class="chip ${x === c ? 'on' : ''}" data-c="${x}">${x}</button>`).join('')}</div><div id="pl"></div>`);
+    $('#q').oninput = e => { q = fold(e.target.value.trim()); draw(); };
     $$('[data-c]').forEach(b => b.onclick = () => { c = b.dataset.c; $$('[data-c]').forEach(x => x.classList.toggle('on', x === b)); draw(); });
     draw();
   } else if (sec === 'festivals') {
     setHeader({title: 'Festivals', sub: 'A year of stories', back});
-    const m = new Date().getMonth() + 1;
-    render(`<p class="sub" style="margin:6px 2px 12px">Most festivals follow the lunisolar calendar, so their dates move each year. Festivals in the dark half of a month have two month names: Gujarat and Maharashtra end the month at the new moon, much of North India at the full moon.</p>${E.festivals.map(f => `<div class="card" ${f.months.includes(m) ? 'style="border-color:var(--accent)"' : ''}>${f.months.includes(m) ? '<div class="kicker">Around now</div>' : ''}<h3>${esc(f.name)}</h3><div class="sub">${esc(f.month)} · ${esc(f.approx)} · ${esc(f.deity)}</div><p style="margin:10px 0 6px"><b>The story:</b> ${esc(f.story)}</p><p style="margin:0 0 6px"><b>How:</b> ${esc(f.how)}</p>${refLink(f.ref, 'Read the story')}</div>`).join('')}`);
+    let mode = upcomingFests().length ? 'upcoming' : 'all';
+    const draw = () => {
+      const box = $('#fx'), m = new Date().getMonth() + 1;
+      if (mode === 'upcoming') {
+        const up = upcomingFests();
+        box.innerHTML = `<div class="card"><div class="row" style="gap:12px"><span style="font-size:26px">📅</span><div style="flex:1;min-width:0"><b>Add them to your calendar</b><div class="sub">${up.length} all-day events until ${esc(up.length ? new Date(up[up.length - 1].e + 'T12:00:00').toLocaleDateString(undefined, {month: 'long', year: 'numeric'}) : '')}</div></div><a class="btn soft" href="data/festivals.ics" target="_blank" rel="noopener" style="min-height:40px;padding:8px 14px">Add</a></div></div>`
+          + up.map((o, i) => `<div class="card"><div class="row" style="gap:12px;align-items:flex-start">${dateBox(o.main)}<div style="flex:1;min-width:0"><div class="kicker">${whenLabel(o)}</div><h3 style="margin:0 0 2px">${esc(o.f.name)}</h3><div class="sub">${esc(fmtRange(o))}${o.s !== o.e ? ' · main day ' + esc(fmtDay(o.main)) : ''}</div></div></div><p style="margin:10px 0 6px">${esc(o.f.story)}</p>${o.f.note ? `<p class="sub" style="margin:0 0 6px">${esc(o.f.note)}</p>` : ''}${refLink(o.f.ref, 'Read the story')}<button class="share-btn" data-sf="${i}">${SHARE_SVG} Share</button></div>`).join('')
+          + `<p class="sub" style="margin:10px 2px">Dates follow the North Indian panchang; some regions keep a festival a day earlier or later. Checked against ${esc(D.explore.meta.festival_source.replace(/,? checked.*$/i, ''))}.</p>`;
+        $$('[data-sf]', box).forEach(b => b.onclick = () => { const o = up[+b.dataset.sf]; shareCard({kicker: 'Festival · ' + fmtRange(o), title: o.f.name, text: o.f.story, name: 'katha-festival'}); });
+      } else {
+        box.innerHTML = `<p class="sub" style="margin:6px 2px 12px">Most festivals follow the lunisolar calendar, so their dates move each year. Festivals in the dark half of a month have two month names: Gujarat and Maharashtra end the month at the new moon, much of North India at the full moon.</p>${E.festivals.map(f => `<div class="card" ${f.months.includes(m) ? 'style="border-color:var(--accent)"' : ''}>${f.months.includes(m) ? '<div class="kicker">Around now</div>' : ''}<h3>${esc(f.name)}</h3><div class="sub">${esc(f.month)} · ${esc(f.approx)} · ${esc(f.deity)}</div><p style="margin:10px 0 6px"><b>The story:</b> ${esc(f.story)}</p><p style="margin:0 0 6px"><b>How:</b> ${esc(f.how)}</p>${refLink(f.ref, 'Read the story')}</div>`).join('')}`;
+      }
+    };
+    render(`<div class="seg" style="margin:6px 0 4px"><button data-m="upcoming" class="${mode === 'upcoming' ? 'on' : ''}">Upcoming</button><button data-m="all" class="${mode === 'all' ? 'on' : ''}">All festivals</button></div><div id="fx"></div>`);
+    $$('[data-m]').forEach(b => b.onclick = () => { mode = b.dataset.m; $$('[data-m]').forEach(x => x.classList.toggle('on', x === b)); draw(); main.scrollTop = 0; });
+    draw();
   } else if (sec === 'trees') {
     setHeader({title: 'Family Trees', sub: 'Who is whose child', back});
     const tree = t => { let html = '<ul>', depth = 0; t.nodes.forEach(([d, label], i) => { if (i) { if (d > depth) html += '<ul>'.repeat(d - depth); else { html += '</li>'; if (d < depth) html += '</ul></li>'.repeat(depth - d); } } html += `<li>${esc(label)}`; depth = d; }); html += '</li>' + '</ul></li>'.repeat(depth) + '</ul>'; return html; };
@@ -900,7 +1237,8 @@ function viewExploreSection(sec) {
     $('#q').oninput = e => draw(e.target.value.toLowerCase().trim()); draw('');
   } else if (sec === 'seeds') {
     setHeader({title: 'Story Seeds', sub: 'One-minute stories', back});
-    render(E.seeds.map(s => `<div class="card"><h3>${esc(s.title)}</h3><p class="seed" style="margin:0 0 6px">${esc(s.text)}</p>${refLink(s.ref, 'The full story')}</div>`).join(''));
+    render(E.seeds.map((s, i) => `<div class="card"><h3>${esc(s.title)}</h3><p class="seed" style="margin:0 0 6px">${esc(s.text)}</p>${refLink(s.ref, 'The full story')}<button class="share-btn" data-ss="${i}">${SHARE_SVG} Share</button></div>`).join(''));
+    main.onclick = e => { const b = e.target.closest('[data-ss]'); if (b) { const s = E.seeds[+b.dataset.ss]; shareCard({kicker: 'Story seed', title: s.title, text: s.text, name: 'katha-story'}); } };
   } else location.replace('#/explore');
 }
 function viewDeity(id) {
@@ -930,7 +1268,7 @@ function viewMe() {
   render(`<div class="card"><div class="lvl">${ring(lv.pct, lv.i + 1)}<div style="flex:1"><div class="kicker" style="margin:0">Level ${lv.i + 1} · ${lv.name}</div><b style="font-size:20px;font-family:var(--serif)">${lv.en}</b><div class="sub">${S.xp} XP${lv.next ? ` · ${lv.next[0] - S.xp} XP to ${lv.next[1]}` : ' · the highest level'}</div></div></div>
       <div style="margin-top:14px" class="row"><span class="pill acc">🔥 ${streakNow()}-day streak</span><span class="pill">Best ${Math.max(S.streak.n, streakNow())}</span></div>
       <div style="margin-top:14px"><div class="heat">${cells.join('')}</div><p class="sub" style="margin:6px 0 0">The last 12 weeks</p></div></div>
-    <div class="grid2"><div class="stat"><b>${readDone()}</b><small>chapters finished</small></div><div class="stat"><b>${wordsRead.toLocaleString()}</b><small>words read</small></div><div class="stat"><b>${sessDone}/${D.learn.sessions.length}</b><small>sessions done</small></div><div class="stat"><b>${S.stats.total ? Math.round(S.stats.ok / S.stats.total * 100) : 0}%</b><small>quiz accuracy (${S.stats.ok}/${S.stats.total})</small></div><div class="stat"><b>${mastered()}</b><small>cards mastered</small></div><div class="stat"><b>${Object.keys(S.badges).length}/${BADGES.length}</b><small>badges</small></div></div>
+    <div class="grid2"><div class="stat"><b>${readDone()}</b><small>chapters finished</small></div><div class="stat"><b>${wordsRead.toLocaleString()}</b><small>words read</small></div><div class="stat"><b>${sessDone}/${D.learn.sessions.length}</b><small>sessions done</small></div><div class="stat"><b>${S.stats.total ? Math.round(S.stats.ok / S.stats.total * 100) : 0}%</b><small>quiz accuracy (${S.stats.ok}/${S.stats.total})</small></div><div class="stat"><b>${mastered()}</b><small>cards mastered</small></div><div class="stat"><b>${Object.keys(S.badges).length}/${BADGES.length}</b><small>badges</small></div><a class="stat" href="#/map" style="text-decoration:none;color:inherit"><b>${Object.keys(S.visited).length}/${D.explore.places.length}</b><small>sacred places visited</small></a><a class="stat" href="#/who" style="text-decoration:none;color:inherit"><b>${D.explore.characters.length}</b><small>characters in Who's who</small></a></div>
     <h2 class="sec">Badges</h2><div class="badges">${BADGES.map(b => `<div class="badge ${S.badges[b.id] ? '' : 'locked'}"><div class="bi">${b.i}</div><b>${b.n}</b><small>${S.badges[b.id] ? fmtDate(S.badges[b.id]) : b.d}</small></div>`).join('')}</div>
     <h2 class="sec">Bookmarks</h2>${S.bookmarks.length ? `<div class="card" style="padding:2px 14px">${S.bookmarks.map((b, i) => `<div class="li"><a class="lt" href="#/read/${b.id}" data-bm="${i}" style="text-decoration:none;color:inherit"><b>${esc(b.title)}</b><small>${Math.round(b.pct * 100)}% · ${fmtDate(isoOf(new Date(b.t)))}</small></a><button class="hbtn" data-del="${i}" aria-label="Delete bookmark">✕</button></div>`).join('')}</div>` : '<p class="sub">Tap 🔖 while reading to save your place.</p>'}
     <a class="card" href="#/journal" style="display:block;text-decoration:none;color:inherit"><div class="kicker">Journal</div><b>${S.journal.length} reflection${S.journal.length === 1 ? '' : 's'}</b><p class="sub" style="margin:4px 0 0">Your answers to the reflection questions in each session.</p></a>`);

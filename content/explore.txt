@@ -547,58 +547,58 @@ Early 12th century | Angkor Wat | King Suryavarman II builds the largest religio
 2025 | Maha Kumbh at Prayagraj | Officials count over 660 million visits between 13 January and 26 February.
 
 ## places
-# name | category | location | deity | note | ref
-Somnath | Jyotirlinga | Prabhas Patan, Gujarat | Shiva | The first Jyotirlinga, where the cursed Moon was healed. Rebuilt many times, most recently in 1951. | v1c06
-Mallikarjuna | Jyotirlinga | Srisailam, Andhra Pradesh | Shiva and Parvati | Where Shiva and Parvati came to be near Kartikeya after he left Kailash in hurt. | v2c16
-Mahakaleshwar | Jyotirlinga | Ujjain, Madhya Pradesh | Shiva as Lord of Time | Famous for the dawn Bhasma Aarti, offered with sacred ash. | v2c16
-Omkareshwar | Jyotirlinga | Mandhata island, Madhya Pradesh | Shiva | An island in the Narmada said to be shaped like the syllable Om. | v2c16
-Kedarnath | Jyotirlinga | Rudraprayag, Uttarakhand | Shiva | Shiva hid as a bull from the Pandavas; here his hump remained. | v2c16
-Bhimashankar | Jyotirlinga | Pune district, Maharashtra | Shiva | Shiva defeated the demon Bhima, son of Kumbhakarna; source of the Bhima river. | v2c16
-Kashi Vishwanath | Jyotirlinga | Varanasi, Uttar Pradesh | Shiva as Lord of the Universe | Avimukta, the city Shiva never leaves. | v2c15
-Trimbakeshwar | Jyotirlinga | Nashik, Maharashtra | Shiva | Near the source of the Godavari; the lingam has three faces for the Trimurti. | v2c16
-Vaidyanath | Jyotirlinga | Deoghar, Jharkhand | Shiva the Physician | Linked to Ravana's devotion; Shiva as the healer. | v2c16
-Nageshwar | Jyotirlinga | Near Dwarka, Gujarat | Shiva | Shiva freed his devotee Supriya from the demon Daruka. | v2c16
-Rameswaram | Jyotirlinga · Char Dham | Ramanathapuram, Tamil Nadu | Shiva | Rama worshipped Shiva here; the temple has some of the longest corridors in India. | v2c16
-Grishneshwar | Jyotirlinga | Near Ellora, Maharashtra | Shiva | Shiva restored the son of his devotee Ghushma. | v2c16
-Badrinath | Char Dham | Chamoli, Uttarakhand | Vishnu as Badrinarayan | Where Nara and Narayana performed penance; Lakshmi shaded Vishnu as a badri tree. | vol5
-Dwarka | Char Dham | Devbhumi Dwarka, Gujarat | Krishna as Dwarkadhish | Krishna's city on the sea; the temple flag is changed several times a day. | vol8
-Puri | Char Dham | Odisha | Jagannath | Home of the Rath Yatra, when the deities ride huge chariots through the street. | vol8
-Ambaji | Shakti Peetha | Banaskantha, Gujarat | Amba Mata | Tradition says Sati's heart fell here; worshipped as a yantra, not an image. | v2c06
-Pavagadh | Devi temple | Panchmahal, Gujarat | Mahakali | A hilltop shrine within the Champaner-Pavagadh UNESCO World Heritage Site. | vol3
-Kamakhya | Shakti Peetha | Guwahati, Assam | Kamakhya | A great centre of Tantric worship on Nilachal hill. | v2c06
-Kalighat | Shakti Peetha | Kolkata, West Bengal | Kali | The goddess's temple that gave Calcutta, some say, its name. | vol3
-Hinglaj | Shakti Peetha | Lasbela, Balochistan, Pakistan | Hinglaj Mata | A cave shrine in Pakistan, still visited by Hindu pilgrims every year. | v2c06
-Jwalamukhi | Shakti Peetha | Kangra, Himachal Pradesh | Jwala Devi | The goddess is worshipped as natural flames burning from the rock. | v2c06
-Vaishno Devi | Devi temple | Trikuta hills, Jammu and Kashmir | Vaishno Devi | A cave shrine reached by a long climb, one of India's most visited pilgrimages. | vol3
-Meenakshi | Devi temple | Madurai, Tamil Nadu | Meenakshi and Sundareshwarar | A temple city of towering, painted gopurams. | vol3
-Kanyakumari | Devi temple | Tamil Nadu | Kanya Kumari | The virgin goddess at the southern tip of India, where three seas meet. | vol3
-Prayagraj | Kumbh | Uttar Pradesh | The Triveni Sangam | Where Ganga, Yamuna and the hidden Saraswati meet; host of the Maha Kumbh. | v1c14
-Haridwar | Kumbh | Uttarakhand | Ganga | Where the Ganga leaves the mountains; evening aarti at Har ki Pauri. | v1c14
-Ujjain | Kumbh | Madhya Pradesh | Mahakal | One of the four places where drops of amrita fell. | v1c14
-Nashik | Kumbh | Maharashtra | Godavari | Kumbh city on the Godavari; Panchavati of the Ramayana is here. | v1c14
-Tirumala Tirupati | Temple | Andhra Pradesh | Venkateswara | One of the most visited temples in the world; many pilgrims offer their hair. | vol5
-Ayodhya | Sacred city | Uttar Pradesh | Rama | Birthplace of Rama, on the Sarayu river. | vol6
-Mathura and Vrindavan | Sacred city | Uttar Pradesh | Krishna | Krishna's birthplace and the forest of his childhood. | vol8
-Pushkar | Temple | Ajmer, Rajasthan | Brahma | Home of one of the very few Brahma temples, beside a sacred lake. | v1c04
-Kailash–Mansarovar | Sacred mountain | Tibet | Shiva | The abode of Shiva; pilgrims walk around the mountain, never climb it. | v2c11
-Pashupatinath | Temple | Kathmandu, Nepal | Shiva as Lord of Animals | Nepal's greatest Shiva temple, on the Bagmati river. | v2c01
-Chidambaram | Temple | Tamil Nadu | Nataraja | Where Shiva performs his cosmic dance; the sanctum holds "space" itself. | v2c12
-Sabarimala | Temple | Pathanamthitta, Kerala | Ayyappa | A forest pilgrimage undertaken after a 41-day vow. | vol4
-Palani | Temple | Tamil Nadu | Murugan | Where the young god settled after losing the race around the world. | vol4
-Gokarna | Temple | Karnataka | Shiva (Mahabaleshwar) | Where Ganesha tricked Ravana into setting down the atmalinga. | vol4
-Dakor | Temple | Kheda, Gujarat | Ranchhodraiji (Krishna) | A devotee's Krishna who, legend says, came from Dwarka to stay. | vol8
-Girnar | Sacred mountain | Junagadh, Gujarat | Dattatreya and Amba | Thousands of steps lead past Jain and Hindu shrines to Dattatreya's peak. | vol3
-Modhera | Temple | Mehsana, Gujarat | Surya | An 11th-century sun temple with a great stepped tank. | v1c15
-Konark | Temple | Odisha | Surya | The sun's chariot carved in stone, with twelve pairs of wheels. | v1c15
-Angkor Wat | Temple | Siem Reap, Cambodia | Vishnu | The largest religious monument on earth, with a famous relief of the churning of the ocean. | v1c11
-Prambanan | Temple | Java, Indonesia | Shiva, Vishnu, Brahma | A 9th-century temple complex with Ramayana reliefs. | vol6
-Batu Caves | Temple | Selangor, Malaysia | Murugan | A giant golden statue at the foot of 272 steps; centre of Thaipusam. | vol4
-Tiruvannamalai | Temple · Fire lingam | Tamil Nadu | Shiva as Arunachaleshvara | The red hill said to be the pillar of fire; the Karthigai Deepam beacon is lit on its summit. | v2c11
-Kanchipuram Ekambareshvara | Temple · Earth lingam | Tamil Nadu | Shiva, Lord of the single mango tree | Where Parvati held a sand lingam through a flood. | v2c11
-Thirukkadaiyur | Temple | Mayiladuthurai, Tamil Nadu | Shiva as Amritaghateshvara | Markandeya held the lingam here as Yama's noose fell; famous for 60th and 80th birthday rites. | v2c14
-Srikalahasti | Temple · Air lingam | Tirupati district, Andhra Pradesh | Shiva as Kalahastishvara | Named for a spider, a serpent and an elephant; the hunter Kannappa gave his eye here. | v2c16
-Ellora Kailasa temple | Rock-cut temple | Chhatrapati Sambhajinagar district, Maharashtra | Shiva | A whole temple carved down into a hill in the 8th century; Ravana shakes Kailash on its wall. | v2i1
-Triyuginarayan | Temple | Rudraprayag, Uttarakhand | Vishnu; the wedding of Shiva and Parvati | A fire said to have burned since it witnessed Shiva and Parvati's wedding. | v2c10
+# name | category | location | deity | note | ref | lat,lon
+Somnath | Jyotirlinga | Prabhas Patan, Gujarat | Shiva | The first Jyotirlinga, where the cursed Moon was healed. Rebuilt many times, most recently in 1951. | v1c06 | 20.888,70.401
+Mallikarjuna | Jyotirlinga | Srisailam, Andhra Pradesh | Shiva and Parvati | Where Shiva and Parvati came to be near Kartikeya after he left Kailash in hurt. | v2c16 | 16.074,78.868
+Mahakaleshwar | Jyotirlinga | Ujjain, Madhya Pradesh | Shiva as Lord of Time | Famous for the dawn Bhasma Aarti, offered with sacred ash. | v2c16 | 23.183,75.768
+Omkareshwar | Jyotirlinga | Mandhata island, Madhya Pradesh | Shiva | An island in the Narmada said to be shaped like the syllable Om. | v2c16 | 22.246,76.151
+Kedarnath | Jyotirlinga | Rudraprayag, Uttarakhand | Shiva | Shiva hid as a bull from the Pandavas; here his hump remained. | v2c16 | 30.735,79.067
+Bhimashankar | Jyotirlinga | Pune district, Maharashtra | Shiva | Shiva defeated the demon Bhima, son of Kumbhakarna; source of the Bhima river. | v2c16 | 19.072,73.536
+Kashi Vishwanath | Jyotirlinga | Varanasi, Uttar Pradesh | Shiva as Lord of the Universe | Avimukta, the city Shiva never leaves. | v2c15 | 25.311,83.011
+Trimbakeshwar | Jyotirlinga | Nashik, Maharashtra | Shiva | Near the source of the Godavari; the lingam has three faces for the Trimurti. | v2c16 | 19.932,73.531
+Vaidyanath | Jyotirlinga | Deoghar, Jharkhand | Shiva the Physician | Linked to Ravana's devotion; Shiva as the healer. | v2c16 | 24.492,86.7
+Nageshwar | Jyotirlinga | Near Dwarka, Gujarat | Shiva | Shiva freed his devotee Supriya from the demon Daruka. | v2c16 | 22.336,69.087
+Rameswaram | Jyotirlinga · Char Dham | Ramanathapuram, Tamil Nadu | Shiva | Rama worshipped Shiva here; the temple has some of the longest corridors in India. | v2c16 | 9.288,79.317
+Grishneshwar | Jyotirlinga | Near Ellora, Maharashtra | Shiva | Shiva restored the son of his devotee Ghushma. | v2c16 | 20.025,75.17
+Badrinath | Char Dham | Chamoli, Uttarakhand | Vishnu as Badrinarayan | Where Nara and Narayana performed penance; Lakshmi shaded Vishnu as a badri tree. | vol5 | 30.744,79.493
+Dwarka | Char Dham | Devbhumi Dwarka, Gujarat | Krishna as Dwarkadhish | Krishna's city on the sea; the temple flag is changed several times a day. | vol8 | 22.238,68.968
+Puri | Char Dham | Odisha | Jagannath | Home of the Rath Yatra, when the deities ride huge chariots through the street. | vol8 | 19.805,85.818
+Ambaji | Shakti Peetha | Banaskantha, Gujarat | Amba Mata | Tradition says Sati's heart fell here; worshipped as a yantra, not an image. | v2c06 | 24.335,72.851
+Pavagadh | Devi temple | Panchmahal, Gujarat | Mahakali | A hilltop shrine within the Champaner-Pavagadh UNESCO World Heritage Site. | vol3 | 22.462,73.512
+Kamakhya | Shakti Peetha | Guwahati, Assam | Kamakhya | A great centre of Tantric worship on Nilachal hill. | v2c06 | 26.166,91.705
+Kalighat | Shakti Peetha | Kolkata, West Bengal | Kali | The goddess's temple that gave Calcutta, some say, its name. | vol3 | 22.52,88.342
+Hinglaj | Shakti Peetha | Lasbela, Balochistan, Pakistan | Hinglaj Mata | A cave shrine in Pakistan, still visited by Hindu pilgrims every year. | v2c06 | 25.514,65.517
+Jwalamukhi | Shakti Peetha | Kangra, Himachal Pradesh | Jwala Devi | The goddess is worshipped as natural flames burning from the rock. | v2c06 | 31.876,76.326
+Vaishno Devi | Devi temple | Trikuta hills, Jammu and Kashmir | Vaishno Devi | A cave shrine reached by a long climb, one of India's most visited pilgrimages. | vol3 | 33.03,74.949
+Meenakshi | Devi temple | Madurai, Tamil Nadu | Meenakshi and Sundareshwarar | A temple city of towering, painted gopurams. | vol3 | 9.919,78.119
+Kanyakumari | Devi temple | Tamil Nadu | Kanya Kumari | The virgin goddess at the southern tip of India, where three seas meet. | vol3 | 8.078,77.541
+Prayagraj | Kumbh | Uttar Pradesh | The Triveni Sangam | Where Ganga, Yamuna and the hidden Saraswati meet; host of the Maha Kumbh. | v1c14 | 25.424,81.885
+Haridwar | Kumbh | Uttarakhand | Ganga | Where the Ganga leaves the mountains; evening aarti at Har ki Pauri. | v1c14 | 29.956,78.17
+Ujjain | Kumbh | Madhya Pradesh | Mahakal | One of the four places where drops of amrita fell. | v1c14 | 23.188,75.762
+Nashik | Kumbh | Maharashtra | Godavari | Kumbh city on the Godavari; Panchavati of the Ramayana is here. | v1c14 | 20.008,73.792
+Tirumala Tirupati | Temple | Andhra Pradesh | Venkateswara | One of the most visited temples in the world; many pilgrims offer their hair. | vol5 | 13.683,79.347
+Ayodhya | Sacred city | Uttar Pradesh | Rama | Birthplace of Rama, on the Sarayu river. | vol6 | 26.799,82.204
+Mathura and Vrindavan | Sacred city | Uttar Pradesh | Krishna | Krishna's birthplace and the forest of his childhood. | vol8 | 27.53,77.68
+Pushkar | Temple | Ajmer, Rajasthan | Brahma | Home of one of the very few Brahma temples, beside a sacred lake. | v1c04 | 26.488,74.552
+Kailash–Mansarovar | Sacred mountain | Tibet | Shiva | The abode of Shiva; pilgrims walk around the mountain, never climb it. | v2c11 | 31.067,81.312
+Pashupatinath | Temple | Kathmandu, Nepal | Shiva as Lord of Animals | Nepal's greatest Shiva temple, on the Bagmati river. | v2c01 | 27.71,85.349
+Chidambaram | Temple | Tamil Nadu | Nataraja | Where Shiva performs his cosmic dance; the sanctum holds "space" itself. | v2c12 | 11.399,79.693
+Sabarimala | Temple | Pathanamthitta, Kerala | Ayyappa | A forest pilgrimage undertaken after a 41-day vow. | vol4 | 9.435,77.081
+Palani | Temple | Tamil Nadu | Murugan | Where the young god settled after losing the race around the world. | vol4 | 10.438,77.52
+Gokarna | Temple | Karnataka | Shiva (Mahabaleshwar) | Where Ganesha tricked Ravana into setting down the atmalinga. | vol4 | 14.548,74.319
+Dakor | Temple | Kheda, Gujarat | Ranchhodraiji (Krishna) | A devotee's Krishna who, legend says, came from Dwarka to stay. | vol8 | 22.753,73.149
+Girnar | Sacred mountain | Junagadh, Gujarat | Dattatreya and Amba | Thousands of steps lead past Jain and Hindu shrines to Dattatreya's peak. | vol3 | 21.528,70.53
+Modhera | Temple | Mehsana, Gujarat | Surya | An 11th-century sun temple with a great stepped tank. | v1c15 | 23.583,72.133
+Konark | Temple | Odisha | Surya | The sun's chariot carved in stone, with twelve pairs of wheels. | v1c15 | 19.888,86.095
+Angkor Wat | Temple | Siem Reap, Cambodia | Vishnu | The largest religious monument on earth, with a famous relief of the churning of the ocean. | v1c11 | 13.412,103.867
+Prambanan | Temple | Java, Indonesia | Shiva, Vishnu, Brahma | A 9th-century temple complex with Ramayana reliefs. | vol6 | -7.752,110.491
+Batu Caves | Temple | Selangor, Malaysia | Murugan | A giant golden statue at the foot of 272 steps; centre of Thaipusam. | vol4 | 3.238,101.684
+Tiruvannamalai | Temple · Fire lingam | Tamil Nadu | Shiva as Arunachaleshvara | The red hill said to be the pillar of fire; the Karthigai Deepam beacon is lit on its summit. | v2c11 | 12.231,79.068
+Kanchipuram Ekambareshvara | Temple · Earth lingam | Tamil Nadu | Shiva, Lord of the single mango tree | Where Parvati held a sand lingam through a flood. | v2c11 | 12.848,79.7
+Thirukkadaiyur | Temple | Mayiladuthurai, Tamil Nadu | Shiva as Amritaghateshvara | Markandeya held the lingam here as Yama's noose fell; famous for 60th and 80th birthday rites. | v2c14 | 11.071,79.828
+Srikalahasti | Temple · Air lingam | Tirupati district, Andhra Pradesh | Shiva as Kalahastishvara | Named for a spider, a serpent and an elephant; the hunter Kannappa gave his eye here. | v2c16 | 13.75,79.699
+Ellora Kailasa temple | Rock-cut temple | Chhatrapati Sambhajinagar district, Maharashtra | Shiva | A whole temple carved down into a hill in the 8th century; Ravana shakes Kailash on its wall. | v2i1 | 20.024,75.179
+Triyuginarayan | Temple | Rudraprayag, Uttarakhand | Vishnu; the wedding of Shiva and Parvati | A fire said to have burned since it witnessed Shiva and Parvati's wedding. | v2c10 | 30.596,78.973
 
 ## festivals
 # name | hindu month | approx | months | deity | story | how | ref
