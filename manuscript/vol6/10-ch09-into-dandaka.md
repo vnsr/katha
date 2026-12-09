@@ -172,11 +172,11 @@ And the short, fierce old sage looked at Rama with eyes that had seen the beginn
 "It will not be quiet there. But it is where you have to be."
 
 :::roots
-The departure from Chitrakoot, the visit to **Atri** and **Anasuya**, Anasuya's never-fading gifts to Sita and Sita's telling of her wedding, the rakshasa **Viradha** and his burial, the heap of bones and Rama's promise to the sages, **Sita**'s warning about the three wrongs and the story of the sage and the sword, the ten years among the hermitages, the visit to **Agastya**, the story of **Ilvala** and **Vatapi**, Agastya's gifts of Vishnu's bow, Brahma's arrow, Indra's inexhaustible quivers and a sword, and his advice to live at **Panchavati** on the **Godavari** are told in the **Valmiki Ramayana** (Ayodhya Kanda, chapters 116 to 119, and Aranya Kanda, chapters 1 to 13).
+The departure from Chitrakoot, the visit to **Atri** and **Anasuya**, Anasuya's never-fading gifts to Sita and Sita's telling of her wedding, the rakshasa **Viradha** and his burial, the remains of the murdered sages (a heap of bones, in Tulsidas's telling) and Rama's promise to protect them, **Sita**'s warning about the three wrongs and the story of the sage and the sword, the ten years among the hermitages, the visit to **Agastya**, the story of **Ilvala** and **Vatapi**, Agastya's gifts of Vishnu's bow, Brahma's arrow, Indra's inexhaustible quivers and a sword, and his advice to live at **Panchavati** on the **Godavari** are told in the **Valmiki Ramayana** (Ayodhya Kanda, chapters 116 to 119, and Aranya Kanda, chapters 1 to 13).
 :::
 
 :::today
-**Chitrakoot**, on the border of Uttar Pradesh and Madhya Pradesh, is one of the most visited Ramayana sites. Pilgrims walk the *parikrama* path of about 5 km round **Kamadgiri**, the hill at its heart, and visit the **Sati Anusuya** ashram upstream on the Mandakini, which tradition says Anasuya brought down from heaven. Tulsidas is said to have written part of his Ramcharitmanas there.
+**Chitrakoot**, on the border of Uttar Pradesh and Madhya Pradesh, is one of the most visited Ramayana sites. Pilgrims walk the *parikrama* path of about 5 km round **Kamadgiri**, the hill at its heart, and visit the **Sati Anusuya** ashram upstream on the Mandakini, which tradition says Anasuya brought down from heaven. Tradition says that the poet Tulsidas saw Rama there, at Ram Ghat on the Mandakini.
 :::
 
 :::word

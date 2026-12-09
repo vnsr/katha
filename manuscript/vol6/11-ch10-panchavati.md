@@ -69,7 +69,7 @@ And she stopped dead.
 
 "The old poem," said Sauti, "puts it like this. Rama was beautiful, and she was ugly. He was slim, and she was pot-bellied. His eyes were large, and hers were crooked. His hair was fine, and hers was copper-red and wild. His voice was gentle, and hers was harsh. He was young, and she was old. He was courteous, and she was rude. He was good, and she was wicked.
 
-"The later poets, especially in the south, did not like that. They said that when she came out of the trees, she had made herself into the loveliest young woman anyone had ever seen, as rakshasas can, and walked towards him smiling, with flowers in her hair."
+"The poets who come after, especially in the south, will not like that. They will say that when she came out of the trees, she had made herself into the loveliest young woman anyone had ever seen, as rakshasas can, and walked towards him smiling, with flowers in her hair."
 
 "Which was it?" said the young bride.
 
@@ -127,7 +127,7 @@ There was a long silence round the fire at Naimisha.
 
 They both looked at Sauti.
 
-"You are both right," said Sauti. "And so is the old poem, which has Rama say, before he raises his hand, *we should never have joked with her*. He knew. The poem knew. It does not make its heroes perfect. That is why people still argue about it, three thousand years later, round fires like this one."
+"You are both right," said Sauti. "And so is the old poem, which has Rama say, before he raises his hand, *we should never have joked with her*. He knew. The poem knew. It does not make its heroes perfect. That is why people argue about it round fires like this one, and why they always will."
 
 On the near side of the fire, the young sage had his chin in his hands, frowning.
 
