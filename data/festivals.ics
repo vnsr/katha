@@ -393,4 +393,27 @@ DESCRIPTION:Six days of fasting end with Murugan's victory over Surapadman.
  wedding. Main day: 4 November. Soorasamharam at Tiruchendur on 4 November.
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:narasimha-jayanti-2027-05-18@katha
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:Narasimha Jayanti
+DESCRIPTION:Vishnu bursts from a pillar at twilight as the man-lion to save
+  Prahlada. A fast until dusk\, then evening worship\; great festivals at A
+ hobilam and Simhachalam. Worship at dusk\, the hour the man-lion appeared.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ganga-dussehra-2027-06-13@katha
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+SUMMARY:Ganga Dussehra
+DESCRIPTION:The Ganga comes down from heaven after Bhagiratha's penance\, c
+ aught in Shiva's hair. Bathing in the river\, evening aarti and lamps floa
+ ted on the water at Haridwar and Varanasi. The tenth day of the bright hal
+ f of Jyeshtha.
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

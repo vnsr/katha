@@ -109,7 +109,8 @@ era: Satya Yuga to Treta Yuga
 motif: discus
 c1: #1f5f5b
 c2: #0a2321
-status: writing
+status: ready
+print_pages: 237
 tagline: Two gatekeepers were cursed to be born as Vishnu's enemies. They chose to be born three times as his enemies rather than seven times as his friends.
 synopsis: Jaya and Vijaya's curse sets off a chain that runs through the whole saga. A boar dives to the bottom of the cosmic ocean, a lion-man bursts from a pillar at twilight, and a dwarf measures the universe in three steps. Prahlada, Dhruva, Gajendra and Ambarisha show what devotion can do. Then the line of the Sun: Harishchandra who would not lie, Trishanku hanging upside down in his private heaven, sixty thousand princes burned to ash, and Bhagiratha bringing the Ganga down from the sky. And far to the south, a ten-headed child is born.
 ch: 1 | The Cursed Gatekeepers | Jaya and Vijaya bar the door to the wrong visitors.

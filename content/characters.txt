@@ -10,7 +10,7 @@ Shiva | Rudra, Mahadeva, Shankara, Bholenath, Nataraja, Pashupati, Neelakantha, 
 Indra | Shakra | gods | King of the gods, wielder of the thunderbolt, forever losing his throne and needing someone else to win it back.
 Agni |  | gods | The fire god, the mouth of the gods: every offering reaches heaven through him.
 Vayu |  | gods | The wind and the breath of life, and in a later age the father of Hanuman.
-Surya |  | gods | The sun god, crossing the sky every day in a chariot driven by Aruna.
+Surya | Savitr | gods | The sun god, crossing the sky every day in a chariot driven by Aruna.
 Varuna |  | gods | Lord of the waters and of the order that keeps the world true.
 Chandra | Soma | gods | The Moon, husband of the twenty-seven star sisters, cursed by Daksha to wane and cured at Somnath.
 Yama |  | gods | The first being who ever died, now king of the dead and judge of dharma; Shiva kicked him at Tirukkadaiyur.
@@ -29,6 +29,10 @@ Hanuman |  | gods | The son of the Wind, whom many traditions call Shiva himself
 Ayyappa | Manikandan, Hariharaputra, Shasta | gods | The son of Shiva and Mohini, found by a river with a bell at his throat, who sits in meditation at Sabarimala.
 Shani |  | gods | The dark god of the planet Saturn, whose glance, in one telling, took away the baby Ganesha's head.
 Parashurama |  | gods | The axe-bearing warrior-sage, one of Vishnu's descents, whose axe cost Ganesha a tusk.
+Varaha |  | gods | Vishnu's boar descent, who dived to the bottom of the cosmic ocean and brought the Earth up on his tusk.
+Narasimha |  | gods | Vishnu's man-lion descent, who burst from a pillar at twilight to save Prahlada.
+Vamana | Trivikrama | gods | Vishnu's dwarf descent, who asked King Bali for three steps of land and covered the universe.
+Ashvins |  | gods | The twin horsemen of the morning, physicians of the gods.
 
 ## goddesses
 Lakshmi | Mahalakshmi | goddesses | Goddess of fortune and beauty, who rose from the churning ocean and chose Vishnu.
@@ -68,6 +72,7 @@ Riddhi and Siddhi | Riddhi, Siddhi, Buddhi | goddesses | Prosperity and success:
 Santoshi | Santoshi Mata | goddesses | Ganesha's daughter, the goddess of contentment, made so that Shubh and Labh would have a sister.
 Malikappuram |  | goddesses | The woman freed from the she-buffalo Mahishi, who waits for the year with no new pilgrims to Sabarimala.
 Kaveri |  | goddesses | The great river of the south, carried in Agastya's water-pot until a crow tipped it over.
+Ushas |  | goddesses | The Dawn, the last of the gods Shunahshepa prayed to, who untied his ropes.
 
 ## sages
 Narada |  | sages | The wandering sage with a veena, who carries news, starts quarrels and read Parvati's palm.
@@ -91,6 +96,13 @@ Medhas |  | sages | The forest sage who tells a ruined king and a merchant the s
 Aurva |  | sages | A sage of Bhrigu's family, born angry; his fire, carried underground by Saraswati, sleeps under the sea.
 Vyasa |  | sages | The sage who composed the Mahabharata and needed a scribe who would never stop.
 Vamadeva |  | sages | The proud old sage who cursed a heavenly musician to become a mouse.
+Vishvamitra | Kaushika | sages | A king who became a sage to outdo Vasishtha, built Trishanku a heaven of new stars and received the Gayatri.
+Jamadagni |  | sages | The fierce sage of Bhrigu's line, father of Parashurama.
+Kapila |  | sages | The meditating sage, counted among Vishnu's descents, whose opened eyes burned Sagara's sixty thousand sons to ash.
+Jahnu |  | sages | The sage who drank the Ganga and let her out through his ears, so she is called Jahnavi.
+Pulastya |  | sages | One of Brahma's mind-born sages, grandfather of Kubera and Ravana.
+Vishrava |  | sages | Son of Pulastya, father of Kubera and, by Kaikesi, of Ravana, Kumbhakarna, Shurpanakha and Vibhishana.
+Shunahshepa | Devarata | sages | The boy sold to be sacrificed, who prayed until the Dawn untied him, and was adopted by Vishvamitra.
 
 ## mortals
 Daksha |  | mortals | Brahma's son and Sati's father, whose pride turned a sacrifice into a funeral; he ended up with a goat's head.
@@ -125,6 +137,29 @@ Vavar |  | mortals | A warrior who fought Ayyappa and became his closest friend;
 Morya Gosavi | Morya | mortals | The saint whose name is shouted with Ganesha's: Ganpati Bappa, Morya!
 Bal Gangadhar Tilak | Lokmanya Tilak, Tilak | mortals | The Pune editor who brought Ganesha out of the house and into the street in 1893.
 Bhausaheb Rangari |  | mortals | A Pune physician credited with setting up a public Ganesha in 1892.
+Dhruva |  | mortals | The five-year-old prince whose penance made him the pole star.
+Uttanapada |  | mortals | Son of Manu, the king whose two queens were Suniti and Suruchi; father of Dhruva.
+Suniti |  | mortals | Dhruva's gentle mother, the queen the king neglected.
+Suruchi |  | mortals | Dhruva's stepmother, the favourite queen, who pulled him off his father's lap.
+Ambarisha |  | mortals | The devoted king whose fast the Sudarshana defended against the angry Durvasa.
+Harishchandra |  | mortals | The king of Ayodhya who never lied, and kept the gate of Kashi's cremation ground rather than break his word.
+Taramati |  | mortals | Harishchandra's queen, sold as a servant in Kashi, who brought their son to the burning ground.
+Rohitashva | Rohita | mortals | Harishchandra's son, bitten by a snake and restored; in the oldest telling, the prince who ran away.
+Trishanku |  | mortals | The king who wanted to enter heaven in his body and hangs upside down in a heaven built for one.
+Sagara |  | mortals | The king of Ayodhya whose sixty thousand sons dug the ocean looking for his stolen horse.
+Keshini |  | mortals | Sagara's elder queen, mother of Asamanja.
+Sumati |  | mortals | Sagara's younger queen, Garuda's sister, who gave birth to a gourd of sixty thousand seeds.
+Asamanja |  | mortals | Sagara's cruel son, banished for drowning children; father of Anshuman.
+Anshuman |  | mortals | Sagara's grandson, who bowed to everyone on his way into the underworld and brought the horse home.
+Dilipa |  | mortals | Anshuman's son, who worried all his life about bringing the Ganga down.
+Bhagiratha |  | mortals | The king whose penance at last brought the Ganga down from heaven to free his ancestors.
+Renuka |  | mortals | Jamadagni's wife and Parashurama's mother, killed at her husband's command and restored.
+Kartavirya Arjuna | Kartavirya | mortals | The thousand-armed king who stole Jamadagni's wish-cow and was killed by Parashurama.
+Ikshvaku |  | mortals | Son of Manu and first king of Ayodhya, founder of the line of the Sun.
+Dasharatha |  | mortals | The old king of Ayodhya with three queens and no children.
+Ajigarta |  | mortals | The starving brahmin who sold his middle son, Shunahshepa, and took more cows to bind him.
+Vedavati |  | mortals | A woman doing penance to marry Vishnu, who walked into fire rather than be touched by Ravana, and vowed to return.
+Shakuntala |  | mortals | Daughter of Vishvamitra and the apsara Menaka, mother of Bharata.
 
 ## asuras
 Taraka |  | asuras | The demon whose boon said only a son of Shiva could kill him; he sat on Indra's throne.
@@ -155,6 +190,15 @@ Naraka | Narakasura | asuras | The demon king of Assam who raced the dawn to mar
 Surapadman |  | asuras | The Tamil demon king who became a mango tree in the sea and was split by Murugan's spear into a peacock and a rooster.
 Mahishi |  | asuras | The buffalo demon's sister, who could be killed only by a son of Shiva and Vishnu.
 The eight vice-demons | Matsarasura, Madasura, Mohasura, Lobhasura, Krodhasura, Kamasura, Mamasura, Abhimanasura | asuras | Envy, Pride, Delusion, Greed, Anger, Lust, Mine and Ego, tamed by Ganesha's eight descents.
+Prahlada |  | asuras | Hiranyakashipu's son, the child who would not stop praying to Vishnu.
+Holika |  | asuras | Hiranyakashipu's sister, who sat in the fire with Prahlada on her lap, and burned.
+Kayadhu |  | asuras | Hiranyakashipu's queen, Prahlada's mother, who heard Narada's teaching while she carried him.
+Kumbhakarna |  | asuras | Ravana's giant brother, who meant to ask for the end of the gods and asked for sleep.
+Shurpanakha | Surpanakha | asuras | Ravana's sister, with nails like winnowing fans.
+Kaikesi |  | asuras | Daughter of Sumali, who came to Vishrava at twilight and became Ravana's mother.
+Sumali |  | asuras | The exiled rakshasa king, Ravana's grandfather, who wanted Lanka back.
+Mandodari |  | asuras | Ravana's wise queen, daughter of the architect Maya.
+Indrajit | Meghanada | asuras | Ravana's son, who defeated Indra and carried him off to Lanka.
 
 ## beings
 Nandi |  | beings | Shiva's bull and gatekeeper, the image of patient devotion, who cursed Ravana.
@@ -168,6 +212,12 @@ Kamadhenu | Surabhi | beings | The wish-granting cow that rose from the churning
 Chitrakarma |  | beings | The artist among Shiva's ganas, who shaped a man from Kama's ashes.
 Gundodara |  | beings | The small, round gana who ate the whole of Meenakshi's wedding feast.
 Vishakha |  | beings | The warrior who sprang from Kartikeya's side when Indra struck him with the thunderbolt.
+Jaya and Vijaya |  | beings | Vishnu's doorkeepers at Vaikuntha, cursed to be born three times as his enemies.
+Gajendra |  | beings | The king of the elephants, who held up a lotus to Vishnu from the jaws of a crocodile.
+Huhu |  | beings | A gandharva cursed to become the crocodile that seized Gajendra.
+Sudarshana |  | beings | Vishnu's spinning discus, which chased Durvasa across the universe.
+Nandini |  | beings | Vasishtha's wish-granting cow, daughter of Kamadhenu, who poured out armies.
+Menaka |  | beings | The apsara sent to break Vishvamitra's penance, mother of Shakuntala.
 
 ## frame
 Sauti | Ugrashravas | frame | The storyteller at the fire, son of a bard, who has heard the whole Mahabharata and tells the saga night by night.
@@ -177,3 +227,5 @@ The old sage's wife | old sage's wife | frame | The white-haired mother of the a
 The girl with the lamp | girl with the lamp | frame | A small girl in red who arrives with nobody, carrying a lamp in a clay pot that never needs oil.
 The boy with the mouse | boy with the mouse | frame | A plump boy with a broken tooth who sits in the path and will not let anyone pass until they say hello, then writes down the whole night.
 The young man with the spear | young man with the spear | frame | A tall, dusty young warrior with a peacock feather in his hair, who arrives late because he went the long way round.
+The traveller | the traveller | frame | A courteous stranger who asks for three steps of ground by the fire, and whom nobody can agree about afterwards.
+The youngest water-girl | youngest water-girl | frame | The smallest and most solemn of the girls who carry water to the ashram, who keeps the traveller's conch.

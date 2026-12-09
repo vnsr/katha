@@ -81,7 +81,7 @@ For what had gone was **Lakshmi**.
 
 She is the goddess of fortune and prosperity, but she is more than money. She is the shine on things: the radiance in a healthy face, the green in a good crop, the confidence of a good king, the generosity of a happy heart. And she cannot stay where she is insulted. When Indra threw the sage's gift into the dust, he threw her there too.
 
-So she left. She walked out of heaven, out of the earth, out of the three worlds altogether, and went down into the **ocean of milk**, the Kshira Sagara, and disappeared beneath its white waves.
+So she left. She walked out of heaven, out of the earth, out of the three worlds altogether, and went down into the **ocean of milk**, the Kshirasagara, and disappeared beneath its white waves.
 
 ## Bali
 
@@ -197,7 +197,7 @@ When you write **Shri** before a name (Shri Ram, Shrimati Gupta) or at the top o
 - Vaikuntha
 * Into the ocean of milk
 - The underworld
-= She disappeared beneath the Kshira Sagara, so the gods had to churn the ocean to bring her back.
+= She disappeared beneath the Kshirasagara, so the gods had to churn the ocean to bring her back.
 ? Why did Vishnu tell the gods to make peace with the asuras?
 - He loved the asuras more
 * The gods were too weak to churn the ocean alone

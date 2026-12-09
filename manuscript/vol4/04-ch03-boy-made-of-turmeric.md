@@ -29,7 +29,7 @@ Parvati had two close friends on Kailash, two companions who had been with her s
 
 "Not the doorkeepers of Vishnu," said Sauti, "who have the same names, and whom you will meet on another night and wish you hadn't. These two were nicer."
 
-One day Jaya and Vijaya came to Parvati and said: "Friend, this can't go on. Every gana on this mountain belongs to your husband. Every one of them does what *he* says. You need someone of your own. Someone who will listen to *you*."
+One day her two friends came to Parvati and said: "Friend, this can't go on. Every gana on this mountain belongs to your husband. Every one of them does what *he* says. You need someone of your own. Someone who will listen to *you*."
 
 Parvati laughed, and said they were being silly.
 
@@ -55,7 +55,7 @@ Parvati, in her bath, said nothing at all. She just looked at him. And Shiva, wh
 
 When he had gone, Parvati got out of her bath.
 
-She was not angry exactly. She was thinking. *Jaya and Vijaya were right*, she thought. *I need someone of my own. Someone who will do what I ask. Someone who will stand at that door and not move aside for anybody.*
+She was not angry exactly. She was thinking. *My friends were right*, she thought. *I need someone of my own. Someone who will do what I ask. Someone who will stand at that door and not move aside for anybody.*
 
 She looked down at her hands.
 
