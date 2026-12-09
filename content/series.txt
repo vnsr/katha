@@ -166,7 +166,7 @@ era: Treta Yuga
 motif: mace
 c1: #b23a12
 c2: #3d1205
-status: planned
+status: writing
 tagline: As a baby he tried to eat the sun. As a hero he forgot his own strength, until an old bear reminded him.
 synopsis: Hanuman, son of Anjana and the wind god, grows up mischievous, cursed to forget his powers until the moment the world needs them. He meets Rama in the forest of Kishkindha and becomes the bridge between a broken prince and a monkey kingdom. Then the leap across the ocean, Sita under the ashoka tree, Lanka in flames, a floating bridge, a sleeping giant, a mountain carried through the night and a ten-headed king who will not give in. And after victory, the hardest chapter of all.
 ch: 1 | The Monkey Who Swallowed the Sun | Hanuman's birth and his breakfast in the sky.
