@@ -31,7 +31,7 @@ Every story in this volume is retold from classical sources in Sanskrit, Tamil a
 
 - **Mahishasura's birth.** The Devi Mahatmya does not tell it. The book follows the Devi Bhagavata Purana, and mentions the tradition that Raktabija rose from Rambha's pyre without making it part of the main story.
 - **Kaushiki and Kalika.** As Volume 2 warned, the Devi Mahatmya has Kaushiki step out of Parvati and Parvati turn dark. Most other Puranas tell it the other way round. This volume follows the Devi Mahatmya.
-- **The messenger.** Shumbha's messenger is named **Sugriva** in the Devi Mahatmya. The book leaves him unnamed in the story, to avoid confusion with the monkey king of the Ramayana.
+- **The messenger.** In the Devi Mahatmya, Shumbha's messenger has the same name as the monkey king of the Ramayana. The book leaves him unnamed in the story, to avoid confusion.
 - **How long the battle lasted.** The Devi Mahatmya gives no length. The nine nights are popular tradition.
 - **Kali's tongue and Shiva under her feet.** These come from later Bengali tradition, not from the Devi Mahatmya. Several explanations are given in the chapter.
 - **The Mahavidyas.** The lists and their directions vary between texts; the book gives the common list of ten and does not insist on who stood where.

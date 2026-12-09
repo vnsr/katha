@@ -416,4 +416,37 @@ DESCRIPTION:The Ganga comes down from heaven after Bhagiratha's penance\, c
  f of Jyeshtha.
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:vivah-panchami-2026-12-14@katha
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Vivah Panchami
+DESCRIPTION:The wedding of Rama and Sita in Mithila. Wedding processions an
+ d re-enactments in Janakpur and Ayodhya. The bright fifth of Margashirsha\
+ ; Janakpur holds the great wedding procession.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vivah-panchami-2027-12-03@katha
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20271203
+DTEND;VALUE=DATE:20271204
+SUMMARY:Vivah Panchami
+DESCRIPTION:The wedding of Rama and Sita in Mithila. Wedding processions an
+ d re-enactments in Janakpur and Ayodhya. The bright fifth of Margashirsha\
+ ; Janakpur holds the great wedding procession.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sita-navami-2027-05-14@katha
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+SUMMARY:Sita Navami
+DESCRIPTION:Sita is found in a furrow by King Janaka. A fast and worship of
+  Sita and Rama\, especially at Sitamarhi and Janakpur. One lunar month aft
+ er Ram Navami.
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

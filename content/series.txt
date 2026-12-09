@@ -138,7 +138,8 @@ era: Treta Yuga
 motif: bow
 c1: #2f5d2a
 c2: #0f230d
-status: writing
+status: ready
+print_pages: 249
 tagline: A prince wakes up on his coronation day and walks into the forest instead, for fourteen years.
 synopsis: Dasharatha has everything but an heir; then he has four. Rama learns from Vishvamitra, frees a woman turned to stone and lifts a bow no king could string. A servant's whisper and two old promises turn the crowning into an exile, and Rama, Sita and Lakshmana walk into Dandaka forest. There they meet sages, demons, a lovestruck rakshasi, a golden deer and a vulture who gives his life. The book ends with the abduction, and with an old woman's berries.
 ch: 1 | The King Without an Heir | Dasharatha's sacrifice and the pot of sweet rice.

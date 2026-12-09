@@ -38,7 +38,7 @@ There, at **Srisailam**, in the forested hills of Andhra Pradesh, Shiva is **Mal
 
 ## 3. Mahakala, the Lord of Time, in Ujjain
 
-In the ancient city of Avanti, now **Ujjain**, there lived a brahmin and his four devoted sons who worshipped Shiva every day. A demon named **Dushana**, swollen with a boon from Brahma, came to destroy the city and its worship.
+In the ancient city of Avanti, now **Ujjain**, there lived a brahmin and his four devoted sons who worshipped Shiva every day. A demon, swollen with a boon from Brahma, came to destroy the city and its worship.
 
 As the demon raised his weapon over the four brothers, the ground split open in front of them, and out of the earth rose Shiva in a terrible form, **Mahakala**, "the great Time" or "the great Death". With a single grunt of contempt, a *hum*, he burned the demon to ash.
 

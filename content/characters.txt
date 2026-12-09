@@ -64,7 +64,7 @@ Hinglaj |  | goddesses | The Goddess of a desert cave in Balochistan, whom the l
 Ambaji | Amba Mata | goddesses | The Mother of the Arasur hills, where Sati's heart fell, worshipped as a golden yantra.
 Padmavati |  | goddesses | The princess of the Seven Hills who married Vishnu as Srinivasa, with a loan from Kubera.
 Gayatri |  | goddesses | The milkmaid Brahma married at Pushkar when his first wife was late; also the name of the most famous Vedic mantra.
-Sita |  | goddesses | Rama's wife, stolen by Ravana and carried away to Lanka.
+Sita |  | goddesses | Janaka's daughter, found in a furrow; Rama's wife, who followed him into the forest and was stolen by Ravana.
 The Krittikas | Krittikas | goddesses | Six star-maidens, the Pleiades, who nursed the six babies who became Kartikeya.
 Devasena |  | goddesses | Indra's daughter, "the army of the gods", Kartikeya's first wife.
 Valli |  | goddesses | A girl of the hill tribes who guarded the millet, wooed by Murugan in disguise after disguise.
@@ -86,7 +86,7 @@ Dadhichi |  | sages | The sage who gave his own bones to make Indra's thunderbol
 Durvasa |  | sages | The most short-tempered sage in the universe, whose curse set the churning of the ocean in motion.
 Shukra | Shukracharya | sages | Guru of the asuras, master of the secret of bringing the dead back to life.
 Kacha |  | sages | Brihaspati's son, sent to learn the secret of revival from the asuras' guru.
-Gautama |  | sages | The sage whose penance brought the Godavari down at Trimbakeshwar; Parvati did her tapas in his hermitage at Arunachala.
+Gautama |  | sages | The sage whose penance brought the Godavari down at Trimbakeshwar; Parvati did her tapas in his hermitage at Arunachala; husband of Ahalya.
 Patanjali |  | sages | The serpent Adishesha born as a sage, who waited in the forest of Tillai to see Shiva dance.
 Vyaghrapada |  | sages | Tiger-foot, the sage with a tiger's claws for picking flowers before the bees woke.
 Bhringi |  | sages | The devotee who wanted to worship only half his god, and ended up a skeleton with three legs.
@@ -103,6 +103,17 @@ Jahnu |  | sages | The sage who drank the Ganga and let her out through his ears
 Pulastya |  | sages | One of Brahma's mind-born sages, grandfather of Kubera and Ravana.
 Vishrava |  | sages | Son of Pulastya, father of Kubera and, by Kaikesi, of Ravana, Kumbhakarna, Shurpanakha and Vibhishana.
 Shunahshepa | Devarata | sages | The boy sold to be sacrificed, who prayed until the Dawn untied him, and was adopted by Vishvamitra.
+Valmiki |  | sages | The first poet: a robber who could only say "mara" until it turned into Rama's name, whose grief for a wounded crane became the first verse.
+Rishyashringa |  | sages | The horned boy-sage who had never seen a woman, lured out of the forest to bring rain, who led Dasharatha's sacrifice for sons.
+Vibhandaka |  | sages | Rishyashringa's father, who raised his son alone in the forest, far from every woman in the world.
+Bharadvaja |  | sages | The sage at Prayag, where the Ganga meets the Yamuna, who sheltered Rama and sent him on to Chitrakoot.
+Shatananda |  | sages | Ahalya and Gautama's son, chief priest of Mithila, who told Rama the life of Vishvamitra.
+Atri |  | sages | One of the seven great sages, Anasuya's husband, whose hermitage was Rama's first stop on the road south from Chitrakoot.
+Anasuya |  | sages | Atri's ancient wife, who once brought a river down by her penance, and gave Sita a garland, clothes and ointment that would never fade.
+Jabali |  | sages | The sage who argued at Chitrakoot that Rama owed nothing to his dead father's promise, and was answered.
+Matanga |  | sages | The sage whose hermitage by lake Pampa kept its garlands fresh for years after he left; he told Shabari to wait for Rama.
+Sthulashira |  | sages | The old sage who, when the vain Kabandha jumped out at him in a monster's shape, told him to keep it.
+Shabari |  | sages | An old woman of the forest people who served Matanga's hermitage all her life and waited for Rama; in the folk telling she tasted every berry first.
 
 ## mortals
 Daksha |  | mortals | Brahma's son and Sati's father, whose pride turned a sacrifice into a funeral; he ended up with a goat's head.
@@ -156,10 +167,28 @@ Bhagiratha |  | mortals | The king whose penance at last brought the Ganga down 
 Renuka |  | mortals | Jamadagni's wife and Parashurama's mother, killed at her husband's command and restored.
 Kartavirya Arjuna | Kartavirya | mortals | The thousand-armed king who stole Jamadagni's wish-cow and was killed by Parashurama.
 Ikshvaku |  | mortals | Son of Manu and first king of Ayodhya, founder of the line of the Sun.
-Dasharatha |  | mortals | The old king of Ayodhya with three queens and no children.
+Dasharatha |  | mortals | The old king of Ayodhya who waited years for sons, got four from a bowl of sweet rice, and died of grief when the eldest was exiled.
 Ajigarta |  | mortals | The starving brahmin who sold his middle son, Shunahshepa, and took more cows to bind him.
 Vedavati |  | mortals | A woman doing penance to marry Vishnu, who walked into fire rather than be touched by Ravana, and vowed to return.
-Shakuntala |  | mortals | Daughter of Vishvamitra and the apsara Menaka, mother of Bharata.
+Shakuntala |  | mortals | Daughter of Vishvamitra and the apsara Menaka, mother of the emperor Bharat.
+Bharata |  | mortals | Rama's brother, Kaikeyi's son, who refused the crown and ruled for fourteen years from Nandigram in the name of Rama's sandals.
+Shatrughna |  | mortals | The youngest of the four princes, Sumitra's son and Bharata's constant companion.
+Kausalya |  | mortals | Dasharatha's eldest queen and Rama's mother.
+Kaikeyi |  | mortals | Dasharatha's favourite queen and Bharata's mother, who used two old boons to send Rama into exile.
+Sumitra |  | mortals | Dasharatha's third queen, mother of Lakshmana and Shatrughna, who told Lakshmana to treat Rama as his father and Sita as his mother.
+Urmila |  | mortals | Sita's sister and Lakshmana's wife, left behind in Ayodhya; folk tradition says she slept for fourteen years so that he never had to.
+Mandavi |  | mortals | Kushadhvaja's daughter, married to Bharata.
+Shrutakirti |  | mortals | Kushadhvaja's daughter, married to Shatrughna.
+Janaka |  | mortals | The philosopher-king of Mithila who found Sita in a furrow and set Shiva's bow as the test for her husband.
+Kushadhvaja |  | mortals | Janaka's younger brother, whose daughters married Bharata and Shatrughna.
+Shanta |  | mortals | The princess who married the boy-sage Rishyashringa; in Valmiki Romapada's daughter, in later tellings Dasharatha's own.
+Romapada |  | mortals | The king of Anga whose drought ended when Rishyashringa was lured out of the forest.
+Sumantra |  | mortals | Dasharatha's charioteer and minister, who drove Rama into exile and came home with an empty chariot.
+Manthara |  | mortals | Kaikeyi's old hunchbacked maid, who watched the city decorating itself from the rooftop and turned her mistress's mind.
+Guha |  | mortals | King of the Nishadas at Shringaverapura, Rama's friend "dear as his own life", who kept watch over his first night of exile.
+Trijata |  | mortals | A poor brahmin who threw his staff across the river to win cows from Rama before the exile.
+Shravana |  | mortals | The young hermit carrying his blind parents on pilgrimage, killed in the dark by a prince's arrow; their curse fell on Dasharatha.
+Ahalya |  | mortals | Gautama's wife, cursed after Indra came to her in her husband's shape, and freed when Rama walked into her hermitage.
 
 ## asuras
 Taraka |  | asuras | The demon whose boon said only a son of Shiva could kill him; he sat on Indra's throne.
@@ -199,6 +228,16 @@ Kaikesi |  | asuras | Daughter of Sumali, who came to Vishrava at twilight and b
 Sumali |  | asuras | The exiled rakshasa king, Ravana's grandfather, who wanted Lanka back.
 Mandodari |  | asuras | Ravana's wise queen, daughter of the architect Maya.
 Indrajit | Meghanada | asuras | Ravana's son, who defeated Indra and carried him off to Lanka.
+Tataka |  | asuras | A yakshi turned man-eater by Agastya's curse, the first rakshasa Rama ever fought.
+Maricha |  | asuras | Tataka's son, blown into the sea by Rama's arrow, who became a frightened hermit and, under threat of death, the golden deer.
+Subahu |  | asuras | Maricha's brother, killed by Rama at Vishvamitra's sacrifice.
+Viradha |  | asuras | A giant of the Dandaka forest who snatched Sita, could not be killed by weapons and was buried alive; once he had been a gandharva.
+Khara |  | asuras | Ravana's kinsman who ruled Janasthana with fourteen thousand rakshasas, all killed by Rama in a little over an hour.
+Dushana |  | asuras | Khara's general, killed in the battle at Janasthana.
+Trishira |  | asuras | A three-headed rakshasa, killed with Khara and Dushana.
+Akampana |  | asuras | The one rakshasa who escaped from Janasthana and told Ravana to steal Rama's wife.
+Ilvala |  | asuras | A demon who fed his brother to brahmins as a ram and called him out of their bellies, until the guest was Agastya.
+Vatapi |  | asuras | Ilvala's brother, served up as a ram, who met his end in Agastya's stomach.
 
 ## beings
 Nandi |  | beings | Shiva's bull and gatekeeper, the image of patient devotion, who cursed Ravana.
@@ -218,6 +257,10 @@ Huhu |  | beings | A gandharva cursed to become the crocodile that seized Gajend
 Sudarshana |  | beings | Vishnu's spinning discus, which chased Durvasa across the universe.
 Nandini |  | beings | Vasishtha's wish-granting cow, daughter of Kamadhenu, who poured out armies.
 Menaka |  | beings | The apsara sent to break Vishvamitra's penance, mother of Shakuntala.
+Jatayu |  | beings | The old king of the vultures, son of Aruna and friend of Dasharatha, who fought Ravana in the sky to save Sita and died in Rama's lap.
+Kabandha |  | beings | A headless giant with a mouth in his belly, cursed for his vanity, who was burned, set free and sent Rama to Sugriva.
+Sugriva |  | beings | The monkey prince, son of the Sun, driven out by his brother Vali, who lives on Rishyamukha with four companions.
+Vali |  | beings | The monkey king of Kishkindha, son of Indra, who drove out his brother Sugriva.
 
 ## frame
 Sauti | Ugrashravas | frame | The storyteller at the fire, son of a bard, who has heard the whole Mahabharata and tells the saga night by night.
@@ -229,3 +272,4 @@ The boy with the mouse | boy with the mouse | frame | A plump boy with a broken 
 The young man with the spear | young man with the spear | frame | A tall, dusty young warrior with a peacock feather in his hair, who arrives late because he went the long way round.
 The traveller | the traveller | frame | A courteous stranger who asks for three steps of ground by the fire, and whom nobody can agree about afterwards.
 The youngest water-girl | youngest water-girl | frame | The smallest and most solemn of the girls who carry water to the ashram, who keeps the traveller's conch.
+The monkey in the tree | monkey in the tamarind tree | frame | A large, polite, golden-brown monkey with a lump on its jaw, who drops into the tamarind tree at the sound of Rama's name and listens all night with its palms joined.

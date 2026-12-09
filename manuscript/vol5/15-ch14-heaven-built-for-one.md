@@ -129,7 +129,7 @@ The water-girls were laughing.
 
 "And Vishvamitra?" asked Shaunaka. "Did he ever become a brahmarishi? Did he ever beat Vasishtha?"
 
-"He became a brahmarishi," said Sauti. "It took him thousands of years. He was angry, and lost his penance, and started again. He was distracted by a beautiful apsara called **Menaka**, whom Indra sent to break his concentration, and lost his penance, and they had a daughter, and he started again. That daughter, by the way, was **Shakuntala**, and her son was **Bharata**, after whom, many say, this whole land is named, but that is another night's story. He was proud, and lost it, and started again.
+"He became a brahmarishi," said Sauti. "It took him thousands of years. He was angry, and lost his penance, and started again. He was distracted by a beautiful apsara called **Menaka**, whom Indra sent to break his concentration, and lost his penance, and they had a daughter, and he started again. That daughter, by the way, was **Shakuntala**, and her son was the emperor **Bharat**, after whom, many say, this whole land is named, but that is another night's story. He was proud, and lost it, and started again.
 
 "And in the end he learned what Vasishtha had known all along: that the strength of a brahmin is not in his staff or his curses, but in having no anger left at all. And when he had no anger left, Vasishtha himself came to him, and greeted him as an equal, and called him *brahmarishi*.
 

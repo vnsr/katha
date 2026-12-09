@@ -220,7 +220,7 @@ symbols: Bow (Kodanda), arrows
 mantra: श्री राम जय राम जय जय राम · Shri Ram Jai Ram Jai Jai Ram
 festivals: Ram Navami; Dussehra; Diwali
 temples: Ayodhya (Uttar Pradesh); Bhadrachalam (Telangana); Rameswaram (Tamil Nadu); Ram Raja, Orchha (Madhya Pradesh)
-stories: vol6 | The Exile; vol7 | The Son of the Wind
+stories: v6c01 | Born from a bowl of sweet rice; v6c05 | Breaking Shiva's bow; v6c07 | Fourteen years in the forest; v6c11 | Alone against fourteen thousand; v6c16 | Shabari's berries; vol7 | The Son of the Wind
 fact: The Ramayana says Rama's name is greater than Rama himself: stones with his name written on them floated to build the bridge.
 
 === deity sita
@@ -237,7 +237,7 @@ symbols: Lotus; the furrow (sita means furrow)
 mantra: ॐ श्री सीतायै नमः · Om Shri Sitayai Namah
 festivals: Sita Navami; Vivah Panchami (her wedding with Rama)
 temples: Janakpur (Nepal); Sitamarhi (Bihar)
-stories: vol6 | The Bow of Shiva; vol7 | Under the Ashoka Tree; vol7 | The Unfinished Ending
+stories: v6c05 | Found in a furrow; v6c13 | The Line; v6c14 | A blade of grass in Lanka; vol7 | Under the Ashoka Tree; vol7 | The Unfinished Ending
 fact: King Janaka found her as a baby in a furrow while ploughing a sacred field. At the end of her story, the Earth opens and takes her home.
 
 === deity hanuman
@@ -441,7 +441,7 @@ symbols: The coil and the canopy
 mantra: ॐ अनन्ताय नमः · Om Anantaya Namah
 festivals: Anant Chaturdashi; Nag Panchami
 temples: Padmanabhaswamy (Thiruvananthapuram), where Vishnu reclines on him
-stories: v1c01 | The bed of Vishnu; v1c15 | Kadru's eldest son; vol6 | Born as Lakshmana; vol8 | Born as Balarama
+stories: v1c01 | The bed of Vishnu; v1c15 | Kadru's eldest son; v6c02 | Born as Lakshmana; vol8 | Born as Balarama
 fact: Shesha means "remainder": when the universe dissolves, he is what remains.
 
 === deity nandi
@@ -469,7 +469,7 @@ Varaha | वराह | Boar | Satya Yuga | Lifts the Earth from the cosmic ocea
 Narasimha | नरसिंह | Lion-man | Satya Yuga | Bursts from a pillar at twilight to save Prahlada from Hiranyakashipu | v5c07
 Vamana | वामन | Dwarf brahmin | Treta Yuga | Asks King Bali for three steps of land and covers the universe | v5c11
 Parashurama | परशुराम | Warrior-sage with an axe | Treta Yuga | Humbles arrogant kings; still alive, tradition says, on Mahendra mountain | v5c12
-Rama | राम | Prince of Ayodhya | Treta Yuga | Defeats Ravana and rules as the ideal king | vol6
+Rama | राम | Prince of Ayodhya | Treta Yuga | Defeats Ravana and rules as the ideal king | v6c01
 Krishna | कृष्ण | Cowherd, king and charioteer | End of Dvapara Yuga | Defeats Kamsa, guides the Pandavas, sings the Gita | vol8
 Buddha | बुद्ध | The enlightened sage | Kali Yuga | Teaches compassion and the end of sacrifice; included in many but not all lists | roots-5
 Kalki | कल्कि | Rider on a white horse | End of Kali Yuga | Will end the age of darkness and begin a new Satya Yuga | vol10
@@ -514,7 +514,12 @@ Treta Yuga | Ganga descends | Bhagiratha brings the river down; Shiva catches he
 Treta Yuga | Ravana's boon | At Gokarna, Ravana offers nine heads and is made safe from every being but men and animals. | v5c17
 Treta Yuga | Ravana lifts Kailash | Shiva's big toe humbles the ten-headed king, who gets his name and his sword. | v2i1
 Treta Yuga | The cow's ear | Ganesha, as a cowherd boy, makes Ravana set down Shiva's Atmalinga at Gokarna. | v4c11
-Treta Yuga | The Ramayana | Rama's exile, Sita's abduction, Hanuman's leap, the war for Lanka. | vol6
+Treta Yuga | The first poem | A hunter's arrow, a grieving crane and a sage's sorrow: Valmiki makes the first verse and sings the Ramayana. | v6p0
+Treta Yuga | Four princes | A bowl of sweet rice from the sacrificial fire gives Dasharatha four sons. | v6c01
+Treta Yuga | Shiva's bow | Rama frees Ahalya, breaks the bow at Janaka's court and marries Sita. | v6c05
+Treta Yuga | The exile | Kaikeyi's two boons send Rama to the forest for fourteen years; Bharata rules with his sandals on the throne. | v6c07
+Treta Yuga | The golden deer | Maricha lures Rama away, Ravana carries Sita off, and the old vulture Jatayu dies fighting him. | v6c13
+Treta Yuga | The war for Lanka | Hanuman's leap, the bridge across the sea and the battle with Ravana. | vol7
 Treta Yuga | The hundred and eighth lotus | Before his last battle, Rama wakes the Goddess out of season and offers his own eye. | v3i1
 Dvapara Yuga | Krishna | Born in a prison, raised in Vrindavan, king of Dwarka. | vol8
 Dvapara Yuga | The Mahabharata | Bhishma's vow, the game of dice, the Gita and eighteen days at Kurukshetra. | vol9
@@ -597,7 +602,7 @@ Haridwar | Kumbh | Uttarakhand | Ganga | Where the Ganga leaves the mountains; e
 Ujjain | Kumbh | Madhya Pradesh | Mahakal | One of the four places where drops of amrita fell. | v1c14 | 23.188,75.762
 Nashik | Kumbh | Maharashtra | Godavari | Kumbh city on the Godavari; Panchavati of the Ramayana is here. | v1c14 | 20.008,73.792
 Tirumala Tirupati | Temple | Andhra Pradesh | Venkateswara | One of the most visited temples in the world; many pilgrims offer their hair. | v3c11 | 13.683,79.347
-Ayodhya | Sacred city | Uttar Pradesh | Rama | Birthplace of Rama, on the Sarayu river. | vol6 | 26.799,82.204
+Ayodhya | Sacred city | Uttar Pradesh | Rama | Birthplace of Rama, on the Sarayu river. | v6c01 | 26.799,82.204
 Mathura and Vrindavan | Sacred city | Uttar Pradesh | Krishna | Krishna's birthplace and the forest of his childhood. | vol8 | 27.53,77.68
 Pushkar | Temple | Ajmer, Rajasthan | Brahma | Home of one of the very few Brahma temples, beside a sacred lake. | v1c04 | 26.488,74.552
 Kailash–Mansarovar | Sacred mountain | Tibet | Shiva | The abode of Shiva; pilgrims walk around the mountain, never climb it. | v2c11 | 31.067,81.312
@@ -611,7 +616,7 @@ Girnar | Sacred mountain | Junagadh, Gujarat | Dattatreya and Amba | Thousands o
 Modhera | Temple | Mehsana, Gujarat | Surya | An 11th-century sun temple with a great stepped tank. | v1c15 | 23.583,72.133
 Konark | Temple | Odisha | Surya | The sun's chariot carved in stone, with twelve pairs of wheels. | v1c15 | 19.888,86.095
 Angkor Wat | Temple | Siem Reap, Cambodia | Vishnu | The largest religious monument on earth, with a famous relief of the churning of the ocean. | v1c11 | 13.412,103.867
-Prambanan | Temple | Java, Indonesia | Shiva, Vishnu, Brahma | A 9th-century temple complex with Ramayana reliefs. | vol6 | -7.752,110.491
+Prambanan | Temple | Java, Indonesia | Shiva, Vishnu, Brahma | A 9th-century temple complex with Ramayana reliefs. | v6i1 | -7.752,110.491
 Batu Caves | Temple | Selangor, Malaysia | Murugan | A giant golden statue at the foot of 272 steps; centre of Thaipusam. | v4c12 | 3.238,101.684
 Tiruvannamalai | Temple · Fire lingam | Tamil Nadu | Shiva as Arunachaleshvara | The red hill said to be the pillar of fire; the Karthigai Deepam beacon is lit on its summit. | v2c11 | 12.231,79.068
 Kanchipuram Ekambareshvara | Temple · Earth lingam | Tamil Nadu | Shiva, Lord of the single mango tree | Where Parvati held a sand lingam through a flood. | v2c11 | 12.848,79.7
@@ -645,6 +650,21 @@ Parashuram Kund | Sacred pool | Lohit district, Arunachal Pradesh | Parashurama 
 Harishchandra Ghat | Ghat | Varanasi, Uttar Pradesh | Harishchandra | One of Kashi's two cremation ghats, named for the king who kept the burning ground. | v5c13 | 25.300,83.007
 Gangasagar | Sacred confluence | Sagar Island, West Bengal | Ganga, Kapila | Where the Ganga meets the sea; the Kapil Muni temple and the great January mela. | v5c15 | 21.637,88.055
 Gangotri | Temple · Chota Char Dham | Uttarkashi, Uttarakhand | Ganga | The river's temple beside the Bhagirath Shila, where Bhagiratha is said to have prayed; the glacier source is at Gaumukh. | v5c16 | 30.994,78.940
+Janaki Mandir | Temple | Janakpur, Nepal | Sita | Built in 1910 in the old capital of Mithila; Rama and Sita's wedding is re-enacted here every Vivah Panchami. | v6c05 | 26.7307,85.9254
+Punaura Dham | Temple | Sitamarhi, Bihar | Sita | Honoured as the place where Sita was found in the earth, with the Janaki Kund behind the temple. | v6c05 | 26.5865,85.4668
+Ahalya Sthan | Temple | Ahiyari, Darbhanga, Bihar | Rama · Ahalya | Built between 1662 and 1682 where tradition places Gautama's hermitage; fairs on Ram Navami and Vivah Panchami. | v6c04 | 26.3125,85.8145
+Ram Rekha Ghat | Ghat | Buxar, Bihar | Rama | Buxar is traditionally Siddhashrama and Tataka's forest; the Panchkosi fair walks to five villages around it. | v6c03 | 25.578,83.978
+Thriprayar | Temple | Thrissur, Kerala | Rama | The first of the four Nalambalam temples of the four brothers, visited in a single day in Karkidakam. | v6c02 | 10.4136,76.1086
+Koodalmanikyam | Temple | Irinjalakuda, Kerala | Bharata | One of the very few temples dedicated to Bharata, the second stop on the Nalambalam pilgrimage. | v6c02 | 10.3439,76.2131
+Shringverpur | Sacred town | Prayagraj district, Uttar Pradesh | Rama · Guha | Guha's capital on the Ganga, with a statue of Rama embracing the Nishada king. | v6i2 | 25.5873,81.6418
+Nandigram | Sacred town | Ayodhya district, Uttar Pradesh | Bharata | Where Bharata ruled for fourteen years with Rama's sandals on the throne; Bharat Kund. | v6c08 | 26.65,82.15
+Kamadgiri | Sacred hill | Chitrakoot, Madhya Pradesh | Rama | The holy hill of Chitrakoot, circled on a 5 km parikrama; Ram Ghat and the Sati Anusuya ashram are nearby. | v6c09 | 25.155,80.862
+Kalaram Temple | Temple | Panchavati, Nashik, Maharashtra | Rama | Rama in black stone at Panchavati, near Sita Gufa; Ambedkar's satyagraha for temple entry began here in 1930. | v6c10 | 20.0069,73.7953
+Bhadrachalam | Temple | Bhadradri Kothagudem, Telangana | Rama | Built by Bhakta Ramadasu on the Godavari; Sita and Rama's wedding is celebrated every Ram Navami. | v6c11 | 17.6681,80.8886
+Jatayu Earth's Center | Monument | Chadayamangalam, Kollam, Kerala | Jatayu | Where tradition says Jatayu fell: a 200-foot sculpture of the dying bird on a rocky hilltop. | v6c14 | 8.8658,76.8672
+Lepakshi | Temple | Sri Sathya Sai district, Andhra Pradesh | Veerabhadra · Jatayu | Its name is said to come from Rama's words to the fallen bird, "Le, pakshi!", "Rise, bird!". | v6c14 | 13.8044,77.6094
+Pampa Sarovar | Sacred lake | Near Hampi, Koppal, Karnataka | Rama · Shabari | One of the five sacred lakes, where tradition places Matanga's hermitage and Shabari's cave. | v6c16 | 15.3538,76.4774
+Shabari Dham | Temple | Subir, Dang, Gujarat | Shabari · Rama | Local belief places the meeting of Rama and Shabari here, in the forests of the Dangs. | v6c16 | 20.930,73.825
 
 ## festivals
 # name | hindu month | approx | months | deity | story | how | ref
@@ -652,7 +672,7 @@ Makar Sankranti · Uttarayan · Pongal | Paush–Magh (solar) | Around 14 Januar
 Vasant Panchami | Magha, bright 5th | January–February | 1,2 | Saraswati | The goddess of learning is honoured as spring begins. | Yellow clothes, books and instruments placed before Saraswati; children write their first letters. | v3c12
 Maha Shivaratri | Magha or Phalguna, dark 14th | February–March | 2,3 | Shiva | The night the pillar of light appeared; also the night of Shiva and Parvati's wedding. | Fasting, night-long vigil, water and milk poured on the lingam. | v2e0
 Holi | Phalguna full moon | March | 3 | Vishnu, Krishna | Holika burns while Prahlada survives; Krishna colours Radha's face. | Bonfires the night before, then colours, water and sweets. | v5c06
-Ram Navami | Chaitra, bright 9th | March–April | 3,4 | Rama | Rama's birth at noon in Ayodhya. | Ramayana readings, processions; ends Chaitra Navratri. | vol6
+Ram Navami | Chaitra, bright 9th | March–April | 3,4 | Rama | Rama's birth at noon in Ayodhya. | Ramayana readings, processions; ends Chaitra Navratri. | v6c01
 Hanuman Jayanti | Chaitra full moon (varies by region) | March–April | 3,4 | Hanuman | The birth of the son of the wind. | Hanuman Chalisa recitations, sindoor offerings, processions. | vol7
 Akshaya Tritiya | Vaishakha, bright 3rd | April–May | 4,5 | Vishnu, Lakshmi | Parashurama's birthday; tradition says Ganesha began writing the Mahabharata. | An auspicious day for new beginnings and buying gold. | v5c12
 Rath Yatra | Ashadha, bright 2nd | June–July | 6,7 | Jagannath | Krishna, Balarama and Subhadra ride to their aunt's house. | Huge chariots pulled through Puri, and through Ahmedabad. | vol8
@@ -681,6 +701,8 @@ Thaipusam | Thai, full moon with Pusam star | January–February | 1,2 | Murugan
 Skanda Shashti | Kartika, bright 1st–6th | October–November | 10,11 | Murugan | Six days of fasting end with Murugan's victory over Surapadman. | Soorasamharam acted out on the beach at Tiruchendur; the next day, his wedding. | v4c02
 Narasimha Jayanti | Vaishakha, bright 14th | April–May | 4,5 | Narasimha | Vishnu bursts from a pillar at twilight as the man-lion to save Prahlada. | A fast until dusk, then evening worship; great festivals at Ahobilam and Simhachalam. | v5c07
 Ganga Dussehra | Jyeshtha, bright 10th | May–June | 5,6 | Ganga | The Ganga comes down from heaven after Bhagiratha's penance, caught in Shiva's hair. | Bathing in the river, evening aarti and lamps floated on the water at Haridwar and Varanasi. | v5c16
+Vivah Panchami | Margashirsha, bright 5th | November–December | 11,12 | Rama · Sita | The wedding of Rama and Sita in Mithila. | Wedding processions and re-enactments in Janakpur and Ayodhya. | v6c05
+Sita Navami | Vaishakha, bright 9th | April–May | 4,5 | Sita | Sita is found in a furrow by King Janaka. | A fast and worship of Sita and Rama, especially at Sitamarhi and Janakpur. | v6c05
 
 ## glossary
 # term | devanagari | meaning
@@ -839,6 +861,31 @@ Gangadhara | गङ्गाधर | "Holder of the Ganga": Shiva with the river
 Jahnavi | जाह्नवी | "Daughter of Jahnu", a name of the Ganga.
 Tarpana | तर्पण | Water offered from cupped hands to the gods and to the ancestors.
 Dashanana | दशानन | "Ten-faced", a name of Ravana; he is also Dashagriva, "ten-necked".
+Adikavi | आदिकवि | "The first poet", Valmiki's title; his Ramayana is the adi kavya, the first poem.
+Kanda | काण्ड | One of the seven books of the Ramayana.
+Putrakameshti | पुत्रकामेष्टि | The sacrifice performed by one who longs for a son.
+Swayamvara | स्वयंवर | A bride's own choice of husband, often through a contest.
+Astra | अस्त्र | A celestial weapon, called up by a mantra.
+Yuvaraja | युवराज | "Young king": the crown prince.
+Kopabhavana | कोपभवन | The "room of anger", where a queen went to show the king her displeasure.
+Vanavasa | वनवास | "Dwelling in the forest": exile.
+Valkala | वल्कल | Clothes made of tree bark, worn by hermits.
+Kevat | केवट | A ferryman.
+Parnashala | पर्णशाला | A hut of leaves and branches.
+Paduka | पादुका | A wooden sandal; Rama's padukas ruled Ayodhya for fourteen years.
+Shabdavedhi | शब्दवेधी | "Piercing by sound": the skill of shooting at a sound in the dark.
+Dandakaranya | दण्डकारण्य | The great forest of Dandaka, south of the Vindhya.
+Akshaya | अक्षय | "Never decreasing", like Indra's quivers.
+Muhurta | मुहूर्त | A measure of time of about forty-eight minutes.
+Mrigatrishna | मृगतृष्णा | "The deer's thirst": a mirage.
+Lakshman Rekha | लक्ष्मण रेखा | "Lakshmana's line": a line that must not be crossed.
+Bhiksha | भिक्षा | Alms given to a holy man at the door.
+Ashoka | अशोक | A tree whose name means "without sorrow".
+Sakhya | सख्य | Friendship, counted by the devotional poets as one of the ways to love God.
+Navadha bhakti | नवधा भक्ति | The nine kinds of devotion.
+Jutha | जूठा | Food already tasted by someone, which normally may not be offered to others.
+Shramani | श्रमणी | A woman ascetic.
+Ramlila | रामलीला | "Rama's play": the dramatic performance of the Ramayana.
 
 ## seeds
 # title | text | ref
@@ -860,7 +907,7 @@ Salt in water | A father asked his son to find the salt he had dissolved in wate
 The thirty-three gods | Asked how many gods there are, Yajnavalkya counted down: 3,306, then 33, then 6, 3, 2, 1½… and finally one. | ideas-4
 Hanuman's jaw | As a baby, Hanuman mistook the rising sun for a ripe mango and leapt to eat it. Indra's thunderbolt struck his jaw (hanu), and that is how he got his name. | vol7
 The squirrel's stripes | While monkeys hauled boulders for the bridge to Lanka, a small squirrel rolled in sand and shook it into the gaps. Rama stroked its back in thanks, and squirrels have carried his three stripes ever since. | vol7
-Berries tasted first | Old Shabari waited years for Rama. When he came, she tasted each berry before offering it, to make sure only the sweet ones reached him. He ate every one. | vol6
+Berries tasted first | Old Shabari waited years for Rama. When he came, she tasted each berry before offering it, to make sure only the sweet ones reached him. He ate every one. | v6c16
 A handful of rice | Sudama, too poor to bring a gift, carried a bundle of beaten rice to his friend King Krishna. Krishna ate it with tears in his eyes, and Sudama went home to find his hut turned into a palace. | vol8
 The thumb | Ekalavya learned archery by practising before a clay image of Drona. When Drona demanded his right thumb as payment, he cut it off without a word. | vol9
 The pole star | A five-year-old named Dhruva, hurt by his stepmother, went to the forest to find God. His stillness shook the heavens, and he became the fixed star the whole sky turns around. | v5c08
@@ -911,6 +958,13 @@ He opened his eyes | Sixty thousand princes shouted "Thief!" at a meditating sag
 Keep going | Indra told the runaway prince Rohita to keep walking: the luck of a man who sits down sits down with him. Look at the sun, who has never once been tired. | v5i1
 The last one asked | Tied to a post, Shunahshepa prayed to god after god, and each sent him on to another, until the Dawn untied his ropes. | v5i1
 Straw | Ravana asked to be safe from every god and demon, and called men and animals straw. A man and an army of monkeys would end him. | v5c17
+Grief became a verse | Valmiki saw a hunter shoot one of a pair of cranes, and his sorrow came out of his mouth in a new rhythm. Shoka, grief, became shloka, verse. | v6p0
+His face did not change | Told in the morning that he would be crowned, and by noon that he would be exiled for fourteen years, Rama's face, the poem says, did not change. | v6c07
+Sandals on the throne | Bharata refused the crown and ruled for fourteen years in the name of Rama's sandals, living like a hermit outside the city. | v6c08
+Your brother has been digested | The demon Ilvala served his brother Vatapi to guests as a ram and called him out of their bellies, until the guest was Agastya. | v6c09
+One step | In the later tellings, Lakshmana draws a line round the house and tells Sita not to cross it. One step over it is all it takes. | v6c13
+The old vulture | Jatayu, sixty thousand years old, flew up to fight Ravana knowing he would lose, because it was the right thing to do. | v6c14
+The kinship of devotion | Tulsidas's Rama tells the old forest woman Shabari that the only kinship he recognises is devotion. | v6c16
 
 === tree kashyapa
 title: The Family of Creation
