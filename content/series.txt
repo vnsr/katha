@@ -126,7 +126,7 @@ ch: 10 | The King Who Fasted | Durvasa's anger meets the Sudarshana chakra.
 ch: 11 | Three Steps | Vamana and Bali, and the king who returns at Onam.
 ch: 12 | The Axe-Bearer | Parashurama's vow, and the land he took back from the sea.
 ch: 13 | The King Who Would Not Lie | Harishchandra loses everything but the truth.
-ch: 14 | A Heaven Built for One | Vishwamitra, Vasishtha and Trishanku.
+ch: 14 | A Heaven Built for One | Vishvamitra, Vasishtha and Trishanku.
 ch: 15 | Sixty Thousand Sons | King Sagara's horse and the sage Kapila.
 ch: 16 | The River from the Sky | Bhagiratha, Ganga and Shiva's matted locks.
 ch: 17 | Ten Heads | The birth, penance and boons of Ravana.
@@ -138,11 +138,11 @@ era: Treta Yuga
 motif: bow
 c1: #2f5d2a
 c2: #0f230d
-status: planned
+status: writing
 tagline: A prince wakes up on his coronation day and walks into the forest instead, for fourteen years.
-synopsis: Dasharatha has everything but an heir; then he has four. Rama learns from Vishwamitra, frees a woman turned to stone and lifts a bow no king could string. A servant's whisper and two old promises turn the crowning into an exile, and Rama, Sita and Lakshmana walk into Dandaka forest. There they meet sages, demons, a lovestruck rakshasi, a golden deer and a vulture who gives his life. The book ends with the abduction, and with an old woman's berries.
+synopsis: Dasharatha has everything but an heir; then he has four. Rama learns from Vishvamitra, frees a woman turned to stone and lifts a bow no king could string. A servant's whisper and two old promises turn the crowning into an exile, and Rama, Sita and Lakshmana walk into Dandaka forest. There they meet sages, demons, a lovestruck rakshasi, a golden deer and a vulture who gives his life. The book ends with the abduction, and with an old woman's berries.
 ch: 1 | The King Without an Heir | Dasharatha's sacrifice and the pot of sweet rice.
-ch: 2 | Four Princes | Childhood in Ayodhya; Vishwamitra comes to take Rama away.
+ch: 2 | Four Princes | Childhood in Ayodhya; Vishvamitra comes to take Rama away.
 ch: 3 | The Forest of Tataka | The first battle and the secret mantras.
 ch: 4 | The Stone Woman | Ahalya waits for a footstep.
 ch: 5 | The Bow of Shiva | Sita's swayamvara and Parashurama's fury.
@@ -150,7 +150,7 @@ ch: 6 | Two Boons | Manthara whispers; Kaikeyi remembers.
 ch: 7 | Fourteen Years | Ayodhya weeps; Urmila stays behind.
 ch: 8 | The Sandals on the Throne | Bharata refuses the crown.
 ch: 9 | Into Dandaka | Atri, Anasuya and Agastya's gifts.
-ch: 10 | Panchavati | A hut by the Godavari and a visitor called Surpanakha.
+ch: 10 | Panchavati | A hut by the Godavari and a visitor called Shurpanakha.
 ch: 11 | Fourteen Thousand | Khara and Dushana attack.
 ch: 12 | The Golden Deer | Maricha's last disguise.
 ch: 13 | The Line | Lakshmana's warning and a mendicant at the door.
