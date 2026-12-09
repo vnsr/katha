@@ -67,7 +67,7 @@ symbols: Veena, book, rosary, white lotus
 mantra: ॐ ऐं सरस्वत्यै नमः · Om Aim Saraswatyai Namah
 festivals: Vasant Panchami; Saraswati Puja on the 9th day of Navratri
 temples: Sharada Peetham, Sringeri (Karnataka); Basar (Telangana); Koothanur (Tamil Nadu)
-stories: v1c03 | Born from Brahma's creation; vol3 | The River of Words
+stories: v1c03 | Born from Brahma's creation; v3c12 | The River of Words
 fact: Her swan can, the poets say, separate milk from water: the gift of telling the true from the false.
 
 === deity lakshmi
@@ -84,7 +84,7 @@ symbols: Lotus, gold coins, pot of plenty, elephants
 mantra: ॐ श्रीं महालक्ष्म्यै नमः · Om Shreem Mahalakshmyai Namah
 festivals: Diwali (Lakshmi Puja); Sharad Purnima; Fridays; Varalakshmi Vratam
 temples: Mahalakshmi, Kolhapur and Mumbai (Maharashtra); Sripuram (Tamil Nadu)
-stories: v1c10 | She leaves the gods; v1c13 | She rises from the ocean and chooses; vol3 | The Lotus Goddess
+stories: v1c10 | She leaves the gods; v1c13 | She rises from the ocean and chooses; v3c11 | The Lotus Goddess
 fact: When the gods lost their fortune in Volume 1, Lakshmi literally walked out of heaven and into the ocean.
 
 === deity parvati
@@ -118,7 +118,7 @@ symbols: Trident, discus, sword, conch, bow, bell, lotus; the abhaya gesture
 mantra: ॐ दुं दुर्गायै नमः · Om Dum Durgayai Namah
 festivals: Navratri; Durga Puja; Vijayadashami
 temples: Vaishno Devi (Jammu); Kalighat (Kolkata); Chamundeshwari (Mysuru); Kanaka Durga (Vijayawada)
-stories: v1c02 | Yoganidra wakes Vishnu; vol3 | Born of Fury and Nine Nights
+stories: v1c02 | Yoganidra wakes Vishnu; v3c03 | Born of Fury; v3c04 | Nine Nights; v3c08 | Alone in the World; v3c13 | Mother of Food
 fact: Durga's name means "hard to reach" or "fortress". The gods could not defeat Mahishasura, so they poured their combined power into her.
 
 === deity kali
@@ -135,7 +135,7 @@ symbols: Sword, severed head, skirt of arms, red tongue
 mantra: ॐ क्रीं कालिकायै नमः · Om Kreem Kalikayai Namah
 festivals: Kali Puja (on Diwali night in Bengal); Navratri
 temples: Kalighat and Dakshineswar (Kolkata); Pavagadh Mahakali (Gujarat); Ujjain Gadhkalika
-stories: vol3 | Kali Rises; vol3 | The Demon of a Thousand Drops
+stories: v3c06 | Kali Rises; v3c07 | The Demon of a Thousand Drops; v3c09 | Ten Great Wisdoms
 fact: Kali is time (kala) itself, which devours everything. Her devotee Ramakrishna called her simply "Mother".
 
 === deity amba
@@ -152,7 +152,7 @@ symbols: Shri Visa Yantra, the trident, the garbha deep (lamp in a pot)
 mantra: જય અંબે ગૌરી · Jay Ambe Gauri (the famous Gujarati aarti)
 festivals: Navratri and Garba; Bhadarvi Poonam fair; Chaitri Navratri
 temples: Ambaji (Banaskantha); Gabbar hill shrine; Ambika at Junagadh (Girnar)
-stories: v2c06 | The Dance of Grief (where Sati's heart fell); vol3 | Amba of the Arasur Hills
+stories: v2c06 | The Dance of Grief (where Sati's heart fell); v3c16 | Amba of the Arasur Hills
 fact: Ambaji is counted among the Shakti Peethas: tradition says Sati's heart fell here. Every Navratri, Gujarat dances in circles around a lamp in her honour.
 
 === deity ganga
@@ -490,7 +490,11 @@ Satya Yuga | Half woman, half man | Parvati becomes the left half of Shiva at th
 Satya Yuga | The dance in the pine forest | Shiva humbles proud sages and dances the Ananda Tandava; the dance at Chidambaram begins. | v2c12
 After Taraka's fall | Tripura burns | One arrow, in one moment, destroys three flying cities. | v2c13
 A later age | Markandeya defeats Death | Shiva bursts from the lingam and kicks Yama to save a boy of sixteen. | v2c14
-Satya Yuga | The Devi's battles | Durga slays Mahishasura; Kali drinks Raktabija's blood. | vol3
+Satya Yuga | The Glory of the Goddess | A king and a merchant ask the sage Medhas why they still love what has hurt them. | v3c01
+Satya Yuga | The buffalo demon | The fury of all the gods becomes Durga, who slays Mahishasura. | v3c04
+Satya Yuga | Alone in the world | Kali drinks Raktabija's blood; the Goddess takes back her powers and kills Shumbha. | v3c08
+After Kama's burning | The city of jewels | Lalita rises from a fire, defeats Bhandasura and brings Kama back to Rati. | v3c10
+An age of drought | Shakambhari | The hundred-eyed Goddess weeps rivers and feeds the world from her own body. | v3c13
 Age of the sixth Manu | The churning of the ocean | Gods and asuras churn the ocean of milk with Mount Mandara and Vasuki. | v1c11
 Age of the seventh Manu | The great flood | Matsya guides Manu's boat through the flood; our present age of Manu begins. | v1c17
 Treta Yuga | Vamana and Bali | Three steps cover the universe. | vol5
@@ -498,6 +502,7 @@ Treta Yuga | Parashurama | The axe-bearer avatar sweeps the earth of tyrant king
 Treta Yuga | Ganga descends | Bhagiratha brings the river down; Shiva catches her in his hair. | vol5
 Treta Yuga | Ravana lifts Kailash | Shiva's big toe humbles the ten-headed king, who gets his name and his sword. | v2i1
 Treta Yuga | The Ramayana | Rama's exile, Sita's abduction, Hanuman's leap, the war for Lanka. | vol6
+Treta Yuga | The hundred and eighth lotus | Before his last battle, Rama wakes the Goddess out of season and offers his own eye. | v3i1
 Dvapara Yuga | Krishna | Born in a prison, raised in Vrindavan, king of Dwarka. | vol8
 Dvapara Yuga | The Mahabharata | Bhishma's vow, the game of dice, the Gita and eighteen days at Kurukshetra. | vol9
 Kali Yuga begins | Krishna leaves the world | By traditional reckoning, Kali Yuga begins in 3102 BCE. | vol10
@@ -563,20 +568,20 @@ Grishneshwar | Jyotirlinga | Near Ellora, Maharashtra | Shiva | Shiva restored t
 Badrinath | Char Dham | Chamoli, Uttarakhand | Vishnu as Badrinarayan | Where Nara and Narayana performed penance; Lakshmi shaded Vishnu as a badri tree. | vol5 | 30.744,79.493
 Dwarka | Char Dham | Devbhumi Dwarka, Gujarat | Krishna as Dwarkadhish | Krishna's city on the sea; the temple flag is changed several times a day. | vol8 | 22.238,68.968
 Puri | Char Dham | Odisha | Jagannath | Home of the Rath Yatra, when the deities ride huge chariots through the street. | vol8 | 19.805,85.818
-Ambaji | Shakti Peetha | Banaskantha, Gujarat | Amba Mata | Tradition says Sati's heart fell here; worshipped as a yantra, not an image. | v2c06 | 24.335,72.851
-Pavagadh | Devi temple | Panchmahal, Gujarat | Mahakali | A hilltop shrine within the Champaner-Pavagadh UNESCO World Heritage Site. | vol3 | 22.462,73.512
-Kamakhya | Shakti Peetha | Guwahati, Assam | Kamakhya | A great centre of Tantric worship on Nilachal hill. | v2c06 | 26.166,91.705
-Kalighat | Shakti Peetha | Kolkata, West Bengal | Kali | The goddess's temple that gave Calcutta, some say, its name. | vol3 | 22.52,88.342
-Hinglaj | Shakti Peetha | Lasbela, Balochistan, Pakistan | Hinglaj Mata | A cave shrine in Pakistan, still visited by Hindu pilgrims every year. | v2c06 | 25.514,65.517
-Jwalamukhi | Shakti Peetha | Kangra, Himachal Pradesh | Jwala Devi | The goddess is worshipped as natural flames burning from the rock. | v2c06 | 31.876,76.326
-Vaishno Devi | Devi temple | Trikuta hills, Jammu and Kashmir | Vaishno Devi | A cave shrine reached by a long climb, one of India's most visited pilgrimages. | vol3 | 33.03,74.949
-Meenakshi | Devi temple | Madurai, Tamil Nadu | Meenakshi and Sundareshwarar | A temple city of towering, painted gopurams. | vol3 | 9.919,78.119
-Kanyakumari | Devi temple | Tamil Nadu | Kanya Kumari | The virgin goddess at the southern tip of India, where three seas meet. | vol3 | 8.078,77.541
+Ambaji | Shakti Peetha | Banaskantha, Gujarat | Amba Mata | Tradition says Sati's heart fell here; worshipped as a yantra, not an image. | v3c16 | 24.335,72.851
+Pavagadh | Devi temple | Panchmahal, Gujarat | Mahakali | A hilltop shrine within the Champaner-Pavagadh UNESCO World Heritage Site. | v3c16 | 22.462,73.512
+Kamakhya | Shakti Peetha | Guwahati, Assam | Kamakhya | A great centre of Tantric worship on Nilachal hill. | v3c15 | 26.166,91.705
+Kalighat | Shakti Peetha | Kolkata, West Bengal | Kali | The goddess's temple that gave Calcutta, some say, its name. | v3c07 | 22.52,88.342
+Hinglaj | Shakti Peetha | Lasbela, Balochistan, Pakistan | Hinglaj Mata | A cave shrine in Pakistan, still visited by Hindu pilgrims every year. | v3c15 | 25.514,65.517
+Jwalamukhi | Shakti Peetha | Kangra, Himachal Pradesh | Jwala Devi | The goddess is worshipped as natural flames burning from the rock. | v3c15 | 31.876,76.326
+Vaishno Devi | Devi temple | Trikuta hills, Jammu and Kashmir | Vaishno Devi | A cave shrine reached by a long climb, one of India's most visited pilgrimages. | v3c15 | 33.03,74.949
+Meenakshi | Devi temple | Madurai, Tamil Nadu | Meenakshi and Sundareshwarar | A temple city of towering, painted gopurams. | v3c14 | 9.919,78.119
+Kanyakumari | Devi temple | Tamil Nadu | Kanya Kumari | The virgin goddess at the southern tip of India, where three seas meet. | v3c14 | 8.078,77.541
 Prayagraj | Kumbh | Uttar Pradesh | The Triveni Sangam | Where Ganga, Yamuna and the hidden Saraswati meet; host of the Maha Kumbh. | v1c14 | 25.424,81.885
 Haridwar | Kumbh | Uttarakhand | Ganga | Where the Ganga leaves the mountains; evening aarti at Har ki Pauri. | v1c14 | 29.956,78.17
 Ujjain | Kumbh | Madhya Pradesh | Mahakal | One of the four places where drops of amrita fell. | v1c14 | 23.188,75.762
 Nashik | Kumbh | Maharashtra | Godavari | Kumbh city on the Godavari; Panchavati of the Ramayana is here. | v1c14 | 20.008,73.792
-Tirumala Tirupati | Temple | Andhra Pradesh | Venkateswara | One of the most visited temples in the world; many pilgrims offer their hair. | vol5 | 13.683,79.347
+Tirumala Tirupati | Temple | Andhra Pradesh | Venkateswara | One of the most visited temples in the world; many pilgrims offer their hair. | v3c11 | 13.683,79.347
 Ayodhya | Sacred city | Uttar Pradesh | Rama | Birthplace of Rama, on the Sarayu river. | vol6 | 26.799,82.204
 Mathura and Vrindavan | Sacred city | Uttar Pradesh | Krishna | Krishna's birthplace and the forest of his childhood. | vol8 | 27.53,77.68
 Pushkar | Temple | Ajmer, Rajasthan | Brahma | Home of one of the very few Brahma temples, beside a sacred lake. | v1c04 | 26.488,74.552
@@ -587,7 +592,7 @@ Sabarimala | Temple | Pathanamthitta, Kerala | Ayyappa | A forest pilgrimage und
 Palani | Temple | Tamil Nadu | Murugan | Where the young god settled after losing the race around the world. | vol4 | 10.438,77.52
 Gokarna | Temple | Karnataka | Shiva (Mahabaleshwar) | Where Ganesha tricked Ravana into setting down the atmalinga. | vol4 | 14.548,74.319
 Dakor | Temple | Kheda, Gujarat | Ranchhodraiji (Krishna) | A devotee's Krishna who, legend says, came from Dwarka to stay. | vol8 | 22.753,73.149
-Girnar | Sacred mountain | Junagadh, Gujarat | Dattatreya and Amba | Thousands of steps lead past Jain and Hindu shrines to Dattatreya's peak. | vol3 | 21.528,70.53
+Girnar | Sacred mountain | Junagadh, Gujarat | Dattatreya and Amba | Thousands of steps lead past Jain and Hindu shrines to Dattatreya's peak. | v3c16 | 21.528,70.53
 Modhera | Temple | Mehsana, Gujarat | Surya | An 11th-century sun temple with a great stepped tank. | v1c15 | 23.583,72.133
 Konark | Temple | Odisha | Surya | The sun's chariot carved in stone, with twelve pairs of wheels. | v1c15 | 19.888,86.095
 Angkor Wat | Temple | Siem Reap, Cambodia | Vishnu | The largest religious monument on earth, with a famous relief of the churning of the ocean. | v1c11 | 13.412,103.867
@@ -599,11 +604,17 @@ Thirukkadaiyur | Temple | Mayiladuthurai, Tamil Nadu | Shiva as Amritaghateshvar
 Srikalahasti | Temple · Air lingam | Tirupati district, Andhra Pradesh | Shiva as Kalahastishvara | Named for a spider, a serpent and an elephant; the hunter Kannappa gave his eye here. | v2c16 | 13.75,79.699
 Ellora Kailasa temple | Rock-cut temple | Chhatrapati Sambhajinagar district, Maharashtra | Shiva | A whole temple carved down into a hill in the 8th century; Ravana shakes Kailash on its wall. | v2i1 | 20.024,75.179
 Triyuginarayan | Temple | Rudraprayag, Uttarakhand | Vishnu; the wedding of Shiva and Parvati | A fire said to have burned since it witnessed Shiva and Parvati's wedding. | v2c10 | 30.596,78.973
+Chamundi Hill | Devi temple | Mysuru, Karnataka | Chamundeshwari | The goddess who killed Mahishasura, above the city said to be named after him; a painted statue of the demon stands near her temple. | v3c02 | 12.273,76.671
+Vindhyachal | Devi temple | Mirzapur, Uttar Pradesh | Vindhyavasini | Kaushiki as "she who dwells in the Vindhyas"; at Navratri pilgrims walk a triangle of three temples. | v3c05 | 25.162,82.506
+Tarapith | Shakti Peetha | Birbhum, West Bengal | Tara | A temple beside a cremation ground, home of the 19th-century saint Bamakhepa. | v3c09 | 24.113,87.798
+Pitambara Peeth | Devi temple | Datia, Madhya Pradesh | Bagalamukhi and Dhumavati | The goddess in yellow who silences enemies, with one of India's very few shrines to the widow goddess. | v3c09 | 25.666,78.459
+Kolhapur Mahalakshmi | Devi temple | Kolhapur, Maharashtra | Mahalakshmi | Where Lakshmi went when she walked out of Vaikuntha; on a few evenings a year the setting sun lights her image. | v3c11 | 16.695,74.224
+Banashankari | Devi temple | Badami, Karnataka | Banashankari (Shakambhari) | The forest goddess who fed a starving world; her festival falls on the full moon of Paush. | v3c13 | 15.946,75.716
 
 ## festivals
 # name | hindu month | approx | months | deity | story | how | ref
 Makar Sankranti · Uttarayan · Pongal | Paush–Magh (solar) | Around 14 January | 1 | Surya | The sun begins its northward journey; Bhishma waited on his bed of arrows for this day to die. | Kites over Gujarat, til-gud sweets, Pongal rice boiling over in Tamil Nadu, bonfires for Lohri. | vol10
-Vasant Panchami | Magha, bright 5th | January–February | 1,2 | Saraswati | The goddess of learning is honoured as spring begins. | Yellow clothes, books and instruments placed before Saraswati; children write their first letters. | vol3
+Vasant Panchami | Magha, bright 5th | January–February | 1,2 | Saraswati | The goddess of learning is honoured as spring begins. | Yellow clothes, books and instruments placed before Saraswati; children write their first letters. | v3c12
 Maha Shivaratri | Magha or Phalguna, dark 14th | February–March | 2,3 | Shiva | The night the pillar of light appeared; also the night of Shiva and Parvati's wedding. | Fasting, night-long vigil, water and milk poured on the lingam. | v2e0
 Holi | Phalguna full moon | March | 3 | Vishnu, Krishna | Holika burns while Prahlada survives; Krishna colours Radha's face. | Bonfires the night before, then colours, water and sweets. | vol5
 Ram Navami | Chaitra, bright 9th | March–April | 3,4 | Rama | Rama's birth at noon in Ayodhya. | Ramayana readings, processions; ends Chaitra Navratri. | vol6
@@ -617,10 +628,10 @@ Raksha Bandhan | Shravan full moon | August | 8 | Krishna, Lakshmi | Draupadi to
 Janmashtami | Shravan or Bhadrapada, dark 8th | August–September | 8,9 | Krishna | Krishna born at midnight in Kamsa's prison. | Fasting until midnight, cradles, dahi handi human pyramids. | vol8
 Ganesh Chaturthi | Bhadrapada, bright 4th | August–September | 8,9 | Ganesha | Ganesha's birthday; the night the moon laughed at him. | Ten days of worship, then immersion of the murti. | vol4
 Onam | Chingam (Malayalam solar month) | August–September | 8,9 | Mahabali, Vamana | The generous asura king Bali visits his people once a year. | Flower carpets (pookalam), boat races, a great vegetarian feast. | vol5
-Navratri · Durga Puja · Garba | Ashvin, bright 1st–9th | September–October | 9,10 | Durga, Amba | Nine nights of the Goddess's battle against Mahishasura. | Garba and Dandiya in Gujarat, Durga Puja pandals in Bengal, Golu dolls in the South. | vol3
-Dussehra · Vijayadashami | Ashvin, bright 10th | September–October | 9,10 | Rama, Durga | Rama defeats Ravana; Durga defeats Mahishasura. | Ravana effigies burned after Ramlila plays; weapons and tools honoured. | vol7
+Navratri · Durga Puja · Garba | Ashvin, bright 1st–9th | September–October | 9,10 | Durga, Amba | Nine nights of the Goddess's battle against Mahishasura. | Garba and Dandiya in Gujarat, Durga Puja pandals in Bengal, Golu dolls in the South. | v3c04
+Dussehra · Vijayadashami | Ashvin, bright 10th | September–October | 9,10 | Rama, Durga | Rama defeats Ravana; Durga defeats Mahishasura. | Ravana effigies burned after Ramlila plays; weapons and tools honoured. | v3i1
 Sharad Purnima | Ashvin full moon | October | 10 | Lakshmi, Krishna | The night of Krishna's Rasa dance; Lakshmi asks "who is awake?" | Rice pudding left in the moonlight; night vigils. | vol8
-Diwali | Ashvin or Kartik new moon | October–November | 10,11 | Lakshmi, Rama, Krishna | Dhanvantari rises from the ocean; Rama returns home; Krishna defeats Narakasura. | Five days of lamps, rangoli, sweets and new beginnings. | v1c13
+Diwali | Ashvin or Kartik new moon | October–November | 10,11 | Lakshmi, Rama, Krishna | Dhanvantari rises from the ocean; Rama returns home; Krishna defeats Narakasura. | Five days of lamps, rangoli, sweets and new beginnings. | v3c11
 Chhath | Kartik, bright 6th | October–November | 10,11 | Surya, Chhathi Maiya | Thanks to the sun, as in the days of Karna and Draupadi. | Standing in rivers at sunset and sunrise, especially in Bihar. | v1c15
 Dev Deepawali | Kartik full moon | November | 11 | Shiva Tripurari | Shiva destroys the three flying cities. | The ghats of Varanasi lit with countless lamps. | v2c13
 Gita Jayanti | Margashirsha, bright 11th | November–December | 11,12 | Krishna | The day Krishna spoke the Bhagavad Gita to Arjuna. | Gita recitations; celebrations at Kurukshetra. | vol10
@@ -628,6 +639,9 @@ Vaikuntha Ekadashi | Margashirsha or Pausha, bright 11th | December–January | 
 Karthigai Deepam | Karttika full moon (Tamil Karthigai) | November–December | 11,12 | Shiva and Parvati | The pillar of fire; Parvati becomes Shiva's left half at Arunachala. | A beacon on Arunachala hill and rows of clay lamps in every home. | v2c11
 Hartalika Teej | Bhadrapada bright 3rd | August–September | 8,9 | Parvati and Shiva | Parvati's penance to win Shiva. | Women fast, often without water, and worship Shiva and Parvati together. | v2c09
 Arudra Darshan | Margazhi, Thiruvathirai star | December–January | 12,1 | Shiva Nataraja | The cosmic dance at Chidambaram. | Nataraja is bathed and carried out at dawn; a sweet called kali. | v2c12
+Shakambhari Purnima | Paush, full moon | December–January | 12,1 | Shakambhari | The Goddess who wept rivers for nine days and fed a starving world with greens from her own body. | The eight days before it are kept as Shakambhari Navratri; fairs at Sakrai, Saharanpur and Banashankari in Badami. | v3c13
+Ambubachi Mela | Ashadha (solar) | June | 6 | Kamakhya | The Goddess at Kamakhya, where Sati's womb fell, rests for three days each year, as women do. | The sanctum closes for three days; when it reopens, pilgrims receive pieces of red cloth. | v3c15
+Bhadarvi Poonam | Bhadrapada, full moon | August–September | 8,9 | Amba | Her children walk home to the heart of the Mother at Ambaji. | Millions walk to Ambaji carrying red flags; roadside camps feed the walkers for free. | v3c16
 
 ## glossary
 # term | devanagari | meaning
@@ -736,6 +750,18 @@ Avimukta | अविमुक्त | "Never forsaken": Kashi, the city Shiva an
 Bhasma | भस्म | Sacred ash, worn by Shiva and his devotees as three lines on the forehead.
 Aparna | अपर्णा | "She who did not take even a leaf": Parvati during her penance.
 Ananga | अनङ्ग | "The bodiless one": Kama after Shiva's third eye burned him.
+Mahavidya | महाविद्या | "Great Wisdom": one of ten tantric forms of the Goddess, such as Kali, Tara and Dhumavati.
+Matrika | मातृका | "Little mother": a goddess who is the power of a god, such as Brahmani or Vaishnavi; the Mothers fight beside Durga.
+Navaratri | नवरात्रि | "Nine nights": the festival of the Goddess, kept in autumn and in spring.
+Vijayadashami | विजयादशमी | "The victorious tenth": the day Durga killed Mahishasura and Rama killed Ravana.
+Shakti Peetha | शक्तिपीठ | "Seat of power": a place where a part of Sati's body fell to earth.
+Garba | गरबा | Gujarat's circle dance around a lamp in a pierced clay pot, the garbo, "the lamp in the womb".
+Yantra | यन्त्र | A sacred diagram that is a form of a deity, not just a picture of one.
+Shri Chakra | श्रीचक्र | The yantra of Lalita Tripurasundari: nine interlocking triangles, a map of her city.
+Pindi | पिण्डी | A natural rounded stone worshipped as the Goddess, as at Vaishno Devi.
+Bhandara | भण्डारा | A free community feast, open to all, given as an act of devotion.
+Kanya Puja | कन्या पूजा | Washing the feet of little girls and feeding them as the Goddess, during Navratri.
+Akal Bodhan | अकाल बोधन | "Untimely waking": Rama's autumn worship of Durga, the reason for the autumn Durga Puja.
 
 ## seeds
 # title | text | ref
@@ -779,6 +805,15 @@ The toe | Ravana put twenty arms under Kailash and lifted. Shiva did not even st
 Ten horse sacrifices | Brahma came to Kashi to find fault with a king, performed ten perfect horse sacrifices with his help, and never left. The busiest ghat is named after them. | v2c15
 Stop, Kannappa | A hunter who had given one eye to a bleeding lingam put his foot on it to mark the spot for the other. A hand came out of the stone and caught his wrist. | v2c16
 The earring moon | A priest called a new-moon night a full moon. To save him, the goddess Abhirami threw her earring into the sky. | v2c14
+The buffalo's mistake | Mahishasura asked Brahma that no god, man, demon or beast could kill him. "Only a woman," he laughed, "since that will never happen." The gods' fury became Durga, and she did. | v3c02
+Roar, while I drink | In the middle of her battle with the buffalo demon, Durga stopped, drank from Kubera's golden cup, and told him: "Roar for a little while, fool. When I have killed you, it is the gods who will roar here." | v3c04
+The hundred and eighth lotus | Rama needed 108 blue lotuses to worship Durga before his last battle. The Goddess hid one. Rama, called "lotus-eyed", lifted an arrow to offer his own eye instead, and she caught his hand. | v3i1
+Why Kali's tongue is out | After drinking Raktabija's blood, Kali danced so wildly that the world began to break. Shiva lay down in her path; she stepped on his chest, saw who it was, and bit her tongue. | v3c07
+Lemons and chillies at the door | Lakshmi's unlucky elder sister Alakshmi loves sour and hot things. A lemon and seven chillies hung over a door feed her on the doorstep, so she never comes in. | v3c11
+Vishnu's wedding loan | To marry Padmavati on the Seven Hills, Vishnu borrowed a fortune from Kubera. Pilgrims at Tirumala say their offerings help pay the interest, which will not be cleared until the end of the age. | v3c11
+The wife who was late | Another reason Brahma has so few temples: when his wife was late for his sacrifice at Pushkar, he married a milkmaid, Gayatri, on the spot. His first wife cursed him to be worshipped almost nowhere but Pushkar. | v3c12
+Madurai or Chidambaram? | In Madurai the queen, Meenakshi, comes first; in Chidambaram, Shiva the dancer does. So in the south people ask who rules a household: "Is it Madurai in your house, or Chidambaram?" | v3c14
+The lamp in the womb | The garbo, the pierced pot at the heart of Gujarat's garba, is the body; the flame inside is the soul. The dancers circle it all night, as all of us circle the Mother all our lives. | v3c16
 
 === tree kashyapa
 title: The Family of Creation

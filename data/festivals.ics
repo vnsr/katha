@@ -334,4 +334,40 @@ DESCRIPTION:The cosmic dance at Chidambaram. Nataraja is bathed and carried
   out at dawn\; a sweet called kali. Thiruvathirai star in Margazhi.
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:shakambhari-purnima-2027-01-16@katha
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270123
+SUMMARY:Shakambhari Purnima
+DESCRIPTION:The Goddess who wept rivers for nine days and fed a starving wo
+ rld with greens from her own body. The eight days before it are kept as Sh
+ akambhari Navratri\; fairs at Sakrai\, Saharanpur and Banashankari in Bada
+ mi. Main day: 22 January. Shakambhari Navratri runs from Paush bright 8th 
+ to the full moon.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ambubachi-mela-2027-06-22@katha
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270627
+SUMMARY:Ambubachi Mela
+DESCRIPTION:The Goddess at Kamakhya\, where Sati's womb fell\, rests for th
+ ree days each year\, as women do. The sanctum closes for three days\; when
+  it reopens\, pilgrims receive pieces of red cloth. Main day: 22 June. Kam
+ akhya's sanctum closes on 22 June and reopens on 26 June.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bhadarvi-poonam-2027-09-15@katha
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:Bhadarvi Poonam
+DESCRIPTION:Her children walk home to the heart of the Mother at Ambaji. Mi
+ llions walk to Ambaji carrying red flags\; roadside camps feed the walkers
+  for free. The week-long fair at Ambaji ends on this full moon.
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
