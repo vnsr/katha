@@ -186,9 +186,11 @@ Romapada |  | mortals | The king of Anga whose drought ended when Rishyashringa 
 Sumantra |  | mortals | Dasharatha's charioteer and minister, who drove Rama into exile and came home with an empty chariot.
 Manthara |  | mortals | Kaikeyi's old hunchbacked maid, who watched the city decorating itself from the rooftop and turned her mistress's mind.
 Guha |  | mortals | King of the Nishadas at Shringaverapura, Rama's friend "dear as his own life", who kept watch over his first night of exile.
-Trijata |  | mortals | A poor brahmin who threw his staff across the river to win cows from Rama before the exile.
+Trijata |  | mortals | Two people share the name: a poor brahmin who threw his staff to win cows from Rama before the exile, and an old rakshasi in Lanka whose dream foretold Ravana's fall and who comforted Sita.
 Shravana |  | mortals | The young hermit carrying his blind parents on pilgrimage, killed in the dark by a prince's arrow; their curse fell on Dasharatha.
 Ahalya |  | mortals | Gautama's wife, cursed after Indra came to her in her husband's shape, and freed when Rama walked into her hermitage.
+Lava |  | mortals | The younger of Rama and Sita's twin sons, born in Valmiki's hermitage, who sang the Ramayana at his father's sacrifice.
+Kusha |  | mortals | The elder of Rama and Sita's twin sons, named for the kusha grass with which Valmiki blessed him.
 
 ## asuras
 Taraka |  | asuras | The demon whose boon said only a son of Shiva could kill him; he sat on Indra's throne.
@@ -238,6 +240,13 @@ Trishira |  | asuras | A three-headed rakshasa, killed with Khara and Dushana.
 Akampana |  | asuras | The one rakshasa who escaped from Janasthana and told Ravana to steal Rama's wife.
 Ilvala |  | asuras | A demon who fed his brother to brahmins as a ram and called him out of their bellies, until the guest was Agastya.
 Vatapi |  | asuras | Ilvala's brother, served up as a ram, who met his end in Agastya's stomach.
+Rahu |  | asuras | The asura who stole a sip of the nectar at the churning; his immortal head chases the Sun and Moon, and once fled from a baby monkey.
+Simhika |  | asuras | A rakshasi of the sea who caught passing creatures by their shadows, until she caught Hanuman's.
+Prahasta |  | asuras | Ravana's chief minister and general, who questioned Hanuman in the court of Lanka.
+Aksha |  | asuras | Ravana's young son, who fought Hanuman bravely in the ruined ashoka grove and died.
+Ahiravana | Mahiravana | asuras | In northern and eastern tellings, Ravana's sorcerer kinsman, king of Patala, who stole Rama and Lakshmana for a sacrifice.
+Dundubhi |  | asuras | A buffalo-shaped demon who challenged the Ocean and the Himalaya, and was killed by Vali; his blood brought Matanga's curse.
+Mayavi |  | asuras | An asura, son of Maya, whom Vali chased into a cave, which began the quarrel of the two brothers.
 
 ## beings
 Nandi |  | beings | Shiva's bull and gatekeeper, the image of patient devotion, who cursed Ravana.
@@ -259,8 +268,22 @@ Nandini |  | beings | Vasishtha's wish-granting cow, daughter of Kamadhenu, who 
 Menaka |  | beings | The apsara sent to break Vishvamitra's penance, mother of Shakuntala.
 Jatayu |  | beings | The old king of the vultures, son of Aruna and friend of Dasharatha, who fought Ravana in the sky to save Sita and died in Rama's lap.
 Kabandha |  | beings | A headless giant with a mouth in his belly, cursed for his vanity, who was burned, set free and sent Rama to Sugriva.
-Sugriva |  | beings | The monkey prince, son of the Sun, driven out by his brother Vali, who lives on Rishyamukha with four companions.
-Vali |  | beings | The monkey king of Kishkindha, son of Indra, who drove out his brother Sugriva.
+Sugriva |  | beings | The monkey prince, son of the Sun, driven out by his brother Vali, who swore friendship with Rama over a fire and became king of Kishkindha.
+Vali |  | beings | The monkey king of Kishkindha, son of Indra, who carried Ravana round four oceans, drove out his brother Sugriva and fell to Rama's arrow.
+Anjana |  | beings | Hanuman's mother, an apsara cursed to be born as a monkey, wife of the monkey king Kesari.
+Angada |  | beings | Vali's son, made crown prince of Kishkindha, who led the southern search and planted his foot in Ravana's court.
+Jambavan |  | beings | The ancient king of the bears, who ran round Vishnu's three steps when young and reminded Hanuman of his strength.
+Nala |  | beings | A monkey, son of Vishvakarma, who built the bridge to Lanka in five days.
+Nila |  | beings | A monkey general, son of Agni, who danced on Ravana's crowns.
+Sushena |  | beings | The wise old physician of the monkey army, who knew which herb would save Lakshmana.
+Sampati |  | beings | Jatayu's elder brother, whose wings burned when he shielded Jatayu from the sun, and who saw Sita in Lanka.
+Surasa |  | beings | The mother of the serpents, sent by the gods to test Hanuman with an ever-widening mouth.
+Mainaka |  | beings | The golden mountain, Parvati's brother, who hid in the sea from Indra and rose to offer Hanuman a rest.
+Matali |  | beings | Indra's charioteer, who drove Indra's chariot for Rama in the last battle.
+Makardhwaja |  | beings | In folk tellings, Hanuman's son, half monkey and half fish, born from a drop of his sweat, who guarded the gate of Patala.
+Ruma |  | beings | Sugriva's wife, taken by Vali and restored when Sugriva became king.
+Svayamprabha |  | beings | The ascetic of the golden cave who fed the lost monkeys and brought them out to the southern sea.
+Lankini |  | beings | The guardian of the city of Lanka, knocked down by one blow of Hanuman's left fist.
 
 ## frame
 Sauti | Ugrashravas | frame | The storyteller at the fire, son of a bard, who has heard the whole Mahabharata and tells the saga night by night.
@@ -273,3 +296,4 @@ The young man with the spear | young man with the spear | frame | A tall, dusty 
 The traveller | the traveller | frame | A courteous stranger who asks for three steps of ground by the fire, and whom nobody can agree about afterwards.
 The youngest water-girl | youngest water-girl | frame | The smallest and most solemn of the girls who carry water to the ashram, who keeps the traveller's conch.
 The monkey in the tree | monkey in the tamarind tree | frame | A large, polite, golden-brown monkey with a lump on its jaw, who drops into the tamarind tree at the sound of Rama's name and listens all night with its palms joined.
+The old man by the fire | old man by the fire | frame | A huge, slow old man from the south with a white beard over his chest and arms, who comes on a friend's behalf, eats a whole honeycomb and corrects the story.

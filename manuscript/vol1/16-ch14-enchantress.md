@@ -71,7 +71,7 @@ Mohini took the pot. It sat in her hands as if it belonged there.
 
 ## Two rows
 
-So it was arranged with great ceremony. Everyone fasted and bathed. Kusha grass was spread on the ground, and two long rows of seats were laid out facing the east: one row for the gods and one row for the asuras, facing each other, so that everything would be fair and could be seen. The gods were summoned from the shore. They came, puzzled, and sat in their row. The asuras sat in theirs.
+So it was arranged with great ceremony. Everyone fasted and bathed. Sacred kusha grass was spread on the ground, and two long rows of seats were laid out facing the east: one row for the gods and one row for the asuras, facing each other, so that everything would be fair and could be seen. The gods were summoned from the shore. They came, puzzled, and sat in their row. The asuras sat in theirs.
 
 Mohini walked between the rows, the white pot on her hip, her anklets chiming, and began to serve.
 

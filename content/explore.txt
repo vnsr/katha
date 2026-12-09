@@ -220,7 +220,7 @@ symbols: Bow (Kodanda), arrows
 mantra: श्री राम जय राम जय जय राम · Shri Ram Jai Ram Jai Jai Ram
 festivals: Ram Navami; Dussehra; Diwali
 temples: Ayodhya (Uttar Pradesh); Bhadrachalam (Telangana); Rameswaram (Tamil Nadu); Ram Raja, Orchha (Madhya Pradesh)
-stories: v6c01 | Born from a bowl of sweet rice; v6c05 | Breaking Shiva's bow; v6c07 | Fourteen years in the forest; v6c11 | Alone against fourteen thousand; v6c16 | Shabari's berries; vol7 | The Son of the Wind
+stories: v6c01 | Born from a bowl of sweet rice; v6c05 | Breaking Shiva's bow; v6c07 | Fourteen years in the forest; v6c11 | Alone against fourteen thousand; v6c16 | Shabari's berries; v7c11 | Refuge for Vibhishana; v7c16 | Ten heads fall; v7c18 | The unfinished ending
 fact: The Ramayana says Rama's name is greater than Rama himself: stones with his name written on them floated to build the bridge.
 
 === deity sita
@@ -237,7 +237,7 @@ symbols: Lotus; the furrow (sita means furrow)
 mantra: ॐ श्री सीतायै नमः · Om Shri Sitayai Namah
 festivals: Sita Navami; Vivah Panchami (her wedding with Rama)
 temples: Janakpur (Nepal); Sitamarhi (Bihar)
-stories: v6c05 | Found in a furrow; v6c13 | The Line; v6c14 | A blade of grass in Lanka; vol7 | Under the Ashoka Tree; vol7 | The Unfinished Ending
+stories: v6c05 | Found in a furrow; v6c13 | The Line; v6c14 | A blade of grass in Lanka; v7c09 | Under the Ashoka Tree; v7c17 | The ordeal by fire; v7c18 | Home to the Earth
 fact: King Janaka found her as a baby in a furrow while ploughing a sacred field. At the end of her story, the Earth opens and takes her home.
 
 === deity hanuman
@@ -254,7 +254,7 @@ symbols: Gada (mace), the Dronagiri mountain, sindoor (vermilion)
 mantra: ॐ हं हनुमते नमः · Om Ham Hanumate Namah
 festivals: Hanuman Jayanti; Tuesdays and Saturdays
 temples: Sankat Mochan (Varanasi); Hanuman Garhi (Ayodhya); Salangpur Hanuman (Gujarat); Jakhu (Shimla)
-stories: vol7 | The Son of the Wind; vol10 | The Old Monkey on the Path
+stories: v7c01 | The monkey who swallowed the sun; v7c06 | Remember who you are; v7c09 | Under the ashoka tree; v7c10 | Lanka burns; v7c15 | Carrying a mountain; v7i2 | Five faces; vol10 | The Old Monkey on the Path
 fact: Hanu means jaw. As a baby he leapt to eat the sun, and Indra's thunderbolt struck his jaw, which gave him his name.
 
 === deity krishna
@@ -339,7 +339,7 @@ symbols: Lotus, chariot, wheel
 mantra: ॐ सूर्याय नमः · Om Suryaya Namah (and the Gayatri mantra)
 festivals: Makar Sankranti; Chhath; Ratha Saptami
 temples: Konark (Odisha); Modhera (Gujarat); Martand (Kashmir)
-stories: v1c15 | Aruna, the dawn; vol7 | Hanuman's teacher; vol9 | Karna's father
+stories: v1c15 | Aruna, the dawn; v7c02 | Hanuman's teacher; vol9 | Karna's father
 fact: Surya's charioteer Aruna is the colour of dawn. Why he has no legs is told in Volume 1, Chapter 15.
 
 === deity chandra
@@ -373,7 +373,7 @@ symbols: Pasha (noose), water pot
 mantra: ॐ वरुणाय नमः · Om Varunaya Namah
 festivals: Narali Purnima, when fishing communities offer coconuts to the sea
 temples: Jhulelal (Sindhi tradition) is linked with Varuna
-stories: v1c13 | The goddess of wine is his daughter; v5i1 | The boy at the post; vol7 | The ocean bows to Rama
+stories: v1c13 | The goddess of wine is his daughter; v5i1 | The boy at the post; v7c12 | The ocean bows to Rama
 fact: In the Rig Veda, Varuna guards rita, the cosmic order, and sees every lie a person tells.
 
 === deity yama
@@ -424,7 +424,7 @@ symbols: Wings, the serpent in his claws
 mantra: ॐ गरुडाय नमः · Om Garudaya Namah
 festivals: Garuda Panchami; Nag Panchami
 temples: Garuda shrines face Vishnu in every Vishnu temple
-stories: v1c15 | The Wager of Two Sisters; v1c16 | The Thief of Heaven; v5c15 | Only the Ganga can save them; vol7 | He frees Rama from the serpent arrows
+stories: v1c15 | The Wager of Two Sisters; v1c16 | The Thief of Heaven; v5c15 | Only the Ganga can save them; v7c14 | He frees Rama from the serpent arrows
 fact: Garuda is the national emblem of Indonesia and Thailand, and the name of Indonesia's national airline.
 
 === deity shesha
@@ -519,8 +519,14 @@ Treta Yuga | Four princes | A bowl of sweet rice from the sacrificial fire gives
 Treta Yuga | Shiva's bow | Rama frees Ahalya, breaks the bow at Janaka's court and marries Sita. | v6c05
 Treta Yuga | The exile | Kaikeyi's two boons send Rama to the forest for fourteen years; Bharata rules with his sandals on the throne. | v6c07
 Treta Yuga | The golden deer | Maricha lures Rama away, Ravana carries Sita off, and the old vulture Jatayu dies fighting him. | v6c13
-Treta Yuga | The war for Lanka | Hanuman's leap, the bridge across the sea and the battle with Ravana. | vol7
+Treta Yuga | The son of the wind | Baby Hanuman leaps at the sun, and Indra's thunderbolt breaks his jaw. | v7c01
+Treta Yuga | Kishkindha | Rama befriends Sugriva and kills Vali; the monkeys search the world for Sita. | v7c04
+Treta Yuga | The leap | Reminded of his strength by Jambavan, Hanuman leaps the ocean, finds Sita and burns Lanka. | v7c07
+Treta Yuga | The bridge | Nala builds a bridge across the sea in five days, and the army crosses to Lanka. | v7c12
 Treta Yuga | The hundred and eighth lotus | Before his last battle, Rama wakes the Goddess out of season and offers his own eye. | v3i1
+Treta Yuga | The fall of Ravana | Kumbhakarna and Indrajit fall, and Brahma's arrow ends the king of Lanka. | v7c16
+Treta Yuga | Homecoming | Sita walks through fire, and Rama comes home to Ayodhya on a night of lamps. | v7c17
+Treta Yuga | Sita returns to the Earth | At Rama's horse sacrifice in the forest of Naimisha, the earth opens and takes Sita home. | v7c18
 Dvapara Yuga | Krishna | Born in a prison, raised in Vrindavan, king of Dwarka. | vol8
 Dvapara Yuga | The Mahabharata | Bhishma's vow, the game of dice, the Gita and eighteen days at Kurukshetra. | vol9
 End of the Dvapara Yuga | The scribe | Ganesha breaks his tusk to keep writing the Mahabharata as Vyasa dictates. | v4c09
@@ -665,6 +671,17 @@ Jatayu Earth's Center | Monument | Chadayamangalam, Kollam, Kerala | Jatayu | Wh
 Lepakshi | Temple | Sri Sathya Sai district, Andhra Pradesh | Veerabhadra · Jatayu | Its name is said to come from Rama's words to the fallen bird, "Le, pakshi!", "Rise, bird!". | v6c14 | 13.8044,77.6094
 Pampa Sarovar | Sacred lake | Near Hampi, Koppal, Karnataka | Rama · Shabari | One of the five sacred lakes, where tradition places Matanga's hermitage and Shabari's cave. | v6c16 | 15.3538,76.4774
 Shabari Dham | Temple | Subir, Dang, Gujarat | Shabari · Rama | Local belief places the meeting of Rama and Shabari here, in the forests of the Dangs. | v6c16 | 20.930,73.825
+Anjanadri Hill | Temple | Anegundi, Koppal, Karnataka | Hanuman | Across the Tungabhadra from Hampi, in country long identified with Kishkindha; about 570 steps lead to the Hanuman temple on top, which many believe marks his birthplace. | v7c03 | 15.356,76.471
+Mahendragiri | Sacred hill | Tirunelveli, Tamil Nadu | Hanuman | One of the hills named as the Mount Mahendra of Hanuman's leap; ISRO's Propulsion Complex tests rocket engines on its slopes. | v7c06 | 8.3883,77.5214
+Seetha Amman Temple | Temple | Seetha Eliya, Nuwara Eliya, Sri Lanka | Sita | Near the Hakgala gardens, where local tradition places the ashoka grove; the island's best-known temple to Sita. | v7c09 | 6.9332,80.8105
+Ussangoda | National park | Hambantota, Sri Lanka | Hanuman | A plateau of red and dark earth above the sea, said in local tradition to have been scorched by the burning of Lanka. | v7c10 | 6.1000,80.9894
+Kelaniya | Temple | Near Colombo, Sri Lanka | Vibhishana | The great Buddhist temple here has a shrine to Vibhishana, whom local tradition says Lakshmana crowned at Kelaniya. | v7c11 | 6.9531,79.9185
+Ram Setu | Shoals | Between Rameswaram and Mannar | Rama | The chain of sandbanks and shoals across the strait, called Rama's bridge or Adam's Bridge. | v7c12 | 9.12,79.52
+Hanuman Dandi | Temple | Bet Dwarka, Gujarat | Hanuman · Makardhwaja | An island temple where Hanuman is worshipped beside his son Makardhwaja. | v7i2 | 22.46,69.13
+Dhalpur, Kullu | Festival ground | Kullu, Himachal Pradesh | Rama as Raghunath | Where Kullu's week-long Dussehra begins on Vijayadashami with Raghunath's chariot and the gods of the valley; no effigies are burned. | v7c16 | 31.958,77.110
+Lava Temple, Lahore Fort | Temple | Lahore, Pakistan | Lava | A small, empty temple to Lava inside the fort, linked with the legend that Lava founded Lahore. | v7c18 | 31.588,74.310
+Phra Prang Sam Yot | Temple ruins | Lopburi, Thailand | Hanuman | Khmer temple ruins full of monkeys, where Lopburi lays out its yearly feast for them. | v7i1 | 14.802,100.614
+Naimisharanya | Sacred forest | Nimsar, Sitapur, Uttar Pradesh | Vishnu · Lalita | On the Gomati, where Sauti told his stories to Shaunaka's sages and where Valmiki places Rama's horse sacrifice; pilgrims bathe in the Chakra Tirtha, where Brahma's wheel is said to have come to rest. | v1p0 | 27.3486,80.4864
 
 ## festivals
 # name | hindu month | approx | months | deity | story | how | ref
@@ -673,7 +690,7 @@ Vasant Panchami | Magha, bright 5th | January–February | 1,2 | Saraswati | The
 Maha Shivaratri | Magha or Phalguna, dark 14th | February–March | 2,3 | Shiva | The night the pillar of light appeared; also the night of Shiva and Parvati's wedding. | Fasting, night-long vigil, water and milk poured on the lingam. | v2e0
 Holi | Phalguna full moon | March | 3 | Vishnu, Krishna | Holika burns while Prahlada survives; Krishna colours Radha's face. | Bonfires the night before, then colours, water and sweets. | v5c06
 Ram Navami | Chaitra, bright 9th | March–April | 3,4 | Rama | Rama's birth at noon in Ayodhya. | Ramayana readings, processions; ends Chaitra Navratri. | v6c01
-Hanuman Jayanti | Chaitra full moon (varies by region) | March–April | 3,4 | Hanuman | The birth of the son of the wind. | Hanuman Chalisa recitations, sindoor offerings, processions. | vol7
+Hanuman Jayanti | Chaitra full moon (varies by region) | March–April | 3,4 | Hanuman | The birth of the son of the wind. | Hanuman Chalisa recitations, sindoor offerings, processions. | v7c01
 Akshaya Tritiya | Vaishakha, bright 3rd | April–May | 4,5 | Vishnu, Lakshmi | Parashurama's birthday; tradition says Ganesha began writing the Mahabharata. | An auspicious day for new beginnings and buying gold. | v5c12
 Rath Yatra | Ashadha, bright 2nd | June–July | 6,7 | Jagannath | Krishna, Balarama and Subhadra ride to their aunt's house. | Huge chariots pulled through Puri, and through Ahmedabad. | vol8
 Guru Purnima | Ashadha full moon | July | 7 | Vyasa | The birthday of Vyasa, who arranged the Vedas and composed the Mahabharata. | Honouring teachers and gurus. | vol9
@@ -886,6 +903,39 @@ Navadha bhakti | नवधा भक्ति | The nine kinds of devotion.
 Jutha | जूठा | Food already tasted by someone, which normally may not be offered to others.
 Shramani | श्रमणी | A woman ascetic.
 Ramlila | रामलीला | "Rama's play": the dramatic performance of the Ramayana.
+Vanara | वानर | A monkey; some say the word means "of the forest".
+Riksha | ऋक्ष | A bear.
+Kishkindha | किष्किन्धा | The kingdom of the monkeys, in the hills south of the Vindhya.
+Hanu | हनु | The jaw; Hanuman is "the one with the jaw".
+Maruti | मारुति | "Son of the wind", a name of Hanuman.
+Bajrangbali | बजरंगबली | The strong one whose body is like the thunderbolt, a name of Hanuman.
+Vyakarana | व्याकरण | Grammar, which Hanuman learned from the Sun.
+Guru-dakshina | गुरुदक्षिणा | The fee a pupil offers his teacher at the end of his studies.
+Agnisakshi | अग्निसाक्षी | "With fire as witness", the way a friendship or a marriage is sworn.
+Nupura | नूपुर | An anklet, often with little bells.
+Chaturmas | चातुर्मास | The "four months" of the rains, when many monks and nuns stay in one place.
+Prayopavesha | प्रायोपवेश | A vow to sit and fast until death.
+Sundara Kanda | सुन्दरकाण्ड | "The beautiful book", the fifth book of the Ramayana, often recited on its own.
+Langhana | लङ्घन | A leap across something, such as Hanuman's leap across the ocean.
+Shimshapa | शिंशपा | The tree in the ashoka grove in whose branches Hanuman hid.
+Chudamani | चूडामणि | A jewel worn in the hair, which Sita sent to Rama.
+Duta | दूत | A messenger or envoy, who by ancient law must never be killed.
+Madhuvana | मधुवन | "The honey forest", Sugriva's garden.
+Akhara | अखाड़ा | A traditional wrestling ground, usually with a shrine to Hanuman.
+Chalisa | चालीसा | A hymn of forty verses, like the Hanuman Chalisa.
+Sindoor | सिन्दूर | Orange-red powder, worn in the hair parting by married women and covering Hanuman's images.
+Abhaya | अभय | "Fearlessness": the safety a protector promises.
+Setu | सेतु | A bridge or causeway.
+Nagapasha | नागपाश | A noose made of serpents.
+Panchamukha | पञ्चमुख | "Five-faced", like the five-faced Hanuman.
+Sanjivani | सञ्जीवनी | "The life-giver", the herb that brings back the dying.
+Vaidya | वैद्य | A physician.
+Aditya Hridayam | आदित्यहृदयम् | "The heart of the Sun", the hymn Agastya taught Rama before the last battle.
+Sarathi | सारथि | A charioteer.
+Agnipariksha | अग्निपरीक्षा | The "ordeal by fire".
+Deepavali | दीपावली | "A row of lamps": Diwali.
+Ram Rajya | रामराज्य | "The rule of Rama", an ideal, just kingdom.
+Bhumija | भूमिजा | "Born of the Earth", a name of Sita.
 
 ## seeds
 # title | text | ref
@@ -905,8 +955,8 @@ A boy inside his teacher | The asuras burned the young sage Kacha, mixed his ash
 Drops of nectar | As the pot of amrita was carried across the sky, drops fell at Prayagraj, Haridwar, Ujjain and Nashik. The Kumbh Mela still gathers there. | v1c14
 Salt in water | A father asked his son to find the salt he had dissolved in water. The boy could not see it, but tasted it everywhere. "You are that," said the father. | roots-3
 The thirty-three gods | Asked how many gods there are, Yajnavalkya counted down: 3,306, then 33, then 6, 3, 2, 1½… and finally one. | ideas-4
-Hanuman's jaw | As a baby, Hanuman mistook the rising sun for a ripe mango and leapt to eat it. Indra's thunderbolt struck his jaw (hanu), and that is how he got his name. | vol7
-The squirrel's stripes | While monkeys hauled boulders for the bridge to Lanka, a small squirrel rolled in sand and shook it into the gaps. Rama stroked its back in thanks, and squirrels have carried his three stripes ever since. | vol7
+Hanuman's jaw | As a baby, Hanuman mistook the rising sun for a ripe mango and leapt to eat it. Indra's thunderbolt struck his jaw (hanu), and that is how he got his name. | v7c01
+The squirrel's stripes | While monkeys hauled boulders for the bridge to Lanka, a small squirrel rolled in sand and shook it into the gaps. Rama stroked its back in thanks, and squirrels have carried his three stripes ever since. | v7c12
 Berries tasted first | Old Shabari waited years for Rama. When he came, she tasted each berry before offering it, to make sure only the sweet ones reached him. He ate every one. | v6c16
 A handful of rice | Sudama, too poor to bring a gift, carried a bundle of beaten rice to his friend King Krishna. Krishna ate it with tears in his eyes, and Sudama went home to find his hut turned into a palace. | vol8
 The thumb | Ekalavya learned archery by practising before a clay image of Drona. When Drona demanded his right thumb as payment, he cut it off without a word. | vol9
@@ -965,6 +1015,13 @@ Your brother has been digested | The demon Ilvala served his brother Vatapi to g
 One step | In the later tellings, Lakshmana draws a line round the house and tells Sita not to cross it. One step over it is all it takes. | v6c13
 The old vulture | Jatayu, sixty thousand years old, flew up to fight Ravana knowing he would lose, because it was the right thing to do. | v6c14
 The kinship of devotion | Tulsidas's Rama tells the old forest woman Shabari that the only kinship he recognises is devotion. | v6c16
+Remember who you are | The strongest being in the world had been cursed to forget his strength until someone reminded him. An old bear on a beach did. | v7c06
+Only the anklets | Shown Sita's jewels, Lakshmana knew only her anklets, because he had bowed at her feet every day. | v7c03
+Seen, Sita | Hanuman's first words on his return put the good news first, so that nobody would be afraid even for a moment. | v7c10
+Even Ravana | Rama vowed to protect anyone who came to him even once saying "I am yours", even Ravana himself. | v7c11
+Is Hanuman alive? | On the night the whole army fell, old Jambavan asked only one question, because if Hanuman lived, they all lived. | v7c15
+Hatred ends with death | When Ravana fell, Rama asked Vibhishana to give his brother a king's funeral: enmity ends at death. | v7c16
+As long as the story is told | Offered heaven, Hanuman asked only to stay on earth for as long as Rama's story is told, and to be there listening. | v7c18
 
 === tree kashyapa
 title: The Family of Creation
