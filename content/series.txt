@@ -53,7 +53,7 @@ era: Satya Yuga, told across many ages
 motif: lamp
 c1: #7a1c1c
 c2: #2e0a0a
-status: planned
+status: writing
 tagline: The gods had weapons. They did not have her.
 synopsis: When a buffalo demon who can be killed by no man and no god takes heaven, the fury of all the gods pours into one blazing form: Durga, riding a lion, ten arms, ten weapons. Nine nights of battle become Navratri. Then come Kali, who drinks a demon's blood before it can multiply, the ten Great Wisdoms, Lakshmi and Saraswati, Shakambhari who feeds a starving world from her own body, the warrior queen of Madurai, and Amba of the Arasur hills, whose lamp-lit Garba circles still turn every autumn.
 ch: 1 | The King, the Merchant and the Sage | A deposed king asks why he still loves those who betrayed him.
