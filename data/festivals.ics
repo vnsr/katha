@@ -370,4 +370,27 @@ DESCRIPTION:Her children walk home to the heart of the Mother at Ambaji. Mi
   for free. The week-long fair at Ambaji ends on this full moon.
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:thaipusam-2027-01-22@katha
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Thaipusam
+DESCRIPTION:The day Parvati gave Murugan his spear\, the Vel\, before his w
+ ar with Surapadman. Devotees carry kavadi\, often with pierced skin\; vast
+  crowds at Palani and at the Batu Caves in Malaysia. Also a public holiday
+  in several Malaysian states.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:skanda-shashti-2027-10-30@katha
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20271030
+DTEND;VALUE=DATE:20271105
+SUMMARY:Skanda Shashti
+DESCRIPTION:Six days of fasting end with Murugan's victory over Surapadman.
+  Soorasamharam acted out on the beach at Tiruchendur\; the next day\, his 
+ wedding. Main day: 4 November. Soorasamharam at Tiruchendur on 4 November.
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

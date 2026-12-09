@@ -36,7 +36,7 @@ On the third night, in *The Mother of All*, the women of the ashram came to list
 **Gods, sages and others**
 - **Agni**, the fire god, who carries what nobody else can carry; **Indra**; **Brahma**; **Vishnu**, who is Parvati's brother in the south; **Narada**, with a mango; **Chandra**, the Moon, who laughs at the wrong moment; **Kubera**, the richest of the gods, who gives a feast.
 - **Vyasa**, the sage who composed the Mahabharata and needed someone to write it down.
-- **Avvaiyar**, a wise old poet of the Tamil country, in an interlude out of time.
+- **Agastya**, the short sage who carries a whole river in his water-pot, and **Avvaiyar**, a wise old poet of the Tamil country, in two interludes.
 - **Lokmanya Tilak**, a newspaper editor of Pune, who brought Ganesha out onto the street.
 
 **The demons**

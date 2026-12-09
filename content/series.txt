@@ -81,7 +81,8 @@ era: Satya Yuga
 motif: om
 c1: #b5541c
 c2: #4a1d06
-status: writing
+status: ready
+print_pages: 223
 tagline: One son was born of fire and six mothers. The other was made from turmeric by a lonely goddess.
 synopsis: The gods need a general, and only a son of Shiva can defeat the demon Taraka; Kartikeya is born to win that war. Meanwhile Parvati shapes a boy from turmeric paste to guard her door, and the son who will not let Shiva pass ends up with an elephant's head and the first place in every prayer. Races around the world, a cursed moon, a broken tusk that writes the Mahabharata, eight demons who are really eight vices, and the god who brought the festival onto the streets.
 ch: 1 | Six Mothers for One Child | Agni, Ganga, a reed forest and the Krittika stars.

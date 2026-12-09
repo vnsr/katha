@@ -101,7 +101,7 @@ symbols: Lotus, mirror, trident; the red of the married woman
 mantra: ॐ उमायै नमः · Om Umayai Namah
 festivals: Navratri; Teej; Gauri Puja; Karva Chauth
 temples: Kamakhya (Assam); Meenakshi (Madurai); Annapurna (Varanasi)
-stories: v2c07 | Daughter of the Mountain; v2c09 | Aparna; v2c11 | Gauri, and the left half of Shiva; v2c15 | Annapurna feeds Shiva in Kashi; vol3 | The Mother of All; vol4 | The Boy Made of Turmeric
+stories: v2c07 | Daughter of the Mountain; v2c09 | Aparna; v2c11 | Gauri, and the left half of Shiva; v2c15 | Annapurna feeds Shiva in Kashi; v3c05 | Kaushiki steps out of her; v4c03 | The Boy Made of Turmeric; v4c04 | The Head of an Elephant
 fact: Her name Aparna means "without even a leaf": during her penance for Shiva she stopped eating even fallen leaves.
 
 === deity durga
@@ -186,7 +186,7 @@ symbols: Modak, ankusha (elephant goad), pasha (noose), broken tusk
 mantra: ॐ गं गणपतये नमः · Om Gam Ganapataye Namah
 festivals: Ganesh Chaturthi; Sankashti Chaturthi every month
 temples: Siddhivinayak (Mumbai); the Ashtavinayak temples (Maharashtra); Dagdusheth (Pune); Uchchi Pillayar (Tiruchirappalli)
-stories: vol4 | The Sons of Kailash
+stories: v4c03 | The Boy Made of Turmeric; v4c04 | The Head of an Elephant; v4c06 | The Race Around the World; v4c08 | Kubera's Feast; v4c09 | The Broken Tusk; v4c11 | The Stone That Would Not Move
 fact: Every Hindu ceremony begins with a prayer to Ganesha. Tradition says he wrote down the Mahabharata as Vyasa dictated it.
 
 === deity kartikeya
@@ -203,7 +203,7 @@ symbols: Vel (spear), peacock, rooster banner
 mantra: ॐ शरवणभवाय नमः · Om Saravanabhavaya Namah
 festivals: Thaipusam; Skanda Shashti
 temples: Palani, Tiruchendur, Swamimalai (Tamil Nadu); Batu Caves (Malaysia)
-stories: vol4 | Six Mothers for One Child
+stories: v4c01 | Six Mothers for One Child; v4c02 | The General of the Gods; v4c06 | The Race Around the World; v4c12 | Valli of the Hills
 fact: He was raised by six star-nymphs, the Krittikas (the Pleiades), which is why he has six faces.
 
 === deity rama
@@ -322,7 +322,7 @@ symbols: Flame, ladle, fire altar
 mantra: ॐ अग्नये स्वाहा · Om Agnaye Svaha
 festivals: Every homa and havan; Lohri and Holi bonfires
 temples: Agni is present wherever there is a sacred fire
-stories: v1c03 | First among the creations; vol4 | Six Mothers for One Child
+stories: v1c03 | First among the creations; v4c01 | Six Mothers for One Child
 fact: The very first word of the Rig Veda is Agni: "Agnim ile purohitam", I praise Agni, the priest.
 
 === deity surya
@@ -488,6 +488,10 @@ Satya Yuga | Varaha and Narasimha | Vishnu as boar and lion-man defeats the twin
 Satya Yuga | Parvati and Shiva | Parvati's penance; Kama burned; the strangest wedding in creation. | v2c10
 Satya Yuga | Half woman, half man | Parvati becomes the left half of Shiva at the hill of fire, Arunachala. | v2c11
 Satya Yuga | The dance in the pine forest | Shiva humbles proud sages and dances the Ananda Tandava; the dance at Chidambaram begins. | v2c12
+Satya Yuga | Six mothers | Six sparks from Shiva's eye become Kartikeya, nursed by the Krittikas. | v4c01
+Satya Yuga | The general of the gods | Six days old, Kartikeya leads the gods and kills Taraka. | v4c02
+Satya Yuga | The boy at the door | Parvati makes Ganesha from turmeric; he gets an elephant's head and the first place in every prayer. | v4c04
+Satya Yuga | The race around the world | Ganesha circles his parents; Kartikeya goes south to Palani. | v4c06
 After Taraka's fall | Tripura burns | One arrow, in one moment, destroys three flying cities. | v2c13
 A later age | Markandeya defeats Death | Shiva bursts from the lingam and kicks Yama to save a boy of sixteen. | v2c14
 Satya Yuga | The Glory of the Goddess | A king and a merchant ask the sage Medhas why they still love what has hurt them. | v3c01
@@ -501,10 +505,13 @@ Treta Yuga | Vamana and Bali | Three steps cover the universe. | vol5
 Treta Yuga | Parashurama | The axe-bearer avatar sweeps the earth of tyrant kings. | vol5
 Treta Yuga | Ganga descends | Bhagiratha brings the river down; Shiva catches her in his hair. | vol5
 Treta Yuga | Ravana lifts Kailash | Shiva's big toe humbles the ten-headed king, who gets his name and his sword. | v2i1
+Treta Yuga | The cow's ear | Ganesha, as a cowherd boy, makes Ravana set down Shiva's Atmalinga at Gokarna. | v4c11
 Treta Yuga | The Ramayana | Rama's exile, Sita's abduction, Hanuman's leap, the war for Lanka. | vol6
 Treta Yuga | The hundred and eighth lotus | Before his last battle, Rama wakes the Goddess out of season and offers his own eye. | v3i1
 Dvapara Yuga | Krishna | Born in a prison, raised in Vrindavan, king of Dwarka. | vol8
 Dvapara Yuga | The Mahabharata | Bhishma's vow, the game of dice, the Gita and eighteen days at Kurukshetra. | vol9
+End of the Dvapara Yuga | The scribe | Ganesha breaks his tusk to keep writing the Mahabharata as Vyasa dictates. | v4c09
+An age of kings | The boy with the bell | Ayyappa, son of Shiva and Mohini, kills Mahishi and takes his seat at Sabarimala. | v4c13
 Kali Yuga begins | Krishna leaves the world | By traditional reckoning, Kali Yuga begins in 3102 BCE. | vol10
 End of Kali Yuga | Kalki | A rider on a white horse will begin a new age. | vol10
 
@@ -588,16 +595,16 @@ Pushkar | Temple | Ajmer, Rajasthan | Brahma | Home of one of the very few Brahm
 Kailash–Mansarovar | Sacred mountain | Tibet | Shiva | The abode of Shiva; pilgrims walk around the mountain, never climb it. | v2c11 | 31.067,81.312
 Pashupatinath | Temple | Kathmandu, Nepal | Shiva as Lord of Animals | Nepal's greatest Shiva temple, on the Bagmati river. | v2c01 | 27.71,85.349
 Chidambaram | Temple | Tamil Nadu | Nataraja | Where Shiva performs his cosmic dance; the sanctum holds "space" itself. | v2c12 | 11.399,79.693
-Sabarimala | Temple | Pathanamthitta, Kerala | Ayyappa | A forest pilgrimage undertaken after a 41-day vow. | vol4 | 9.435,77.081
-Palani | Temple | Tamil Nadu | Murugan | Where the young god settled after losing the race around the world. | vol4 | 10.438,77.52
-Gokarna | Temple | Karnataka | Shiva (Mahabaleshwar) | Where Ganesha tricked Ravana into setting down the atmalinga. | vol4 | 14.548,74.319
+Sabarimala | Temple | Pathanamthitta, Kerala | Ayyappa | A forest pilgrimage undertaken after a 41-day vow. | v4c13 | 9.435,77.081
+Palani | Temple | Tamil Nadu | Murugan | Where the young god settled after losing the race around the world. | v4c06 | 10.438,77.52
+Gokarna | Temple | Karnataka | Shiva (Mahabaleshwar) | Where Ganesha tricked Ravana into setting down the atmalinga. | v4c11 | 14.548,74.319
 Dakor | Temple | Kheda, Gujarat | Ranchhodraiji (Krishna) | A devotee's Krishna who, legend says, came from Dwarka to stay. | vol8 | 22.753,73.149
 Girnar | Sacred mountain | Junagadh, Gujarat | Dattatreya and Amba | Thousands of steps lead past Jain and Hindu shrines to Dattatreya's peak. | v3c16 | 21.528,70.53
 Modhera | Temple | Mehsana, Gujarat | Surya | An 11th-century sun temple with a great stepped tank. | v1c15 | 23.583,72.133
 Konark | Temple | Odisha | Surya | The sun's chariot carved in stone, with twelve pairs of wheels. | v1c15 | 19.888,86.095
 Angkor Wat | Temple | Siem Reap, Cambodia | Vishnu | The largest religious monument on earth, with a famous relief of the churning of the ocean. | v1c11 | 13.412,103.867
 Prambanan | Temple | Java, Indonesia | Shiva, Vishnu, Brahma | A 9th-century temple complex with Ramayana reliefs. | vol6 | -7.752,110.491
-Batu Caves | Temple | Selangor, Malaysia | Murugan | A giant golden statue at the foot of 272 steps; centre of Thaipusam. | vol4 | 3.238,101.684
+Batu Caves | Temple | Selangor, Malaysia | Murugan | A giant golden statue at the foot of 272 steps; centre of Thaipusam. | v4c12 | 3.238,101.684
 Tiruvannamalai | Temple · Fire lingam | Tamil Nadu | Shiva as Arunachaleshvara | The red hill said to be the pillar of fire; the Karthigai Deepam beacon is lit on its summit. | v2c11 | 12.231,79.068
 Kanchipuram Ekambareshvara | Temple · Earth lingam | Tamil Nadu | Shiva, Lord of the single mango tree | Where Parvati held a sand lingam through a flood. | v2c11 | 12.848,79.7
 Thirukkadaiyur | Temple | Mayiladuthurai, Tamil Nadu | Shiva as Amritaghateshvara | Markandeya held the lingam here as Yama's noose fell; famous for 60th and 80th birthday rites. | v2c14 | 11.071,79.828
@@ -610,6 +617,16 @@ Tarapith | Shakti Peetha | Birbhum, West Bengal | Tara | A temple beside a crema
 Pitambara Peeth | Devi temple | Datia, Madhya Pradesh | Bagalamukhi and Dhumavati | The goddess in yellow who silences enemies, with one of India's very few shrines to the widow goddess. | v3c09 | 25.666,78.459
 Kolhapur Mahalakshmi | Devi temple | Kolhapur, Maharashtra | Mahalakshmi | Where Lakshmi went when she walked out of Vaikuntha; on a few evenings a year the setting sun lights her image. | v3c11 | 16.695,74.224
 Banashankari | Devi temple | Badami, Karnataka | Banashankari (Shakambhari) | The forest goddess who fed a starving world; her festival falls on the full moon of Paush. | v3c13 | 15.946,75.716
+Tiruchendur | Temple | Thoothukudi, Tamil Nadu | Murugan | The seashore shrine where the war with Surapadman is acted out on the beach every Skanda Shashti. | v4c02 | 8.496,78.125
+Swamimalai | Temple | Thanjavur, Tamil Nadu | Murugan as Swaminatha | Where the young god explained the meaning of Om to his father. | v4c02 | 10.957,79.326
+Kataragama | Temple | Monaragala, Sri Lanka | Murugan | A jungle shrine honoured by Hindus, Buddhists, Muslims and the Vedda people alike. | v4c02 | 6.417,81.333
+Tiruttani | Temple | Tiruvallur, Tamil Nadu | Murugan, with Valli | Where Murugan married Valli; 365 steps, climbed by crowds on New Year's Eve. | v4c12 | 13.176,79.616
+Siddhivinayak | Temple | Mumbai, Maharashtra | Ganesha | The city's best-loved Ganesha, visited before every new beginning. | v4c05 | 19.017,72.83
+Morgaon | Temple · Ashtavinayaka | Pune district, Maharashtra | Ganesha as Mayureshwar | First and last stop of the eight-temple Ashtavinayaka pilgrimage, linked to the saint Morya Gosavi. | v4c10 | 18.277,74.32
+Dagdusheth Halwai Ganpati | Temple | Pune, Maharashtra | Ganesha | A Pune landmark from the early years of the public Ganeshotsav. | v4c15 | 18.516,73.856
+Murudeshwar | Temple | Uttara Kannada, Karnataka | Shiva | Where a piece of the Atmalinga's covering is said to have landed; a huge seated Shiva faces the sea. | v4c11 | 14.094,74.485
+Talakaveri | Sacred river source | Kodagu, Karnataka | Kaveri | Where Ganesha, as a crow, tipped over Agastya's water-pot and the river Kaveri began. | v4i2 | 12.385,75.49
+Srirangam | Temple | Tiruchirappalli, Tamil Nadu | Vishnu as Ranganatha | The image Vibhishana set down on the Kaveri's bank, guarded by Uchchi Pillaiyar on the Rock Fort nearby. | v4i2 | 10.863,78.69
 
 ## festivals
 # name | hindu month | approx | months | deity | story | how | ref
@@ -626,7 +643,7 @@ Shravan Mondays | Shravan | July–August | 7,8 | Shiva | Shiva's throat burned 
 Nag Panchami | Shravan 5th (bright half in most regions) | July–August | 7,8 | The Nagas | Kadru's serpent children, and Shesha who holds up the world. | Milk and flowers offered to snake images and anthills. | v1c15
 Raksha Bandhan | Shravan full moon | August | 8 | Krishna, Lakshmi | Draupadi tore her sari to bind Krishna's bleeding finger; he promised to protect her. | Sisters tie rakhi threads on brothers' wrists. | vol9
 Janmashtami | Shravan or Bhadrapada, dark 8th | August–September | 8,9 | Krishna | Krishna born at midnight in Kamsa's prison. | Fasting until midnight, cradles, dahi handi human pyramids. | vol8
-Ganesh Chaturthi | Bhadrapada, bright 4th | August–September | 8,9 | Ganesha | Ganesha's birthday; the night the moon laughed at him. | Ten days of worship, then immersion of the murti. | vol4
+Ganesh Chaturthi | Bhadrapada, bright 4th | August–September | 8,9 | Ganesha | Ganesha's birthday; the night the moon laughed at him. | Ten days of worship, then immersion of the murti. | v4c07
 Onam | Chingam (Malayalam solar month) | August–September | 8,9 | Mahabali, Vamana | The generous asura king Bali visits his people once a year. | Flower carpets (pookalam), boat races, a great vegetarian feast. | vol5
 Navratri · Durga Puja · Garba | Ashvin, bright 1st–9th | September–October | 9,10 | Durga, Amba | Nine nights of the Goddess's battle against Mahishasura. | Garba and Dandiya in Gujarat, Durga Puja pandals in Bengal, Golu dolls in the South. | v3c04
 Dussehra · Vijayadashami | Ashvin, bright 10th | September–October | 9,10 | Rama, Durga | Rama defeats Ravana; Durga defeats Mahishasura. | Ravana effigies burned after Ramlila plays; weapons and tools honoured. | v3i1
@@ -642,6 +659,8 @@ Arudra Darshan | Margazhi, Thiruvathirai star | December–January | 12,1 | Shiv
 Shakambhari Purnima | Paush, full moon | December–January | 12,1 | Shakambhari | The Goddess who wept rivers for nine days and fed a starving world with greens from her own body. | The eight days before it are kept as Shakambhari Navratri; fairs at Sakrai, Saharanpur and Banashankari in Badami. | v3c13
 Ambubachi Mela | Ashadha (solar) | June | 6 | Kamakhya | The Goddess at Kamakhya, where Sati's womb fell, rests for three days each year, as women do. | The sanctum closes for three days; when it reopens, pilgrims receive pieces of red cloth. | v3c15
 Bhadarvi Poonam | Bhadrapada, full moon | August–September | 8,9 | Amba | Her children walk home to the heart of the Mother at Ambaji. | Millions walk to Ambaji carrying red flags; roadside camps feed the walkers for free. | v3c16
+Thaipusam | Thai, full moon with Pusam star | January–February | 1,2 | Murugan | The day Parvati gave Murugan his spear, the Vel, before his war with Surapadman. | Devotees carry kavadi, often with pierced skin; vast crowds at Palani and at the Batu Caves in Malaysia. | v4c12
+Skanda Shashti | Kartika, bright 1st–6th | October–November | 10,11 | Murugan | Six days of fasting end with Murugan's victory over Surapadman. | Soorasamharam acted out on the beach at Tiruchendur; the next day, his wedding. | v4c02
 
 ## glossary
 # term | devanagari | meaning
@@ -762,6 +781,15 @@ Pindi | पिण्डी | A natural rounded stone worshipped as the Goddess, 
 Bhandara | भण्डारा | A free community feast, open to all, given as an act of devotion.
 Kanya Puja | कन्या पूजा | Washing the feet of little girls and feeding them as the Goddess, during Navratri.
 Akal Bodhan | अकाल बोधन | "Untimely waking": Rama's autumn worship of Durga, the reason for the autumn Durga Puja.
+Vel | வேல் | Murugan's leaf-shaped spear, given to him by his mother Parvati.
+Modak | मोदक | Ganesha's favourite sweet: a steamed rice-flour dumpling filled with coconut and jaggery.
+Kavadi | காவடி | A decorated arch carried on the shoulders by Murugan's devotees, especially on Thaipusam.
+Visarjan | विसर्जन | Immersion: the farewell of a festival image to the water.
+Atmalinga | आत्मलिङ्ग | Shiva's own soul in the form of a lingam, which Ravana could not lift at Gokarna.
+Vighna | विघ्न | An obstacle; Ganesha is Vighnaharta, the remover of obstacles.
+Irumudi | இருமுடி | The two-part bundle Sabarimala pilgrims carry on their heads, with offerings and food.
+Kamandalu | कमण्डलु | The water-pot every sage carries; Agastya's held a whole river.
+Thoppukaranam | தோப்புக்கரணம் | Holding the earlobes with crossed arms and squatting up and down before Ganesha, in apology.
 
 ## seeds
 # title | text | ref
@@ -797,7 +825,7 @@ Nandi's patience | In every Shiva temple, Nandi sits facing the sanctum, waiting
 The fish who kept growing | A king lifted water from a river and found a tiny fish in his palms, begging for protection. Every night it outgrew its home: a pot, a jar, a well, a lake, the ocean. Then it told him the world would drown in seven days. | v1c17
 A house above the clouds | When the monsoon came, Sati asked Shiva where their house was. He had none. So he took her up above the clouds, to the summit of Kailash, where no rain could reach them. | v2c02
 The goat-headed king | Daksha's head was burned in his own sacrificial fire, so Shiva gave him the head of the sacrificial goat. The proud king's first words with it were a bleating apology. | v2c05
-A tusk for a pen | When Ganesha's pen broke while writing the Mahabharata, he snapped off his own tusk to keep writing, because he had promised not to stop. | vol4
+A tusk for a pen | When Ganesha's pen broke while writing the Mahabharata, he snapped off his own tusk to keep writing, because he had promised not to stop. | v4c09
 Half a god | A sage who worshipped only Shiva flew between him and Parvati as a bee. She became his left half, and the sage ended up a skeleton with three legs. | v2c11
 Why the dwarf lives | Under Nataraja's foot lies Apasmara, the demon of forgetting. He is never killed: if ignorance died, no one would ever have to search for wisdom. | v2c12
 A cow and her calf | A magic well kept bringing dead demons back to life, until Vishnu and Brahma wandered in at noon as a cow and calf and drank it dry. | v2c13
@@ -814,6 +842,15 @@ Vishnu's wedding loan | To marry Padmavati on the Seven Hills, Vishnu borrowed a
 The wife who was late | Another reason Brahma has so few temples: when his wife was late for his sacrifice at Pushkar, he married a milkmaid, Gayatri, on the spot. His first wife cursed him to be worshipped almost nowhere but Pushkar. | v3c12
 Madurai or Chidambaram? | In Madurai the queen, Meenakshi, comes first; in Chidambaram, Shiva the dancer does. So in the south people ask who rules a household: "Is it Madurai in your house, or Chidambaram?" | v3c14
 The lamp in the womb | The garbo, the pierced pot at the heart of Gujarat's garba, is the body; the flame inside is the soul. The dancers circle it all night, as all of us circle the Mother all our lives. | v3c16
+Six faces, six mothers | Six sparks from Shiva's third eye became six babies on six lotuses. Six star-maidens, the Krittikas, nursed them, and Parvati hugged all six into one child with six faces. | v4c01
+The six-day-old teacher | Murugan asked Brahma what Om means, and Brahma could not explain it. Shiva sat at his son's feet like a pupil to hear the answer, whispered in his ear. | v4c02
+You are my world | Murugan flew round the world three times on his peacock. Ganesha walked round his parents three times and said they were his world, and won the fruit of wisdom. | v4c06
+Why Ganesha wears a snake | After a birthday of eating sweets at every house, Ganesha fell off his frightened mouse and his belly burst. He tied it up with the snake that had scared the mouse. | v4c07
+A handful of grain | Kubera's whole city could not fill Ganesha. One handful of roasted grain, offered humbly and with love, did. | v4c08
+The dent at Gokarna | Ravana punched the cowherd boy who made him put down Shiva's soul-lingam. The boy was Ganesha, and his image at Gokarna still has the dent. | v4c11
+Hot fruit or cold? | A boy in a jamun tree asked the wise old poet Avvaiyar which she wanted. She chose hot, blew the sand off the fallen fruit, and the boy, Murugan, laughed. | v4i1
+Ganpati Bappa, Morya | The saint Morya Gosavi loved Ganesha so much that his name is shouted with the god's at every Ganesh procession. | v4c15
+Why people hold their ears | Agastya was about to knock a naughty boy on the head for tipping over his water-pot and releasing the Kaveri. The boy was Ganesha, so the sage knocked his own temples and held his ears instead. | v4i2
 
 === tree kashyapa
 title: The Family of Creation
@@ -847,7 +884,7 @@ ref: v1c07
 
 === tree kailash
 title: The Family of Kailash
-ref: vol4
+ref: v4c01
 - Shiva and Parvati
   - Kartikeya (Skanda, Murugan), with Devasena and Valli
   - Ganesha, with Riddhi and Siddhi (in Western India)

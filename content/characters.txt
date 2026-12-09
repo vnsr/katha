@@ -19,13 +19,16 @@ Kubera |  | gods | Keeper of the earth's treasures, Shiva's friend and neighbour
 Brihaspati |  | gods | Guru of the gods, master of sacred speech and of strategy.
 Dhanvantari |  | gods | Physician of the gods, who rose from the churning ocean holding the pot of nectar.
 Vishvakarma |  | gods | The architect and craftsman of the gods.
-Ganesha | Vinayaka, Ganapati, Dhundhiraj | gods | Parvati's elephant-headed son, remover of obstacles, who hides things from those who forget him.
-Kartikeya | Skanda, Murugan | gods | Shiva's six-faced son, born to defeat the demon Taraka.
+Ganesha | Vinayaka, Ganapati, Dhundhiraj, Pillaiyar, Ekadanta, Gajanana, Vighneshvara, Vakratunda, Lambodara, Mahodara, Vighnaraja, Dhumravarna | gods | Parvati's elephant-headed son, remover of obstacles, who hides things from those who forget him.
+Kartikeya | Skanda, Murugan, Kumara, Shanmukha, Subrahmanya, Velan, Swaminatha, Sharavanabhava, Dandayudhapani | gods | Shiva's six-faced son, born to defeat the demon Taraka.
 Virabhadra |  | gods | The terrible warrior born from Shiva's matted lock to destroy Daksha's sacrifice.
 Bhairava | Kala Bhairava | gods | Shiva's fearsome form who cut off Brahma's fifth head and now guards Kashi as its police chief.
 Rama |  | gods | Vishnu's seventh avatar, prince of Ayodhya, who worshipped Shiva at Rameshwaram.
 Krishna |  | gods | Vishnu's eighth avatar, whose son Pradyumna is Kama born again.
 Hanuman |  | gods | The son of the Wind, whom many traditions call Shiva himself; he flew a lingam from Kailash for Rama.
+Ayyappa | Manikandan, Hariharaputra, Shasta | gods | The son of Shiva and Mohini, found by a river with a bell at his throat, who sits in meditation at Sabarimala.
+Shani |  | gods | The dark god of the planet Saturn, whose glance, in one telling, took away the baby Ganesha's head.
+Parashurama |  | gods | The axe-bearing warrior-sage, one of Vishnu's descents, whose axe cost Ganesha a tusk.
 
 ## goddesses
 Lakshmi | Mahalakshmi | goddesses | Goddess of fortune and beauty, who rose from the churning ocean and chose Vishnu.
@@ -58,6 +61,13 @@ Ambaji | Amba Mata | goddesses | The Mother of the Arasur hills, where Sati's he
 Padmavati |  | goddesses | The princess of the Seven Hills who married Vishnu as Srinivasa, with a loan from Kubera.
 Gayatri |  | goddesses | The milkmaid Brahma married at Pushkar when his first wife was late; also the name of the most famous Vedic mantra.
 Sita |  | goddesses | Rama's wife, stolen by Ravana and carried away to Lanka.
+The Krittikas | Krittikas | goddesses | Six star-maidens, the Pleiades, who nursed the six babies who became Kartikeya.
+Devasena |  | goddesses | Indra's daughter, "the army of the gods", Kartikeya's first wife.
+Valli |  | goddesses | A girl of the hill tribes who guarded the millet, wooed by Murugan in disguise after disguise.
+Riddhi and Siddhi | Riddhi, Siddhi, Buddhi | goddesses | Prosperity and success: Ganesha's two wives in the north.
+Santoshi | Santoshi Mata | goddesses | Ganesha's daughter, the goddess of contentment, made so that Shubh and Labh would have a sister.
+Malikappuram |  | goddesses | The woman freed from the she-buffalo Mahishi, who waits for the year with no new pilgrims to Sabarimala.
+Kaveri |  | goddesses | The great river of the south, carried in Agastya's water-pot until a crow tipped it over.
 
 ## sages
 Narada |  | sages | The wandering sage with a veena, who carries news, starts quarrels and read Parvati's palm.
@@ -79,6 +89,8 @@ Mrikandu |  | sages | Markandeya's father, who chose a good son for sixteen year
 The four Kumaras | Kumaras, Sanaka, Sanatkumara | sages | Brahma's first sons, eternal children who refused to have children of their own.
 Medhas |  | sages | The forest sage who tells a ruined king and a merchant the song of the Goddess.
 Aurva |  | sages | A sage of Bhrigu's family, born angry; his fire, carried underground by Saraswati, sleeps under the sea.
+Vyasa |  | sages | The sage who composed the Mahabharata and needed a scribe who would never stop.
+Vamadeva |  | sages | The proud old sage who cursed a heavenly musician to become a mouse.
 
 ## mortals
 Daksha |  | mortals | Brahma's son and Sati's father, whose pride turned a sacrifice into a funeral; he ended up with a goat's head.
@@ -105,6 +117,14 @@ Bhairon Nath | Bhairon | mortals | A proud yogi who chased Vaishno Devi up the m
 Dhyanu | Dhyanu Bhagat | mortals | The devotee of Jwalamukhi whose horse got its head back.
 Patai Raval |  | mortals | The king of Champaner who grabbed the hand of the dancing Goddess, and lost his city.
 Yashoda |  | mortals | The cowherd woman of the Yamuna, whose daughter the Goddess promises to be.
+Shubh and Labh | Shubh, Labh | mortals | Ganesha's sons, Auspiciousness and Profit, painted on doorways and written in account books.
+Avvaiyar | Avvai | mortals | The wisest poet of the Tamil land, outwitted by a boy in a jamun tree and lifted to Kailash by an elephant's trunk.
+Sundarar |  | mortals | A great Tamil saint of Shiva, carried to Kailash on a white elephant.
+Rajasekhara |  | mortals | The childless king of Pandalam who found the baby Ayyappa by the river.
+Vavar |  | mortals | A warrior who fought Ayyappa and became his closest friend; pilgrims honour him on the road to Sabarimala.
+Morya Gosavi | Morya | mortals | The saint whose name is shouted with Ganesha's: Ganpati Bappa, Morya!
+Bal Gangadhar Tilak | Lokmanya Tilak, Tilak | mortals | The Pune editor who brought Ganesha out of the house and into the street in 1893.
+Bhausaheb Rangari |  | mortals | A Pune physician credited with setting up a public Ganesha in 1892.
 
 ## asuras
 Taraka |  | asuras | The demon whose boon said only a son of Shiva could kill him; he sat on Indra's throne.
@@ -132,6 +152,9 @@ Durgama |  | asuras | The demon who stole the Vedas and brought a hundred years 
 Darika | Daruka | asuras | The demon killed by Kali born from the poison in Shiva's throat.
 Vibhishana |  | asuras | Ravana's wise younger brother, who crossed over to Rama's side.
 Naraka | Narakasura | asuras | The demon king of Assam who raced the dawn to marry the Goddess of Kamakhya and lost to a rooster.
+Surapadman |  | asuras | The Tamil demon king who became a mango tree in the sea and was split by Murugan's spear into a peacock and a rooster.
+Mahishi |  | asuras | The buffalo demon's sister, who could be killed only by a son of Shiva and Vishnu.
+The eight vice-demons | Matsarasura, Madasura, Mohasura, Lobhasura, Krodhasura, Kamasura, Mamasura, Abhimanasura | asuras | Envy, Pride, Delusion, Greed, Anger, Lust, Mine and Ego, tamed by Ganesha's eight descents.
 
 ## beings
 Nandi |  | beings | Shiva's bull and gatekeeper, the image of patient devotion, who cursed Ravana.
@@ -144,6 +167,7 @@ Uchchaihshravas |  | beings | The seven-headed white horse that rose from the ch
 Kamadhenu | Surabhi | beings | The wish-granting cow that rose from the churning ocean.
 Chitrakarma |  | beings | The artist among Shiva's ganas, who shaped a man from Kama's ashes.
 Gundodara |  | beings | The small, round gana who ate the whole of Meenakshi's wedding feast.
+Vishakha |  | beings | The warrior who sprang from Kartikeya's side when Indra struck him with the thunderbolt.
 
 ## frame
 Sauti | Ugrashravas | frame | The storyteller at the fire, son of a bard, who has heard the whole Mahabharata and tells the saga night by night.
@@ -151,3 +175,5 @@ Shaunaka |  | frame | Head of the sages of the Naimisha forest, who asks the que
 The young sage | young sage | frame | The youngest listener at Naimisha, marked with ash by the silent stranger, who finds he can tell a story.
 The old sage's wife | old sage's wife | frame | The white-haired mother of the ashram, who brings the women to hear the story of the Mother.
 The girl with the lamp | girl with the lamp | frame | A small girl in red who arrives with nobody, carrying a lamp in a clay pot that never needs oil.
+The boy with the mouse | boy with the mouse | frame | A plump boy with a broken tooth who sits in the path and will not let anyone pass until they say hello, then writes down the whole night.
+The young man with the spear | young man with the spear | frame | A tall, dusty young warrior with a peacock feather in his hair, who arrives late because he went the long way round.
