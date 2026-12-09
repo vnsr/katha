@@ -19,7 +19,7 @@ The traveller, beside him, had stopped spinning his ring. He sat with his hands 
 
 You remember the sage **Bhrigu**, said Sauti. The one who lost his beard at Daksha's sacrifice, and who kicked Vishnu in the chest to see what would happen.
 
-He had a great-grandson called **Jamadagni**: a stern, fierce, learned sage, with a temper like a forest fire. Jamadagni married a princess named **Renuka**, and they lived in a hermitage in the forest with their five sons, and the youngest of the five was called **Rama**.
+Among his descendants, a few generations later, was a sage called **Jamadagni**: a stern, fierce, learned sage, with a temper like a forest fire. Jamadagni married a princess named **Renuka**, and they lived in a hermitage in the forest with their five sons, and the youngest of the five was called **Rama**.
 
 "Rama?" said the young bride. "Like the prince who woke the Goddess?"
 
@@ -172,7 +172,7 @@ The young sage looked at him, and found he did not know what to say.
 "He's still alive," said Sauti. "And still, I think, a little sorry."
 
 :::roots
-**Parashurama**'s birth to **Jamadagni** and **Renuka**, the killing of his mother at his father's command and her revival through his boons, **Kartavirya Arjuna** of the thousand arms, the stolen cow, the deaths of Kartavirya and then of Jamadagni, Renuka beating her breast **twenty-one** times, the twenty-one campaigns against the kshatriyas, and the five lakes of blood at **Samantapanchaka** (Kurukshetra) are told in the **Mahabharata** (Vana Parva and Shanti Parva) and the **Bhagavata Purana** (Book 9, chapters 15 and 16). Kartavirya's capture of **Ravana** is in the Uttara Kanda of the **Ramayana**. The axe sticking to his hand and coming off at **Parashuram Kund**, and the creation of **Kerala** and the Konkan coast by his axe or arrow, are regional traditions.
+**Parashurama**'s birth to **Jamadagni** and **Renuka**, the killing of his mother at his father's command and her revival through his boons, **Kartavirya Arjuna** of the thousand arms, the stolen cow, the deaths of Kartavirya and then of Jamadagni, the twenty-one campaigns against the kshatriyas, and the five lakes of blood at **Samantapanchaka** (Kurukshetra) are told in the **Mahabharata** (Vana Parva and Shanti Parva) and the **Bhagavata Purana** (Book 9, chapters 15 and 16). Kartavirya's capture of **Ravana** is in the Uttara Kanda of the **Ramayana**. The count of Renuka's **twenty-one** blows to her breast, matching the twenty-one campaigns, comes from later tellings. The axe sticking to his hand and coming off at **Parashuram Kund**, and the creation of **Kerala** and the Konkan coast by his axe or arrow, are regional traditions.
 :::
 
 :::today
