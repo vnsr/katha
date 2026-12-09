@@ -144,7 +144,7 @@ Vishvamitra's gift of the verses **Bala** and **Atibala**, the hermitage of Kama
 :::
 
 :::today
-In Bihar, the town of **Buxar** on the Ganga is traditionally identified with Siddhashrama and with Tataka's forest, and its **Ram Rekha Ghat** marks the place where, it is said, Rama bathed after the battle. Buxar is a regular stop on Ramayana pilgrimage routes, including the special *Shri Ramayana Yatra* tourist trains run by Indian Railways since 2021.
+In Bihar, the town of **Buxar** on the Ganga is traditionally identified with Siddhashrama and with Tataka's forest, and its **Ram Rekha Ghat** marks the place where, it is said, Rama bathed after the battle. Every year, in the **Panchkosi** fair, pilgrims spend five days walking to five villages around the town, and on the last day *litti chokha* is cooked all over Buxar.
 :::
 
 :::word
