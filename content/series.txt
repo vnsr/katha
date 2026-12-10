@@ -226,12 +226,12 @@ era: Dvapara Yuga
 motif: dice
 c1: #5a2a6e
 c2: #1f0c27
-status: planned
+status: writing
 tagline: One terrible vow, one forgotten promise, one throw of the dice. That is how you start a war.
 synopsis: A king falls in love with a river, and his son gives up the throne and every hope of children so his father can marry again. That vow casts its shadow over three generations. Princesses are abducted, a sun-child is set adrift, a blind king and a pale king raise rival sons, a tribal archer gives his thumb, a house of lac burns and a princess with five husbands is dragged into a hall of men who say nothing. The dice decide everything.
 ch: 1 | The River Wife | Shantanu, Ganga and the seven drowned sons.
 ch: 2 | The Terrible Vow | Devavrata becomes Bhishma.
-ch: 3 | Amba's Revenge | A rejected princess vows to be reborn as Bhishma's death.
+ch: 3 | Ambā's Revenge | A rejected princess vows to be reborn as Bhishma's death.
 ch: 4 | The Blind King, the Pale King and the Wise Servant | Vyasa's three sons.
 ch: 5 | Kunti's Secret | A sage's mantra, the sun god and a basket on the river.
 ch: 6 | The Curse of the Deer | Pandu's curse and the five sons of the gods.
@@ -239,13 +239,14 @@ ch: 7 | Cousins | Bhima, Duryodhana and the poisoned sweets.
 ch: 8 | The Guru's Price | Drona, Ekalavya and a thumb.
 ch: 9 | The Tournament | Arjuna's arrow, Karna's challenge, a question of birth.
 ch: 10 | The House of Lac | A palace designed to burn.
-ch: 11 | Forest Brides | Hidimba, Ghatotkacha and the demon Baka.
+ch: 11 | Forest Brides | A rakshasi who chooses Bhima, Ghatotkacha and the demon Baka.
 ch: 12 | The Fish in the Water | Draupadi's swayamvara.
-ch: 13 | Five Husbands | A mother's careless word.
-ch: 14 | The Palace of Illusions | Khandava burns; Maya builds; Duryodhana falls in the water.
-ch: 15 | The Emperor's Sacrifice | Jarasandha and Shishupala.
-ch: 16 | The Dice | Shakuni's loaded game.
-ch: 17 | The Endless Sari | Draupadi's question, and the vow of her unbound hair.
+ch: 13 | Five Husbands | A mother's careless word, and Arjuna's wanderings.
+ch: 14 | The Burning Forest | Khandava burns, and Maya builds a hall of illusions.
+ch: 15 | The Emperor's Sacrifice | Jarasandha, Shishupala, and a prince who falls into the water.
+ch: 16 | The Dice | Shakuni's game.
+ch: 17 | The Endless Sari | Draupadi's question.
+ch: 18 | The Pot That Was Never Empty | Exile, Krishna's promise and a single leaf.
 
 === vol 10
 title: Kurukshetra
