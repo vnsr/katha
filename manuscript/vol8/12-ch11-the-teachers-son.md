@@ -175,7 +175,7 @@ Sauti stopped.
 
 And on the women's side of the fire, someone else began to speak.
 
-It was the older of the two widows. The one who almost never spoke. She had not said a word all night, or the night before, or for a great many nights before that. Her voice, when it came, was low, and rough, as if it had not been used for a long time.
+It was the older of the two widows. The one who almost never spoke. She had not said a word all night, or the night before. The last time anyone had heard her voice was two nights ago, when she had said that some people wait their whole lives and nobody comes. Her voice, when it came, was low, and rough, as if it had not been used for a long time.
 
 "I know why she talked to the bee," she said.
 
