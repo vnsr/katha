@@ -196,7 +196,7 @@ era: End of the Dvapara Yuga
 motif: flute
 c1: #1b3a6b
 c2: #07152b
-status: planned
+status: writing
 tagline: He was born in a prison at midnight and carried across a flooded river in a basket. The tyrant never saw him coming.
 synopsis: A voice from the sky tells Kamsa that his sister's eighth child will kill him, so he locks her away and murders six babies. The eighth is smuggled to a village of cowherds, where he steals butter, swallows forest fires, dances on a serpent's hoods and lifts a mountain like an umbrella. His flute empties every house in Vrindavan. Then the chariot comes to take him to Mathura, and the boy of the forest becomes a king, a strategist and the friend who never forgot a poor classmate.
 ch: 1 | The Voice in the Sky | Kamsa hears his death foretold at his sister's wedding.
@@ -204,18 +204,19 @@ ch: 2 | Midnight in the Prison | Chains fall, gates open, the Yamuna parts.
 ch: 3 | Poison Milk | Putana, the cart demon and the whirlwind.
 ch: 4 | The Butter Thief | Yashoda looks into her son's mouth and sees the universe.
 ch: 5 | Tied to a Mortar | Damodara and the two cursed trees.
-ch: 6 | Serpent in the River | The dance on Kaliya's hoods.
-ch: 7 | The Day Brahma Stole the Calves | The creator tests the cowherd.
+ch: 6 | The Day Brahma Stole the Calves | The creator hides the calves and the boys for a year.
+ch: 7 | The Serpent in the River | The dance on Kaliya's hoods.
 ch: 8 | The Mountain Umbrella | Govardhan and Indra's last tantrum.
-ch: 9 | The Flute | The Rasa Lila and Radha.
+ch: 9 | The Flute | The autumn night, the Rasa dance and the gopis' longing.
 ch: 10 | The Chariot to Mathura | Akrura, the wrestlers and the end of Kamsa.
-ch: 11 | The Teacher's Son | Sandipani's ashram and a lifelong friendship.
+ch: 11 | The Teacher's Son | Sandipani's school, a lost boy, and a bee in Vrindavan.
 ch: 12 | The King Who Attacked Seventeen Times | Jarasandha, Kalayavana and the sleeping king.
 ch: 13 | A City in the Sea | The founding of Dwarka.
 ch: 14 | The Letter from Rukmini | A princess writes to the man she wants.
 ch: 15 | The Cursed Jewel | Syamantaka, and an old bear from the Ramayana.
-ch: 16 | The Demon of the Night of Lamps | Narakasura and the sixteen thousand captives.
+ch: 16 | The Demon of the Night of Lamps | Narakasura, the captives and a tulsi leaf.
 ch: 17 | A Handful of Beaten Rice | Sudama visits Dwarka.
+ch: 18 | The Eclipse at Kurukshetra | Old friends meet again, and a mother holds six lost sons.
 
 === vol 9
 title: The House of Kuru
