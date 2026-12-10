@@ -226,7 +226,8 @@ era: Dvapara Yuga
 motif: dice
 c1: #5a2a6e
 c2: #1f0c27
-status: writing
+status: ready
+print_pages: 339
 tagline: One terrible vow, one forgotten promise, one throw of the dice. That is how you start a war.
 synopsis: A king falls in love with a river, and his son gives up the throne and every hope of children so his father can marry again. That vow casts its shadow over three generations. Princesses are abducted, a sun-child is set adrift, a blind king and a pale king raise rival sons, a tribal archer gives his thumb, a house of lac burns and a princess with five husbands is dragged into a hall of men who say nothing. The dice decide everything.
 ch: 1 | The River Wife | Shantanu, Ganga and the seven drowned sons.
