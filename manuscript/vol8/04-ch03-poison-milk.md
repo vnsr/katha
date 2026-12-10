@@ -39,7 +39,7 @@ He drank the milk, and the poison with it. And then he went on drinking. He dran
 
 "*Let go!*" Putana screamed. "*Let go of me! Let go!*"
 
-She leaped up, with the baby clinging to her. Her eyes rolled back. Her arms and legs thrashed. She ran out of the house into the lane, screaming, a scream so loud and so terrible that the earth shook and the mountains shook and the stars shook in the sky, and the people of Gokul fell flat on the ground with their hands over their ears, thinking the thunder had struck.
+She leaped up, with the baby clinging to her. Her eyes rolled back. Her arms and legs thrashed. She ran out of the house into the lane, screaming, a scream so loud and so terrible that the earth shook and the mountains shook and the stars trembled in the sky, and the people of Gokul fell flat on the ground with their hands over their ears, thinking the thunder had struck.
 
 And as she ran, she changed. She was not beautiful any more. She grew, and grew, into her own shape: a giantess with hair like dry red grass, with teeth like the blades of ploughs, with nostrils like mountain caves and eyes like dark wells. And she fell. She fell across the countryside outside Gokul with a crash like a mountain falling, and her body crushed the trees flat for miles around.
 
