@@ -169,7 +169,7 @@ symbols: Purna kumbha (full pot), lotus
 mantra: ॐ नमो गङ्गायै · Om Namo Gangayai
 festivals: Ganga Dussehra; Kumbh Mela; the evening Ganga Aarti at Varanasi and Haridwar
 temples: Gangotri (Uttarakhand); Har ki Pauri (Haridwar); the ghats of Varanasi
-stories: v5c16 | The River from the Sky; vol9 | The River Wife
+stories: v5c16 | The River from the Sky; v9c01 | The River Wife
 fact: Ganga fell from heaven with such force that only Shiva's hair could break her fall.
 
 === deity ganesha
@@ -271,7 +271,7 @@ symbols: Flute, peacock feather, Sudarshana chakra, the conch Panchajanya, butte
 mantra: ॐ नमो भगवते वासुदेवाय · Om Namo Bhagavate Vasudevaya
 festivals: Janmashtami; Holi; Govardhan Puja; Gita Jayanti
 temples: Dwarkadhish (Dwarka, Gujarat); Ranchhodraiji (Dakor, Gujarat); Banke Bihari (Vrindavan); Shrinathji (Nathdwara); Guruvayur (Kerala); Udupi (Karnataka)
-stories: v8c02 | Midnight in the prison; v8c04 | The universe in his mouth; v8c05 | Tied to a mortar; v8c07 | Dancing on Kaliya; v8c08 | The mountain umbrella; v8c09 | The flute; v8c10 | The end of Kamsa; v8c17 | Sudama's rice; vol10 | The Song of God
+stories: v8c02 | Midnight in the prison; v8c04 | The universe in his mouth; v8c05 | Tied to a mortar; v8c07 | Dancing on Kaliya; v8c08 | The mountain umbrella; v8c09 | The flute; v8c10 | The end of Kamsa; v8c17 | Sudama's rice; v9c15 | The first honour; v9c18 | One leaf; vol10 | The Song of God
 fact: In Gujarat he is lovingly called Ranchhod, "the one who left the battlefield": he retreated from Jarasandha to protect his people and built Dwarka.
 
 === deity radha
@@ -305,7 +305,7 @@ symbols: Vajra (thunderbolt), rainbow, Airavata
 mantra: ॐ इन्द्राय नमः · Om Indraya Namah
 festivals: Indra was once honoured at the end of the monsoon; Krishna replaced that with Govardhan Puja
 temples: Few; he is honoured within the Vedic fire ritual
-stories: v1c05 | The Parade of Ants; v1c09 | Bones of a Sage; v1c10 | The Garland in the Dust; v5c15 | Stealing Sagara's horse; v8c08 | The Mountain Umbrella
+stories: v1c05 | The Parade of Ants; v1c09 | Bones of a Sage; v1c10 | The Garland in the Dust; v5c15 | Stealing Sagara's horse; v8c08 | The Mountain Umbrella; v9c06 | Arjuna's father; v9c14 | The burning forest
 fact: "Indra" is a title, not a name. Every age of Manu has a different Indra, as Volume 1's parade of ants reveals.
 
 === deity agni
@@ -322,7 +322,7 @@ symbols: Flame, ladle, fire altar
 mantra: ॐ अग्नये स्वाहा · Om Agnaye Svaha
 festivals: Every homa and havan; Lohri and Holi bonfires
 temples: Agni is present wherever there is a sacred fire
-stories: v1c03 | First among the creations; v4c01 | Six Mothers for One Child
+stories: v1c03 | First among the creations; v4c01 | Six Mothers for One Child; v9c12 | Draupadi rises from the fire; v9c14 | The god with indigestion
 fact: The very first word of the Rig Veda is Agni: "Agnim ile purohitam", I praise Agni, the priest.
 
 === deity surya
@@ -339,7 +339,7 @@ symbols: Lotus, chariot, wheel
 mantra: ॐ सूर्याय नमः · Om Suryaya Namah (and the Gayatri mantra)
 festivals: Makar Sankranti; Chhath; Ratha Saptami
 temples: Konark (Odisha); Modhera (Gujarat); Martand (Kashmir)
-stories: v1c15 | Aruna, the dawn; v7c02 | Hanuman's teacher; vol9 | Karna's father
+stories: v1c15 | Aruna, the dawn; v7c02 | Hanuman's teacher; v9c05 | Karna's father; v9c18 | The copper pot
 fact: Surya's charioteer Aruna is the colour of dawn. Why he has no legs is told in Volume 1, Chapter 15.
 
 === deity chandra
@@ -390,7 +390,7 @@ symbols: Pasha (noose), danda (staff)
 mantra: ॐ यमाय नमः · Om Yamaya Namah
 festivals: Yama Dwitiya (Bhai Dooj); a lamp for Yama on Dhanteras night
 temples: Dharmeshwar shrine in the Chaurasi temples of Bharmour (Himachal Pradesh), one of very few for Yama
-stories: v2c14 | The Boy Who Defeated Death; vol10 | Savitri and Satyavan; roots-3 | Nachiketa meets Yama (Learn session)
+stories: v2c14 | The Boy Who Defeated Death; v9c04 | Born as Vidura; vol10 | Savitri and Satyavan; roots-3 | Nachiketa meets Yama (Learn session)
 fact: According to the Rig Veda, Yama was the first mortal to die, and so he found the path for everyone after him.
 
 === deity narada
@@ -533,7 +533,15 @@ Dvapara Yuga | The mountain umbrella | Krishna lifts Govardhan and shelters Vraj
 Dvapara Yuga | The end of Kamsa | Krishna kills Kamsa in the arena of Mathura and frees his parents. | v8c10
 Dvapara Yuga | A city in the sea | After seventeen sieges by Jarasandha, Krishna moves the Yadus to Dwarka. | v8c13
 Dvapara Yuga | The eclipse at Kurukshetra | Krishna meets Nanda, Yashoda and the gopis again after many years. | v8c18
-Dvapara Yuga | The Mahabharata | Bhishma's vow, the game of dice, the Gita and eighteen days at Kurukshetra. | vol9
+Dvapara Yuga | The river wife | Ganga marries King Shantanu and drowns seven sons to free the cursed Vasus. | v9c01
+Dvapara Yuga | Bhishma's vow | Devavrata gives up the throne and marriage so that his father can marry Satyavati. | v9c02
+Dvapara Yuga | Vyasa's three sons | Dhritarashtra is born blind, Pandu pale and Vidura wise. | v9c04
+Dvapara Yuga | The five Pandavas | Kunti and Madri bear five sons by Dharma, Vayu, Indra and the Ashvins. | v9c06
+Dvapara Yuga | The house of lac | The Pandavas escape a burning palace through a tunnel. | v9c10
+Dvapara Yuga | Draupadi's swayamvara | Arjuna, disguised as a brahmin, wins Draupadi, who marries all five brothers. | v9c12
+Dvapara Yuga | The game of dice | Yudhishthira loses everything, and Draupadi is dragged into the hall. | v9c16
+Dvapara Yuga | The exile | The Pandavas leave for twelve years in the forest and a thirteenth in disguise. | v9c18
+Dvapara Yuga | Kurukshetra | The Gita, and eighteen days of war. | vol10
 End of the Dvapara Yuga | The scribe | Ganesha breaks his tusk to keep writing the Mahabharata as Vyasa dictates. | v4c09
 An age of kings | The boy with the bell | Ayyappa, son of Shiva and Mohini, kills Mahishi and takes his seat at Sabarimala. | v4c13
 Kali Yuga begins | Krishna leaves the world | By traditional reckoning, Kali Yuga begins in 3102 BCE. | vol10
@@ -706,6 +714,20 @@ Madhavpur Ghed | Festival ground | Porbandar district, Gujarat | Krishna and Ruk
 Jambavan's Cave | Cave | Ranavav, near Porbandar, Gujarat | Krishna, Jambavan | Shown as the cave where Krishna fought Jambavan for twenty-eight days. | v8c15 | 21.693,69.748
 Sudama Mandir | Temple | Porbandar, Gujarat | Sudama | One of the very few temples to a devotee rather than a god, built 1902–07 in the town called Sudamapuri. | v8c17 | 21.640,69.607
 Brahma Sarovar | Sacred tank | Kurukshetra, Haryana | Krishna | The great tank where crowds bathe during eclipses of the sun, as Krishna is said to have done. | v8c18 | 29.960,76.830
+Hastinapur | Sacred city | Meerut district, Uttar Pradesh | The Kurus · Jain Tirthankaras | The Kurus' capital on the Ganga; B. B. Lal's dig of 1950–52 found Painted Grey Ware here. Also a great Jain pilgrimage. | v9c01 | 29.161,78.009
+Kalpi | Sacred town | Jalaun, Uttar Pradesh | Vyasa | A town on the Yamuna believed to be Vyasa's birthplace, with a temple to him. | v9c02 | 26.117,79.733
+Pandukeshwar | Temple village | Chamoli, Uttarakhand | Yogadhyan Badri | On the road to Badrinath, where Pandu is said to have done penance and the Pandavas were born. | v9c06 | 30.634,79.547
+Bhimsen Temple, Patan | Temple | Patan Durbar Square, Lalitpur, Nepal | Bhimsen | Bhima as the Newars' god of trade; rebuilt in 1682 after a fire. | v9c07 | 27.673,85.325
+Ekalavya Temple, Khandsa | Temple | Gurugram, Haryana | Ekalavya | A small temple where, people say, Ekalavya gave his thumb, in the city renamed for Drona in 2016. | v9c08 | 28.437,77.013
+Barnawa | Ancient mound | Baghpat, Uttar Pradesh | The Pandavas | An ASI-protected mound where the Hindon and Krishni meet, long pointed out as the house of lac. | v9c10 | 29.106,77.426
+Sinauli | Excavation | Baghpat, Uttar Pradesh | — | Burials with wheeled carts of about 2000–1800 BCE, found in 2018 and nicknamed "Mahabharata chariots". | v9c10 | 29.246,77.351
+Hidimba Devi Temple | Temple | Manali, Himachal Pradesh | Hidimba Devi | Built in 1553 round a sacred rock in the Dhungri forest; a shrine to Ghatotkacha stands nearby. | v9c11 | 32.242,77.187
+Kampil | Sacred town | Farrukhabad, Uttar Pradesh | Draupadi · Vimalanatha | Drupada's capital Kampilya, with Draupadi Kund; birthplace of the thirteenth Jain Tirthankara. | v9c12 | 27.620,79.280
+Purana Qila | Fort | New Delhi | — | The Mughal-era fort long believed to stand on Indraprastha; digs have found Painted Grey Ware. | v9c14 | 28.610,77.243
+Rajgir | Ancient city | Nalanda, Bihar | Jarasandha | Jarasandha's Girivraja, ringed by five hills and the 40 km Cyclopean Wall; Jarasandha ka Akhara. | v9c15 | 25.030,85.420
+Peruviruthy Malanada | Temple | Poruvazhy, Kollam, Kerala | Duryodhana | An open hilltop shrine with no image; the Malakkuda festival comes in March. | v9i2 | 9.102,76.658
+Bhimbetka | World Heritage Site | Raisen, Madhya Pradesh | Bhima | "Bhima's seat": rock shelters with some of India's oldest paintings, found in 1957. | v9i2 | 22.938,77.613
+Sri Mariamman Temple, Singapore | Temple | South Bridge Road, Singapore | Draupadi Amman | Singapore's oldest Hindu temple, where devotees have walked on fire for Draupadi since 1840. | v9i2 | 1.283,103.845
 
 ## festivals
 # name | hindu month | approx | months | deity | story | how | ref
@@ -717,10 +739,10 @@ Ram Navami | Chaitra, bright 9th | March–April | 3,4 | Rama | Rama's birth at 
 Hanuman Jayanti | Chaitra full moon (varies by region) | March–April | 3,4 | Hanuman | The birth of the son of the wind. | Hanuman Chalisa recitations, sindoor offerings, processions. | v7c01
 Akshaya Tritiya | Vaishakha, bright 3rd | April–May | 4,5 | Vishnu, Lakshmi | Parashurama's birthday; tradition says Ganesha began writing the Mahabharata. | An auspicious day for new beginnings and buying gold. | v5c12
 Rath Yatra | Ashadha, bright 2nd | June–July | 6,7 | Jagannath | Krishna, Balarama and Subhadra ride to their aunt's house. | Huge chariots pulled through Puri, and through Ahmedabad. | v8i2
-Guru Purnima | Ashadha full moon | July | 7 | Vyasa | The birthday of Vyasa, who arranged the Vedas and composed the Mahabharata. | Honouring teachers and gurus. | vol9
+Guru Purnima | Ashadha full moon | July | 7 | Vyasa | The birthday of Vyasa, who arranged the Vedas and composed the Mahabharata. | Honouring teachers and gurus. | v9c02
 Shravan Mondays | Shravan | July–August | 7,8 | Shiva | Shiva's throat burned with poison; devotees cool him with water. | Fasts, Kanwar pilgrims carrying Ganga water to Shiva temples. | v1c12
 Nag Panchami | Shravan 5th (bright half in most regions) | July–August | 7,8 | The Nagas | Kadru's serpent children, and Shesha who holds up the world. | Milk and flowers offered to snake images and anthills. | v1c15
-Raksha Bandhan | Shravan full moon | August | 8 | Krishna, Lakshmi | Draupadi tore her sari to bind Krishna's bleeding finger; he promised to protect her. | Sisters tie rakhi threads on brothers' wrists. | vol9
+Raksha Bandhan | Shravan full moon | August | 8 | Krishna, Lakshmi | Draupadi tore her sari to bind Krishna's bleeding finger; he promised to protect her. | Sisters tie rakhi threads on brothers' wrists. | v9c17
 Janmashtami | Shravan or Bhadrapada, dark 8th | August–September | 8,9 | Krishna | Krishna born at midnight in Kamsa's prison. | Fasting until midnight, cradles, dahi handi human pyramids. | v8c02
 Ganesh Chaturthi | Bhadrapada, bright 4th | August–September | 8,9 | Ganesha | Ganesha's birthday; the night the moon laughed at him. | Ten days of worship, then immersion of the murti. | v4c07
 Onam | Chingam (Malayalam solar month) | August–September | 8,9 | Mahabali, Vamana | The generous asura king Bali visits his people once a year. | Flower carpets (pookalam), boat races, a great vegetarian feast. | v5c11
@@ -1013,6 +1035,55 @@ Shadgarbha | षड्गर्भ | Devaki's six lost sons.
 Sankirtan | सङ्कीर्तन | Singing God's names together, often in the streets.
 Pada | पद | A short devotional song.
 Margazhi | மார்கழி | The Tamil month of December and January, the month of Andal's vow.
+Amsha | अंश | A part or portion; the epic's heroes are portions of gods.
+Suta | सूत | A charioteer, and the bard who remembers and sings the deeds of kings.
+Pratoda | प्रतोद | A charioteer's goad.
+Krita | कृत | The winning throw at dice, and the first and best of the four ages.
+Treta | त्रेता | The second throw at dice, and the second age.
+Kali-yuga | कलियुग | The fourth age, the age of quarrels, named after the losing throw at dice: the age we live in.
+Parva | पर्व | A joint of bamboo; one of the eighteen books of the Mahabharata.
+Jaya | जय | "Victory", the oldest name of the Mahabharata.
+Vasu | वसु | One of the eight bright gods of fire, wind, sky, waters, dawn and stars.
+Pratigya | प्रतिज्ञा | A solemn vow; a "Bhishma pratigya" is one that will never be broken.
+Brahmacharya | ब्रह्मचर्य | A life without marriage, given to study and discipline.
+Dvaipayana | द्वैपायन | "Island-born", Vyasa's name.
+Niyoga | नियोग | The old custom by which a widow without sons might have a son by an appointed man.
+Kavacha | कवच | Armour; Karna was born wearing it.
+Kundala | कुण्डल | Earrings; Karna was born with golden ones.
+Partha | पार्थ | "Son of Pritha", a name of Kunti's sons, above all Arjuna.
+Vrikodara | वृकोदर | "Wolf-belly", Bhima's nickname.
+Kalakuta | कालकूट | The deadliest black poison.
+Nishada | निषाद | The old name for the hunting peoples of the forest.
+Rangabhumi | रङ्गभूमि | An arena or stage.
+Sutaputra | सूतपुत्र | "A charioteer's son", the name flung at Karna.
+Lakshagriha | लाक्षागृह | "House of lac", built to burn.
+Mleccha | म्लेच्छ | A foreigner; Vidura warned Yudhishthira in a foreign tongue.
+Lakshya | लक्ष्य | A target, and so an aim.
+Matsya-vedha | मत्स्यवेध | "Piercing the fish", the archery test at Draupadi's swayamvara.
+Yajnaseni | याज्ञसेनी | "Born of the sacrifice", a name of Draupadi.
+Panchali | पाञ्चाली | "Princess of Panchala", Draupadi.
+Gandiva | गाण्डीव | Arjuna's bow, a gift from Varuna.
+Kapidhvaja | कपिध्वज | "Monkey-bannered", Arjuna's chariot.
+Sabha | सभा | An assembly hall, and the people gathered in it.
+Rajasuya | राजसूय | The great sacrifice that made a king emperor of all kings.
+Samrat | सम्राट् | An emperor, a king of kings.
+Snataka | स्नातक | A young brahmin who has finished his studies.
+Arghya | अर्घ्य | Water and gifts offered to an honoured guest.
+Agra-puja | अग्रपूजा | "First worship", the first honour at a sacrifice.
+Dyuta | द्यूत | Gambling with dice.
+Aksha | अक्ष | A die; once a nut of the vibhitaka tree.
+Vibhitaka | विभीतक | The tree whose brown nuts served as dice.
+Pana | पण | A stake or wager.
+Ekavastra | एकवस्त्रा | Wearing a single garment, as Draupadi was in the hall.
+Sukshma | सूक्ष्म | "Subtle"; Bhishma's word for the law when he would not answer.
+Anudyuta | अनुद्यूत | The second game of dice.
+Vastraharana | वस्त्रहरण | "The taking of the garment", the scene in the dice hall.
+Akshaya Patra | अक्षयपात्र | "The vessel that never runs out", the Sun's gift to Yudhishthira.
+Ajnatavasa | अज्ञातवास | "Living unknown", the thirteenth year in disguise.
+Amman | அம்மன் | "Mother", a Tamil village goddess; Draupadi Amman is Mother Draupadi.
+Theemithi | தீமிதி | Fire-walking, in honour of Draupadi.
+Saubha | सौभ | Shalva's flying iron city.
+Shara | शर | A reed, and an arrow made from one.
 
 ## seeds
 # title | text | ref
@@ -1036,7 +1107,7 @@ Hanuman's jaw | As a baby, Hanuman mistook the rising sun for a ripe mango and l
 The squirrel's stripes | While monkeys hauled boulders for the bridge to Lanka, a small squirrel rolled in sand and shook it into the gaps. Rama stroked its back in thanks, and squirrels have carried his three stripes ever since. | v7c12
 Berries tasted first | Old Shabari waited years for Rama. When he came, she tasted each berry before offering it, to make sure only the sweet ones reached him. He ate every one. | v6c16
 A handful of rice | Sudama, too poor to bring a gift, carried a bundle of beaten rice to his friend King Krishna. Krishna ate it with tears in his eyes, and Sudama went home to find his hut turned into a palace. | v8c17
-The thumb | Ekalavya learned archery by practising before a clay image of Drona. When Drona demanded his right thumb as payment, he cut it off without a word. | vol9
+The thumb | Ekalavya learned archery by practising before a clay image of Drona. When Drona demanded his right thumb as payment, he cut it off without a word. | v9c08
 The pole star | A five-year-old named Dhruva, hurt by his stepmother, went to the forest to find God. His stillness shook the heavens, and he became the fixed star the whole sky turns around. | v5c08
 Three steps | A tiny brahmin asked King Bali for land he could cover in three steps, then grew until two steps covered heaven and earth. Bali offered his own head for the third. | v5c11
 Bhagiratha's effort | King Bhagiratha spent so many years in penance to bring the Ganga to earth that "Bhagirath prayas" (in Gujarati, "Bhagirath prayatna") still means a superhuman effort. | v5c16
@@ -1110,6 +1181,18 @@ The god who ran | Krishna ran from Kalayavana to keep his people safe, and Gujar
 She wrote her own letter | Promised to a man she did not want, Rukmini chose her husband, wrote to him and planned her own escape. | v8c14
 A tulsi leaf | All the gold in Dwarka could not outweigh Krishna; Rukmini's single tulsi leaf, given with love, did. | v8c16
 Six sons | Devaki lost six babies to Kamsa; long afterwards Krishna brought them back, and she held them at last. | v8c18
+The wrong knee | A goddess sat on an old king's right knee, and he told her kindly that the right knee was for daughters-in-law. "Marry my son." | v9c01
+Two vows | A prince gave up a throne, and then all hope of a family, so that his father could marry the girl he loved. The sky called him Bhishma. | v9c02
+Fourteen | A sage punished on a stake for hurting an insect as a child made a new law: nothing a child does before fourteen is a sin. | v9c04
+Four rivers | A frightened girl set her baby afloat in a sealed basket, and four rivers carried him to a charioteer and his wife who had prayed for a child. | v9c05
+Staying | When the king died, one queen went into the fire and the other stayed and raised all five sons. Staying was the harder thing. | v9c06
+Flour and water | A poor brahmin's son drank flour and water and danced, thinking it was milk. His father never forgot the laughter. | v9c08
+A crowned head | Made king of Anga in front of the whole city, Karna bent his crowned head to touch the feet of the old charioteer who had raised him. | v9c09
+A blade of grass | A little boy in Ekachakra picked up a blade of grass and said he would kill the man-eater with it. | v9c11
+Share it equally | A mother called from the kitchen without looking up: "Share it equally among you all." | v9c12
+Four little birds | In a burning forest, four baby birds who could not fly sang to the fire, and the fire went round their tree. | v9c14
+She was not won | When nobody in the hall would answer Draupadi's question, a young prince called Vikarna stood up and said it: she was not won. | v9c17
+One leaf | Ten thousand hungry sages were fed when Krishna ate a single leaf left in an empty pot. | v9c18
 
 === tree kashyapa
 title: The Family of Creation
@@ -1172,15 +1255,15 @@ ref: v5c13
 
 === tree kuru
 title: The House of Kuru
-ref: vol9
+ref: v9c04
 - King Shantanu
   - with Ganga: Devavrata, who becomes Bhishma
   - with Satyavati: Chitrangada and Vichitravirya
-    - Vichitravirya's widows Ambika and Ambalika, through Vyasa (Satyavati's elder son)
-      - Dhritarashtra (with Gandhari): Duryodhana, Dushasana and the hundred Kauravas; daughter Duhshala
+    - Vichitravirya's widows Ambikā and Ambālikā, through Vyasa (Satyavati's elder son)
+      - Dhritarashtra (with Gandhari): Duryodhana, Duhshasana and the hundred Kauravas; daughter Dushala
       - Pandu (with Kunti and Madri): the five Pandavas
         - Yudhishthira (son of Dharma)
-        - Bhima (son of Vayu) → with Hidimba: Ghatotkacha
+        - Bhima (son of Vayu) → with Hidimbi: Ghatotkacha
         - Arjuna (son of Indra) → with Subhadra: Abhimanyu → Parikshit → Janamejaya
         - Nakula and Sahadeva (sons of the Ashvins)
       - Vidura, the wise counsellor, son of a palace maid

@@ -87,7 +87,7 @@ Nobody answered. But the traveller, sitting beside Sauti, turned his head and lo
 
 ## The king with a thousand arms
 
-Now in those days, said Sauti, there was a king called **Kartavirya Arjuna**.
+Now in those days, said Sauti, there was a king called **Kartavirya-Arjuna**.
 
 He was the most powerful king on earth. He had done penance and won a boon: a thousand arms. A thousand arms, each holding a weapon, so that in battle he was an army by himself. They say he once played in the Narmada with his queens and held back the whole river with his thousand arms, just to make a pool for them to bathe in. And when the ten-headed king Ravana came by, looking for a fight, Kartavirya picked him up, tied him up like a monkey, and kept him prisoner in his city for fun, until Ravana's grandfather came and begged for him to be let go.
 

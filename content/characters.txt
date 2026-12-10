@@ -42,7 +42,7 @@ Sati | Dakshayani | goddesses | Daksha's youngest daughter, who married Shiva ag
 Parvati | Uma, Gauri, Aparna, Annapurna | goddesses | Daughter of the mountain and Sati reborn, who won Shiva by tapas and became his left half.
 Kaushiki | Vindhyavasini | goddesses | The goddess who stepped out of Parvati's dark sheath and went to wait in the Vindhya mountains.
 Kali | Bhadrakali, Kalika, Chamunda, Mahakali | goddesses | The dark, fierce Mother; at Tillai she lost a dance contest because she would not lift her leg.
-Ganga |  | goddesses | The heavenly river, caught and tamed in Shiva's matted hair.
+Ganga |  | goddesses | The heavenly river, caught and tamed in Shiva's matted hair, who married King Shantanu and drowned seven of their sons to free the cursed Vasus.
 Aditi |  | goddesses | Kashyapa's wife and mother of the Adityas, the gods of light.
 Diti |  | goddesses | Kashyapa's wife and Aditi's sister, mother of the daityas.
 Vinata |  | goddesses | Mother of Aruna and Garuda, enslaved by her sister Kadru over a wager.
@@ -88,7 +88,7 @@ Kashyapa |  | sages | The sage whose wives became the mothers of gods, demons, b
 Vasishtha |  | sages | One of the seven great sages, Arundhati's husband, and one day the family priest of Rama.
 Arundhati |  | sages | Vasishtha's wife, the faint star beside the bright one, who came with the seven sages to ask for Parvati's hand.
 Dadhichi |  | sages | The sage who gave his own bones to make Indra's thunderbolt.
-Durvasa |  | sages | The most short-tempered sage in the universe, whose curse set the churning of the ocean in motion.
+Durvasa |  | sages | The most short-tempered sage in the universe, whose curse set the churning of the ocean in motion, and who gave Kunti a mantra to call any god.
 Shukra | Shukracharya | sages | Guru of the asuras, master of the secret of bringing the dead back to life.
 Kacha |  | sages | Brihaspati's son, sent to learn the secret of revival from the asuras' guru.
 Gautama |  | sages | The sage whose penance brought the Godavari down at Trimbakeshwar; Parvati did her tapas in his hermitage at Arunachala; husband of Ahalya.
@@ -99,7 +99,7 @@ Mrikandu |  | sages | Markandeya's father, who chose a good son for sixteen year
 The four Kumaras | Kumaras, Sanaka, Sanatkumara | sages | Brahma's first sons, eternal children who refused to have children of their own.
 Medhas |  | sages | The forest sage who tells a ruined king and a merchant the song of the Goddess.
 Aurva |  | sages | A sage of Bhrigu's family, born angry; his fire, carried underground by Saraswati, sleeps under the sea.
-Vyasa |  | sages | The sage who composed the Mahabharata and needed a scribe who would never stop.
+Vyasa |  | sages | The island-born sage, son of Satyavati and Parashara, who arranged the Vedas, fathered Dhritarashtra, Pandu and Vidura, and composed the Mahabharata.
 Vamadeva |  | sages | The proud old sage who cursed a heavenly musician to become a mouse.
 Vishvamitra | Kaushika | sages | A king who became a sage to outdo Vasishtha, built Trishanku a heaven of new stars and received the Gayatri.
 Jamadagni |  | sages | The fierce sage of Bhrigu's line, father of Parashurama.
@@ -111,7 +111,7 @@ Shunahshepa | Devarata | sages | The boy sold to be sacrificed, who prayed until
 Valmiki |  | sages | The first poet: a robber who could only say "mara" until it turned into Rama's name, whose grief for a wounded crane became the first verse.
 Rishyashringa |  | sages | The horned boy-sage who had never seen a woman, lured out of the forest to bring rain, who led Dasharatha's sacrifice for sons.
 Vibhandaka |  | sages | Rishyashringa's father, who raised his son alone in the forest, far from every woman in the world.
-Bharadvaja |  | sages | The sage at Prayag, where the Ganga meets the Yamuna, who sheltered Rama and sent him on to Chitrakoot.
+Bharadvaja |  | sages | The sage at Prayag, where the Ganga meets the Yamuna, who sheltered Rama and sent him on to Chitrakoot; the Mahabharata names a sage Bharadvaja as Drona's father.
 Shatananda |  | sages | Ahalya and Gautama's son, chief priest of Mithila, who told Rama the life of Vishvamitra.
 Atri |  | sages | One of the seven great sages, Anasuya's husband, whose hermitage was Rama's first stop on the road south from Chitrakoot.
 Anasuya |  | sages | Atri's ancient wife, who once brought a river down by her penance, and gave Sita a garland, clothes and ointment that would never fade.
@@ -122,6 +122,13 @@ Shabari |  | sages | An old woman of the forest people who served Matanga's herm
 Garga |  | sages | The priest of the Yadus, who named Krishna and Balarama secretly in a cowshed.
 Sandipani |  | sages | Krishna and Balarama's teacher at Avanti, who asked for his drowned son as his fee.
 Saubhari |  | sages | A sage who meditated under the Yamuna and cursed Garuda for snatching a fish there, which made Kaliya's pool safe from him.
+Parashara |  | sages | Vasishtha's grandson, who fell in love with Satyavati in her ferry on the Yamuna and became the father of Vyasa.
+Vaishampayana |  | sages | Vyasa's pupil, who first told the Mahabharata aloud at King Janamejaya's snake sacrifice, with Vyasa listening.
+Mandavya | Animandavya | sages | A silent sage wrongly put on a stake, who cursed the god of justice to be born as Vidura and ruled that nothing a child does before fourteen is a sin.
+Kindama |  | sages | A sage who, with his wife, took the shape of a deer and was shot by Pandu, and cursed him as he died.
+Sharadvan |  | sages | A sage born with arrows in his hands, who left his twin children Kripa and Kripi in a clump of reeds with his bow and black deerskin.
+Yaja |  | sages | The sage who performed Drupada's sacrifice, from whose fire rose Dhrishtadyumna and Draupadi.
+Dhaumya |  | sages | The Pandavas' family priest, who walked before them into exile singing the hymns of the dead.
 
 ## mortals
 Daksha |  | mortals | Brahma's son and Sati's father, whose pride turned a sacrifice into a funeral; he ended up with a goat's head.
@@ -208,27 +215,73 @@ Akrura |  | mortals | A kind Yadu sent by Kamsa to bring Krishna to Mathura, who
 Kubja |  | mortals | A young woman of Mathura with a bent back, who gave Krishna scented paste and whom he called beautiful and made straight.
 Uddhava |  | mortals | Krishna's wise friend, sent to comfort Vraja, who ended wishing to be a plant in Vrindavan.
 Sudama | Kuchela | mortals | Krishna's poor schoolfriend, who walked to Dwarka with four handfuls of flattened rice.
-Jarasandha |  | mortals | The mighty king of Magadha, born in two halves joined by the demoness Jara, who besieged Mathura seventeen times.
+Jarasandha |  | mortals | The mighty king of Magadha, born in two halves joined by the demoness Jara, who besieged Mathura seventeen times and was killed by Bhima after thirteen days of wrestling.
 Kalayavana |  | mortals | A dark foreign king from the west who chased Krishna into a cave and was burned by the sleeper's gaze.
 Muchukunda |  | mortals | A king of the Sun dynasty, son of Mandhata, who guarded the gods for an age and slept in a cave until Kalayavana woke him.
 Bhishmaka |  | mortals | King of Vidarbha, Rukmini's father.
 Rukmi |  | mortals | Rukmini's proud elder brother, Jarasandha's friend, whose head Krishna shaved in patches.
-Shishupala |  | mortals | King of Chedi, Krishna's cousin and enemy, the third birth of Vishnu's cursed gatekeeper, who was to marry Rukmini.
+Shishupala |  | mortals | King of Chedi, Krishna's cousin and enemy, the third birth of Vishnu's cursed gatekeeper, whom Krishna forgave a hundred insults and killed at the hundred and first.
 Satrajit |  | mortals | A Yadu nobleman, friend of the Sun, who owned the Syamantaka jewel and accused Krishna of stealing it.
 Prasena |  | mortals | Satrajit's brother, killed by a lion while wearing the Syamantaka jewel.
 Shatadhanva |  | mortals | A Yadu who killed Satrajit in his sleep and stole the jewel.
-Kunti | Pritha | mortals | Vasudeva's sister, married into the Kurus, who could call any god with a sage's mantra; mother of the Pandavas.
+Kunti | Pritha | mortals | Vasudeva's sister, brought up by King Kuntibhoja, who could call any god with Durvasa's mantra; mother of Karna by the Sun and of three Pandavas, and foster mother of the twins.
 Pradyumna |  | mortals | Krishna and Rukmini's son, Kama born again, stolen as a baby, found in a fish and raised by Rati.
-Subhadra |  | mortals | Krishna and Balarama's younger sister, worshipped with them at Puri.
+Subhadra |  | mortals | Krishna and Balarama's younger sister, worshipped with them at Puri, whom Arjuna carried off with Krishna's help; mother of Abhimanyu.
 Revati |  | mortals | Balarama's wife, a princess from an earlier age who waited in Brahma's world while ages passed on earth.
 Bhagadatta |  | mortals | Naraka's son, spared at the Earth's plea and made king of Pragjyotisha.
+Shantanu |  | mortals | King of the Kurus, Mahabhisha born again, whose touch made old men young; husband of the river Ganga and then of Satyavati.
+Bhishma | Devavrata | mortals | Shantanu and Ganga's eighth son, a Vasu on earth, who gave up the throne and marriage for his father and could die only when he chose.
+Satyavati | Matsyagandha | mortals | A fisherman's daughter who rowed the ferry on the Yamuna; mother of Vyasa by Parashara, then Shantanu's queen.
+Chitrangada |  | mortals | Two share the name: Shantanu's elder son by Satyavati, killed by a gandharva of the same name, and the warrior princess of Manipura whom Arjuna married.
+Vichitravirya |  | mortals | Shantanu and Satyavati's younger son, made king as a boy under Bhishma, who died young and left no son.
+Ambā |  | mortals | The eldest princess of Kashi, carried off by Bhishma and refused by Shalva, who walked into fire to be born again as Shikhandi.
+Ambikā |  | mortals | A princess of Kashi and Vichitravirya's widow, who shut her eyes before Vyasa; mother of Dhritarashtra.
+Ambālikā |  | mortals | A princess of Kashi and Vichitravirya's widow, who turned pale before Vyasa; mother of Pandu.
+Shalva |  | mortals | King of Saubha, whom Ambā loved and who refused her; a Shalva of Saubha later attacked Dwarka in a flying city and was killed by Krishna.
+Dhritarashtra |  | mortals | The blind king of the Kurus, son of Vyasa and Ambikā, who loved his son Duryodhana more than what was right.
+Pandu |  | mortals | The pale king of the Kurus, son of Vyasa and Ambālikā, cursed by a dying sage in the shape of a deer; father of the five Pandavas.
+Vidura |  | mortals | Son of Vyasa and a palace maid, the god of justice born on earth, the wisest and most honest man at the Kuru court.
+Gandhari |  | mortals | Princess of Gandhara and Dhritarashtra's wife, who blindfolded herself for life; mother of a hundred sons and a daughter.
+Subala |  | mortals | King of Gandhara, father of Gandhari and Shakuni.
+Shakuni |  | mortals | Gandhari's brother, prince of Gandhara and the spirit of the age of two, who won everything from Yudhishthira at dice.
+Kuntibhoja |  | mortals | The childless king who brought Kunti up as his own daughter.
+Karna | Vasusena, Radheya | mortals | Kunti's secret son by the Sun, born with armour and earrings and raised by a charioteer; Duryodhana made him king of Anga.
+Adhiratha |  | mortals | The charioteer of Champa who found Karna in a basket on the Ganga and raised him as his son.
+Madri |  | mortals | Pandu's second queen, Shalya's sister, mother of the twins by the Ashvins, who followed Pandu into the fire.
+Shalya |  | mortals | King of Madra and Madri's brother, who took a bride-price for her and was thrown across the hall by Bhima at Draupadi's swayamvara.
+Yudhishthira |  | mortals | The eldest Pandava, son of Kunti and Dharma, who would not lie or refuse a challenge, and lost everything at dice.
+Bhima | Bhimasena, Vrikodara | mortals | The second Pandava, son of Kunti and the Wind and so Hanuman's brother, strongest and hungriest of men. His name, "the terrible", is also one of Shiva's names, and a demon's whom Shiva burned at Bhimashankar.
+Arjuna | Partha | mortals | The third Pandava, son of Kunti and Indra, the greatest archer in the world, Drona's favourite pupil and Krishna's dearest friend.
+Nakula |  | mortals | The fourth Pandava, Madri's son by the Ashvins, said to be the handsomest man in the world.
+Sahadeva |  | mortals | The fifth Pandava, Madri's son by the Ashvins, the wisest of the brothers, who vowed to kill Shakuni.
+Duryodhana |  | mortals | Eldest of Dhritarashtra's hundred sons, a portion of the dark age's spirit, who could not bear that his cousins should rule.
+Duhshasana |  | mortals | Duryodhana's next brother and shadow, who dragged Draupadi into the hall by her hair.
+Vikarna |  | mortals | One of Dhritarashtra's hundred sons, the only one who stood up in the hall and said that Draupadi was not won.
+Dushala |  | mortals | Dhritarashtra and Gandhari's only daughter, born from the hundred-and-first pot.
+Yuyutsu |  | mortals | Dhritarashtra's son by a palace maid, who warned the Pandavas of Duryodhana's poison.
+Kripa |  | mortals | The first teacher of the Kuru princes, found as a baby in a clump of reeds and named for Shantanu's pity; one of the seven who do not die.
+Kripi |  | mortals | Kripa's twin sister, found with him in the reeds; Drona's wife and Ashwatthama's mother.
+Drona | Dronacharya | mortals | A brahmin born in a pot, master of every weapon and teacher of the Kurus and Pandavas, who asked Ekalavya for his thumb.
+Ashwatthama |  | mortals | Drona and Kripi's son, who neighed like a horse at birth and once drank flour and water thinking it was milk; one of the seven who do not die.
+Drupada |  | mortals | King of Panchala, Drona's boyhood friend who spurned him; father of Shikhandi, Dhrishtadyumna and Draupadi.
+Dhrishtadyumna |  | mortals | Drupada's son, who rose from the sacrificial fire in armour to kill Drona, and was taught by Drona himself.
+Draupadi | Panchali, Yajnaseni, Krishnā | mortals | Drupada's daughter, born from fire and wife of the five Pandavas, who asked the hall a question that nobody there would answer.
+Shikhandi |  | mortals | Drupada's eldest child, Ambā born again, born a girl and brought up as a prince, destined to cause Bhishma's death.
+Ekalavya |  | mortals | A Nishada prince refused by Drona, who taught himself before a clay image of him and gave his right thumb as Drona's fee.
+Kanika |  | mortals | A minister of Hastinapura who taught the blind king the crooked wisdom of the jackal.
+Purochana |  | mortals | Duryodhana's man, who built the house of lac at Varanavata and burned in it.
+Pratikamin |  | mortals | The suta sent by Duryodhana to fetch Draupadi, who carried her question back to the hall.
+Abhimanyu |  | mortals | Arjuna and Subhadra's son, the Moon's son Varchas, lent to the earth for sixteen years.
+Babruvahana |  | mortals | Arjuna and Chitrangada's son, who stayed in Manipura to be its king.
+Iravan |  | mortals | Arjuna's son by the naga princess Ulupi.
+Janamejaya |  | mortals | Arjuna's great-grandson, at whose snake sacrifice the Mahabharata was first told aloud.
 
 ## asuras
 Taraka |  | asuras | The demon whose boon said only a son of Shiva could kill him; he sat on Indra's throne.
 Tarakaksha |  | asuras | Taraka's eldest son, lord of the golden city that flew in heaven.
 Kamalaksha |  | asuras | Taraka's son, lord of the silver city in the sky.
 Vidyunmali |  | asuras | Taraka's son, lord of the iron city on earth.
-Maya |  | asuras | The asura architect who built the three flying cities and later the Pandavas' wonderful hall.
+Maya |  | asuras | The asura architect who built the three flying cities, and who, saved by Arjuna from the burning Khandava forest, built the Pandavas' hall of illusions.
 Ravana | Dashagriva | asuras | The ten-headed king of Lanka who tried to lift Kailash and was pinned by Shiva's big toe.
 Vritra |  | asuras | The serpent who swallowed the waters of the world until Indra struck him with Dadhichi's bones.
 Bali |  | asuras | The generous king of the asuras, grandson of the devotee Prahlada.
@@ -290,6 +343,10 @@ Chanura |  | asuras | Kamsa's chief wrestler, killed by Krishna in the arena.
 Mushtika |  | asuras | Kamsa's wrestler, killed by Balarama.
 Panchajana |  | asuras | A demon of the sea living in a conch shell, from whom Krishna took his conch Panchajanya.
 Mura |  | asuras | A five-headed demon who guarded Naraka's fortress; Krishna is called Murari for killing him.
+Hidimba |  | asuras | A man-eating rakshasa of the forest who sent his sister to fetch the Pandavas for supper and was killed by Bhima.
+Hidimbi |  | asuras | Hidimba's sister, a rakshasi who chose Bhima at first sight and bore him Ghatotkacha; worshipped in Manali as Hidimba Devi.
+Ghatotkacha |  | asuras | Bhima and Hidimbi's son, bald as a pot and grown up on the day he was born, who promised to come whenever he was called.
+Baka |  | asuras | A rakshasa near Ekachakra who took a cartload of rice, two buffaloes and a person every week, until Bhima ate his dinner and broke his back.
 
 ## beings
 Nandi |  | beings | Shiva's bull and gatekeeper, the image of patient devotion, who cursed Ravana.
@@ -332,6 +389,11 @@ Kuvalayapida |  | beings | Kamsa's maddened elephant at the gate of the arena.
 Nalakuvara |  | beings | A son of Kubera, cursed by Narada to stand as an arjuna tree until the child Krishna freed him.
 Manigriva |  | beings | Nalakuvara's brother, freed with him from the twin trees.
 Jambavati |  | beings | Jambavan's daughter, given to Krishna after their twenty-eight days' fight.
+Takshaka |  | beings | King of the serpents, whose forest home was Khandava, and who later killed King Parikshit.
+Ashvasena |  | beings | Takshaka's son, who escaped the burning of Khandava out of his dead mother's mouth and swore revenge on Arjuna.
+Aryaka |  | beings | An old naga of the kingdom under the river, Kunti's ancestor, who gave Bhima nectar with the strength of a thousand elephants.
+Ulupi |  | beings | A naga princess who drew Arjuna down into the Ganga at Gangadvara and married him; mother of Iravan.
+Tilottama |  | beings | An apsara made from a grain of every beautiful thing, for whom the asura brothers Sunda and Upasunda killed each other.
 
 ## frame
 Sauti | Ugrashravas | frame | The storyteller at the fire, son of a bard, who has heard the whole Mahabharata and tells the saga night by night.
@@ -347,3 +409,4 @@ The monkey in the tree | monkey in the tamarind tree | frame | A large, polite, 
 The old man by the fire | old man by the fire | frame | A huge, slow old man from the south with a white beard over his chest and arms, who comes on a friend's behalf, eats a whole honeycomb and corrects the story.
 The older widow | older widow | frame | One of the two widows in white at the fire, who almost never speaks, but explains the gopi and the bee, and at dawn on the eighth night says, "He came."
 The thief in the kitchen | thief in the kitchen | frame | Someone small who empties the cook's butter, curd and milk all through the eighth night, always putting the lid back, and is never seen.
+The old man with the bow | old man with the bow | frame | A very old man with a warrior's scars and a brahmin's thread, his bow wrapped in a black deerskin, who sat at the back on the ninth night and left a reed on the stone.
