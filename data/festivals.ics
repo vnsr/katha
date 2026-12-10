@@ -240,6 +240,28 @@ DESCRIPTION:The night of Krishna's Rasa dance\; Lakshmi asks "who is awake?
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:radhashtami-2027-09-08@katha
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+SUMMARY:Radhashtami
+DESCRIPTION:Radha's birthday\, fifteen days after Krishna's. Fasting\, noon
+  worship and celebrations at Barsana. Barsana\; some calendars keep 7 Sept
+ ember.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:govardhan-puja-2027-10-30@katha
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20271030
+DTEND;VALUE=DATE:20271031
+SUMMARY:Govardhan Puja
+DESCRIPTION:Krishna lifts Govardhan to shelter Vraja from Indra's storm. A 
+ mountain of food\, the Annakut\, often of fifty-six dishes\; the walk roun
+ d Govardhan. The day after Lakshmi Puja.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:diwali-2027-10-27@katha
 DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20271027

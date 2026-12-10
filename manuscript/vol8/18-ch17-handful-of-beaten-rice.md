@@ -11,7 +11,7 @@ There was a man, said Sauti, a brahmin, who lived a long way from Dwarka. He was
 
 He was a good man. Quiet, and wise, and gentle, and content. He wanted nothing for himself. He lived on whatever came to his door, and if nothing came, he went without, and did not complain. His clothes were rags. His body was thin. His hut had a leaking roof. And he had a wife, who was as thin as he was, and who went hungry with him, without complaining either.
 
-The old book does not tell us his name. But you have met him before tonight. He was the boy at Sandipani's school. The one who held Krishna's hand all night in the storm.
+The old book does not tell us his name. But you have met him before tonight. He was the boy at Sandipani's school. The one who held Krishna's hand all night in the storm. The storytellers call him **Sudama**.
 
 ## His wife
 

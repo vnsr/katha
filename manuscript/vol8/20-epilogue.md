@@ -21,7 +21,9 @@ And the cook stood up, stiffly, and stretched.
 
 The cook looked a little embarrassed.
 
-"When Sauti was telling about the scales," she said, "I went to the kitchen. You saw me. There wasn't any butter left. Not a scrap. He'd had it all." She did not say who *he* was, and nobody asked. "But there was a little cream, on top of this morning's milk, that I'd missed. Just a spoonful or two. So I sat down and churned it by hand, in a cup, with a spoon. And it made a little bit of butter. About this much." She held up her thumb and finger, not very far apart. "And I put it in a bowl. And I put the bowl on the step outside the kitchen door. Where a child could reach it."
+"When Sauti was telling about the scales," she said, "I went to the kitchen. You saw me. There wasn't any butter left. Not a scrap. He'd had it all." She did not say who *he* was, and nobody asked.
+
+"Our thief in the kitchen," said Shaunaka gently. "But there was a little cream, on top of this morning's milk, that I'd missed. Just a spoonful or two. So I sat down and churned it by hand, in a cup, with a spoon. And it made a little bit of butter. About this much." She held up her thumb and finger, not very far apart. "And I put it in a bowl. And I put the bowl on the step outside the kitchen door. Where a child could reach it."
 
 She looked at Sauti.
 

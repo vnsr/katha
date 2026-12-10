@@ -163,7 +163,7 @@ So they did. In the cowshed behind the house, among the cows chewing in the half
 
 ## The names
 
-"This one," said Garga, laying his hand on the head of Rohini's son, who was fair, and sturdy, and solemn, "will make everyone he meets happy. So he is **Rama**. He will be the strongest of the strong, so he is **Bala**. And because he will draw people together, and for another reason I won't tell you, he is **Sankarshana**."
+"This one," said Garga, laying his hand on the head of Rohini's son, who was fair, and sturdy, and solemn, "will make everyone he meets happy. So he is **Rama**. He will be the strongest of the strong, so people will call him Rama the strong: **Balarama**. And because he will draw people together, and for another reason I won't tell you, he is **Sankarshana**."
 
 And then he turned to Yashoda's son, who was lying on a heap of straw, waving his feet at a cow.
 

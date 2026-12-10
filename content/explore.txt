@@ -271,7 +271,7 @@ symbols: Flute, peacock feather, Sudarshana chakra, the conch Panchajanya, butte
 mantra: ॐ नमो भगवते वासुदेवाय · Om Namo Bhagavate Vasudevaya
 festivals: Janmashtami; Holi; Govardhan Puja; Gita Jayanti
 temples: Dwarkadhish (Dwarka, Gujarat); Ranchhodraiji (Dakor, Gujarat); Banke Bihari (Vrindavan); Shrinathji (Nathdwara); Guruvayur (Kerala); Udupi (Karnataka)
-stories: vol8 | The Flute and the Wheel; vol10 | The Song of God
+stories: v8c02 | Midnight in the prison; v8c04 | The universe in his mouth; v8c05 | Tied to a mortar; v8c07 | Dancing on Kaliya; v8c08 | The mountain umbrella; v8c09 | The flute; v8c10 | The end of Kamsa; v8c17 | Sudama's rice; vol10 | The Song of God
 fact: In Gujarat he is lovingly called Ranchhod, "the one who left the battlefield": he retreated from Jarasandha to protect his people and built Dwarka.
 
 === deity radha
@@ -288,7 +288,7 @@ symbols: Lotus, the flute's echo
 mantra: राधे राधे · Radhe Radhe (the greeting of Braj)
 festivals: Radhashtami; Holi (Lathmar Holi at Barsana)
 temples: Radha Rani temple, Barsana; Banke Bihari, Vrindavan
-stories: vol8 | The Flute
+stories: v8c09 | The flute and the footprints; v8i1 | The poets who sang her; v8c18 | Why she stayed in Vrindavan
 fact: Radha is not named in the Bhagavata Purana at all, yet Jayadeva's Gita Govinda (12th century) made her the heart of Krishna devotion. In Braj, people greet each other with her name.
 
 === deity indra
@@ -305,7 +305,7 @@ symbols: Vajra (thunderbolt), rainbow, Airavata
 mantra: ॐ इन्द्राय नमः · Om Indraya Namah
 festivals: Indra was once honoured at the end of the monsoon; Krishna replaced that with Govardhan Puja
 temples: Few; he is honoured within the Vedic fire ritual
-stories: v1c05 | The Parade of Ants; v1c09 | Bones of a Sage; v1c10 | The Garland in the Dust; v5c15 | Stealing Sagara's horse; vol8 | The Mountain Umbrella
+stories: v1c05 | The Parade of Ants; v1c09 | Bones of a Sage; v1c10 | The Garland in the Dust; v5c15 | Stealing Sagara's horse; v8c08 | The Mountain Umbrella
 fact: "Indra" is a title, not a name. Every age of Manu has a different Indra, as Volume 1's parade of ants reveals.
 
 === deity agni
@@ -441,7 +441,7 @@ symbols: The coil and the canopy
 mantra: ॐ अनन्ताय नमः · Om Anantaya Namah
 festivals: Anant Chaturdashi; Nag Panchami
 temples: Padmanabhaswamy (Thiruvananthapuram), where Vishnu reclines on him
-stories: v1c01 | The bed of Vishnu; v1c15 | Kadru's eldest son; v6c02 | Born as Lakshmana; vol8 | Born as Balarama
+stories: v1c01 | The bed of Vishnu; v1c15 | Kadru's eldest son; v6c02 | Born as Lakshmana; v8c01 | Born as Balarama
 fact: Shesha means "remainder": when the universe dissolves, he is what remains.
 
 === deity nandi
@@ -470,7 +470,7 @@ Narasimha | नरसिंह | Lion-man | Satya Yuga | Bursts from a pillar at
 Vamana | वामन | Dwarf brahmin | Treta Yuga | Asks King Bali for three steps of land and covers the universe | v5c11
 Parashurama | परशुराम | Warrior-sage with an axe | Treta Yuga | Humbles arrogant kings; still alive, tradition says, on Mahendra mountain | v5c12
 Rama | राम | Prince of Ayodhya | Treta Yuga | Defeats Ravana and rules as the ideal king | v6c01
-Krishna | कृष्ण | Cowherd, king and charioteer | End of Dvapara Yuga | Defeats Kamsa, guides the Pandavas, sings the Gita | vol8
+Krishna | कृष्ण | Cowherd, king and charioteer | End of Dvapara Yuga | Defeats Kamsa, guides the Pandavas, sings the Gita | v8c02
 Buddha | बुद्ध | The enlightened sage | Kali Yuga | Teaches compassion and the end of sacrifice; included in many but not all lists | roots-5
 Kalki | कल्कि | Rider on a white horse | End of Kali Yuga | Will end the age of darkness and begin a new Satya Yuga | vol10
 
@@ -527,7 +527,12 @@ Treta Yuga | The hundred and eighth lotus | Before his last battle, Rama wakes t
 Treta Yuga | The fall of Ravana | Kumbhakarna and Indrajit fall, and Brahma's arrow ends the king of Lanka. | v7c16
 Treta Yuga | Homecoming | Sita walks through fire, and Rama comes home to Ayodhya on a night of lamps. | v7c17
 Treta Yuga | Sita returns to the Earth | At Rama's horse sacrifice in the forest of Naimisha, the earth opens and takes Sita home. | v7c18
-Dvapara Yuga | Krishna | Born in a prison, raised in Vrindavan, king of Dwarka. | vol8
+Dvapara Yuga | The voice in the sky | At his cousin Devaki's wedding, Kamsa hears that her eighth child will kill him. | v8c01
+Dvapara Yuga | Krishna is born | Born at midnight in Kamsa's prison and carried across the flooded Yamuna to Gokul. | v8c02
+Dvapara Yuga | The mountain umbrella | Krishna lifts Govardhan and shelters Vraja from Indra's storm for seven days. | v8c08
+Dvapara Yuga | The end of Kamsa | Krishna kills Kamsa in the arena of Mathura and frees his parents. | v8c10
+Dvapara Yuga | A city in the sea | After seventeen sieges by Jarasandha, Krishna moves the Yadus to Dwarka. | v8c13
+Dvapara Yuga | The eclipse at Kurukshetra | Krishna meets Nanda, Yashoda and the gopis again after many years. | v8c18
 Dvapara Yuga | The Mahabharata | Bhishma's vow, the game of dice, the Gita and eighteen days at Kurukshetra. | vol9
 End of the Dvapara Yuga | The scribe | Ganesha breaks his tusk to keep writing the Mahabharata as Vyasa dictates. | v4c09
 An age of kings | The boy with the bell | Ayyappa, son of Shiva and Mohini, kills Mahishi and takes his seat at Sabarimala. | v4c13
@@ -592,8 +597,8 @@ Nageshwar | Jyotirlinga | Near Dwarka, Gujarat | Shiva | Shiva freed his devotee
 Rameswaram | Jyotirlinga · Char Dham | Ramanathapuram, Tamil Nadu | Shiva | Rama worshipped Shiva here; the temple has some of the longest corridors in India. | v2c16 | 9.288,79.317
 Grishneshwar | Jyotirlinga | Near Ellora, Maharashtra | Shiva | Shiva restored the son of his devotee Ghushma. | v2c16 | 20.025,75.17
 Badrinath | Char Dham | Chamoli, Uttarakhand | Vishnu as Badrinarayan | Where Nara and Narayana performed penance; Lakshmi shaded Vishnu as a badri tree. | vol10 | 30.744,79.493
-Dwarka | Char Dham | Devbhumi Dwarka, Gujarat | Krishna as Dwarkadhish | Krishna's city on the sea; the temple flag is changed several times a day. | vol8 | 22.238,68.968
-Puri | Char Dham | Odisha | Jagannath | Home of the Rath Yatra, when the deities ride huge chariots through the street. | vol8 | 19.805,85.818
+Dwarka | Char Dham | Devbhumi Dwarka, Gujarat | Krishna as Dwarkadhish | Krishna's city on the sea; the temple flag is changed several times a day. | v8c13 | 22.238,68.968
+Puri | Char Dham | Odisha | Jagannath | Home of the Rath Yatra, when the deities ride huge chariots through the street. | v8i2 | 19.805,85.818
 Ambaji | Shakti Peetha | Banaskantha, Gujarat | Amba Mata | Tradition says Sati's heart fell here; worshipped as a yantra, not an image. | v3c16 | 24.335,72.851
 Pavagadh | Devi temple | Panchmahal, Gujarat | Mahakali | A hilltop shrine within the Champaner-Pavagadh UNESCO World Heritage Site. | v3c16 | 22.462,73.512
 Kamakhya | Shakti Peetha | Guwahati, Assam | Kamakhya | A great centre of Tantric worship on Nilachal hill. | v3c15 | 26.166,91.705
@@ -609,7 +614,7 @@ Ujjain | Kumbh | Madhya Pradesh | Mahakal | One of the four places where drops o
 Nashik | Kumbh | Maharashtra | Godavari | Kumbh city on the Godavari; Panchavati of the Ramayana is here. | v1c14 | 20.008,73.792
 Tirumala Tirupati | Temple | Andhra Pradesh | Venkateswara | One of the most visited temples in the world; many pilgrims offer their hair. | v3c11 | 13.683,79.347
 Ayodhya | Sacred city | Uttar Pradesh | Rama | Birthplace of Rama, on the Sarayu river. | v6c01 | 26.799,82.204
-Mathura and Vrindavan | Sacred city | Uttar Pradesh | Krishna | Krishna's birthplace and the forest of his childhood. | vol8 | 27.53,77.68
+Mathura and Vrindavan | Sacred city | Uttar Pradesh | Krishna | Krishna's birthplace and the forest of his childhood. | v8c02 | 27.53,77.68
 Pushkar | Temple | Ajmer, Rajasthan | Brahma | Home of one of the very few Brahma temples, beside a sacred lake. | v1c04 | 26.488,74.552
 Kailash–Mansarovar | Sacred mountain | Tibet | Shiva | The abode of Shiva; pilgrims walk around the mountain, never climb it. | v2c11 | 31.067,81.312
 Pashupatinath | Temple | Kathmandu, Nepal | Shiva as Lord of Animals | Nepal's greatest Shiva temple, on the Bagmati river. | v2c01 | 27.71,85.349
@@ -617,7 +622,7 @@ Chidambaram | Temple | Tamil Nadu | Nataraja | Where Shiva performs his cosmic d
 Sabarimala | Temple | Pathanamthitta, Kerala | Ayyappa | A forest pilgrimage undertaken after a 41-day vow. | v4c13 | 9.435,77.081
 Palani | Temple | Tamil Nadu | Murugan | Where the young god settled after losing the race around the world. | v4c06 | 10.438,77.52
 Gokarna | Temple | Karnataka | Shiva (Mahabaleshwar) | Where Ganesha tricked Ravana into setting down the atmalinga. | v4c11 | 14.548,74.319
-Dakor | Temple | Kheda, Gujarat | Ranchhodraiji (Krishna) | A devotee's Krishna who, legend says, came from Dwarka to stay. | vol8 | 22.753,73.149
+Dakor | Temple | Kheda, Gujarat | Ranchhodraiji (Krishna) | A devotee's Krishna who, legend says, came from Dwarka to stay. | v8i2 | 22.753,73.149
 Girnar | Sacred mountain | Junagadh, Gujarat | Dattatreya and Amba | Thousands of steps lead past Jain and Hindu shrines to Dattatreya's peak. | v3c16 | 21.528,70.53
 Modhera | Temple | Mehsana, Gujarat | Surya | An 11th-century sun temple with a great stepped tank. | v1c15 | 23.583,72.133
 Konark | Temple | Odisha | Surya | The sun's chariot carved in stone, with twelve pairs of wheels. | v1c15 | 19.888,86.095
@@ -682,6 +687,25 @@ Dhalpur, Kullu | Festival ground | Kullu, Himachal Pradesh | Rama as Raghunath |
 Lava Temple, Lahore Fort | Temple | Lahore, Pakistan | Lava | A small, empty temple to Lava inside the fort, linked with the legend that Lava founded Lahore. | v7c18 | 31.588,74.310
 Phra Prang Sam Yot | Temple ruins | Lopburi, Thailand | Hanuman | Khmer temple ruins full of monkeys, where Lopburi lays out its yearly feast for them. | v7i1 | 14.802,100.614
 Naimisharanya | Sacred forest | Nimsar, Sitapur, Uttar Pradesh | Vishnu · Lalita | On the Gomati, where Sauti told his stories to Shaunaka's sages and where Valmiki places Rama's horse sacrifice; pilgrims bathe in the Chakra Tirtha, where Brahma's wheel is said to have come to rest. | v1p0 | 27.3486,80.4864
+Heliodorus Pillar | Monument | Besnagar, Vidisha, Madhya Pradesh | Vāsudeva | A stone column set up around 113 BCE by a Greek ambassador who called himself a devotee of Vāsudeva; locals worship it as Khamba Baba. | v8c01 | 23.554,77.796
+Gokul | Sacred village | Mathura district, Uttar Pradesh | Krishna as a baby | Across the Yamuna from Mathura, where Nanda and Yashoda brought up Krishna and Balarama. | v8c03 | 27.440,77.721
+Govardhan | Sacred hill | Mathura district, Uttar Pradesh | Krishna as Giridhari | The low ridge Krishna held up for seven days; pilgrims walk the 21 km path round it, some lying down full length at every step. | v8c08 | 27.497,77.465
+Nidhivan | Sacred grove | Vrindavan, Uttar Pradesh | Radha and Krishna | A walled grove of twisted tulsi trees, locked at night, where devotees believe Krishna still dances the Rasa. | v8c09 | 27.582,77.697
+Barsana | Sacred town | Mathura district, Uttar Pradesh | Radha | Radha's hill town, with the Radha Rani temple, famous for its Holi played with sticks. | v8c09 | 27.649,77.379
+Raskhan's Samadhi | Tomb | Between Mahaban and Gokul, Uttar Pradesh | Krishna | The tomb of the Muslim poet who wished to be born a cowherd of Gokul; restored in 2023. | v8i1 | 27.437,77.737
+Tulsi Ghat | Ghat | Varanasi, Uttar Pradesh | Krishna as Kaliya's tamer | Where a boy dressed as Krishna leaps from a kadamba branch into the Ganga each Kartik for Nag Nathaiya. | v8c07 | 25.290,83.006
+Vishram Ghat | Ghat | Mathura, Uttar Pradesh | Krishna | "The ghat of rest", where Krishna is said to have rested after killing Kamsa; the Braj pilgrimage starts and ends here. | v8c10 | 27.504,77.686
+Sandipani Ashram | Ashram | Ujjain, Madhya Pradesh | Krishna, Balarama, Sudama | Shown as the school where Krishna learned sixty-four arts, with the Ankpat and the Gomti Kund. | v8c11 | 23.201,75.774
+Machkund | Sacred lake | Dholpur, Rajasthan | Muchukunda | A lake ringed with temples, named after the king who slept in the cave; a fair is held every Bhadrapada. | v8c12 | 26.680,77.865
+Banke Bihari Temple | Temple | Vrindavan, Uttar Pradesh | Krishna as Banke Bihari | The image Swami Haridas found in Nidhivan; the curtain is drawn every few minutes. | v8i2 | 27.581,77.700
+Nathdwara | Temple town | Rajsamand, Rajasthan | Shrinathji | Krishna holding up Govardhan, brought from Braj in 1672 and cared for as a seven-year-old, eight times a day. | v8i2 | 24.938,73.823
+Udupi Sri Krishna Matha | Temple | Udupi, Karnataka | Krishna with the churning rod | Founded by Madhvacharya; devotees look at the child through Kanaka's window. | v8i2 | 13.341,74.753
+Pandharpur | Temple town | Solapur, Maharashtra | Vithoba | Krishna standing on a brick, waiting for Pundalik; the end of the Warkaris' great walk. | v8i2 | 17.667,75.333
+Guruvayur | Temple | Thrissur, Kerala | Guruvayurappan | An image said to be rescued from drowning Dwarka; famous for Thulabharam and Kuchela's day. | v8i2 | 10.595,76.039
+Madhavpur Ghed | Festival ground | Porbandar district, Gujarat | Krishna and Rukmini | Where local tradition places their wedding; a fair is held from Ram Navami. | v8c14 | 21.257,69.957
+Jambavan's Cave | Cave | Ranavav, near Porbandar, Gujarat | Krishna, Jambavan | Shown as the cave where Krishna fought Jambavan for twenty-eight days. | v8c15 | 21.693,69.748
+Sudama Mandir | Temple | Porbandar, Gujarat | Sudama | One of the very few temples to a devotee rather than a god, built 1902–07 in the town called Sudamapuri. | v8c17 | 21.640,69.607
+Brahma Sarovar | Sacred tank | Kurukshetra, Haryana | Krishna | The great tank where crowds bathe during eclipses of the sun, as Krishna is said to have done. | v8c18 | 29.960,76.830
 
 ## festivals
 # name | hindu month | approx | months | deity | story | how | ref
@@ -692,17 +716,19 @@ Holi | Phalguna full moon | March | 3 | Vishnu, Krishna | Holika burns while Pra
 Ram Navami | Chaitra, bright 9th | March–April | 3,4 | Rama | Rama's birth at noon in Ayodhya. | Ramayana readings, processions; ends Chaitra Navratri. | v6c01
 Hanuman Jayanti | Chaitra full moon (varies by region) | March–April | 3,4 | Hanuman | The birth of the son of the wind. | Hanuman Chalisa recitations, sindoor offerings, processions. | v7c01
 Akshaya Tritiya | Vaishakha, bright 3rd | April–May | 4,5 | Vishnu, Lakshmi | Parashurama's birthday; tradition says Ganesha began writing the Mahabharata. | An auspicious day for new beginnings and buying gold. | v5c12
-Rath Yatra | Ashadha, bright 2nd | June–July | 6,7 | Jagannath | Krishna, Balarama and Subhadra ride to their aunt's house. | Huge chariots pulled through Puri, and through Ahmedabad. | vol8
+Rath Yatra | Ashadha, bright 2nd | June–July | 6,7 | Jagannath | Krishna, Balarama and Subhadra ride to their aunt's house. | Huge chariots pulled through Puri, and through Ahmedabad. | v8i2
 Guru Purnima | Ashadha full moon | July | 7 | Vyasa | The birthday of Vyasa, who arranged the Vedas and composed the Mahabharata. | Honouring teachers and gurus. | vol9
 Shravan Mondays | Shravan | July–August | 7,8 | Shiva | Shiva's throat burned with poison; devotees cool him with water. | Fasts, Kanwar pilgrims carrying Ganga water to Shiva temples. | v1c12
 Nag Panchami | Shravan 5th (bright half in most regions) | July–August | 7,8 | The Nagas | Kadru's serpent children, and Shesha who holds up the world. | Milk and flowers offered to snake images and anthills. | v1c15
 Raksha Bandhan | Shravan full moon | August | 8 | Krishna, Lakshmi | Draupadi tore her sari to bind Krishna's bleeding finger; he promised to protect her. | Sisters tie rakhi threads on brothers' wrists. | vol9
-Janmashtami | Shravan or Bhadrapada, dark 8th | August–September | 8,9 | Krishna | Krishna born at midnight in Kamsa's prison. | Fasting until midnight, cradles, dahi handi human pyramids. | vol8
+Janmashtami | Shravan or Bhadrapada, dark 8th | August–September | 8,9 | Krishna | Krishna born at midnight in Kamsa's prison. | Fasting until midnight, cradles, dahi handi human pyramids. | v8c02
 Ganesh Chaturthi | Bhadrapada, bright 4th | August–September | 8,9 | Ganesha | Ganesha's birthday; the night the moon laughed at him. | Ten days of worship, then immersion of the murti. | v4c07
 Onam | Chingam (Malayalam solar month) | August–September | 8,9 | Mahabali, Vamana | The generous asura king Bali visits his people once a year. | Flower carpets (pookalam), boat races, a great vegetarian feast. | v5c11
 Navratri · Durga Puja · Garba | Ashvin, bright 1st–9th | September–October | 9,10 | Durga, Amba | Nine nights of the Goddess's battle against Mahishasura. | Garba and Dandiya in Gujarat, Durga Puja pandals in Bengal, Golu dolls in the South. | v3c04
 Dussehra · Vijayadashami | Ashvin, bright 10th | September–October | 9,10 | Rama, Durga | Rama defeats Ravana; Durga defeats Mahishasura. | Ravana effigies burned after Ramlila plays; weapons and tools honoured. | v3i1
-Sharad Purnima | Ashvin full moon | October | 10 | Lakshmi, Krishna | The night of Krishna's Rasa dance; Lakshmi asks "who is awake?" | Rice pudding left in the moonlight; night vigils. | vol8
+Sharad Purnima | Ashvin full moon | October | 10 | Lakshmi, Krishna | The night of Krishna's Rasa dance; Lakshmi asks "who is awake?" | Rice pudding left in the moonlight; night vigils. | v8c09
+Radhashtami | Bhadrapada, bright 8th | August–September | 8,9 | Radha | Radha's birthday, fifteen days after Krishna's. | Fasting, noon worship and celebrations at Barsana. | v8c09
+Govardhan Puja | Kartik, bright 1st | October–November | 10,11 | Krishna | Krishna lifts Govardhan to shelter Vraja from Indra's storm. | A mountain of food, the Annakut, often of fifty-six dishes; the walk round Govardhan. | v8c08
 Diwali | Ashvin or Kartik new moon | October–November | 10,11 | Lakshmi, Rama, Krishna | Dhanvantari rises from the ocean; Rama returns home; Krishna defeats Narakasura. | Five days of lamps, rangoli, sweets and new beginnings. | v3c11
 Chhath | Kartik, bright 6th | October–November | 10,11 | Surya, Chhathi Maiya | Thanks to the sun, as in the days of Karna and Draupadi. | Standing in rivers at sunset and sunrise, especially in Bihar. | v1c15
 Dev Deepawali | Kartik full moon | November | 11 | Shiva Tripurari | Shiva destroys the three flying cities. | The ghats of Varanasi lit with countless lamps. | v2c13
@@ -936,6 +962,57 @@ Agnipariksha | अग्निपरीक्षा | The "ordeal by fire".
 Deepavali | दीपावली | "A row of lamps": Diwali.
 Ram Rajya | रामराज्य | "The rule of Rama", an ideal, just kingdom.
 Bhumija | भूमिजा | "Born of the Earth", a name of Sita.
+Gopa | गोप | A cowherd man, "protector of cows"; a cowherd woman is a gopi.
+Vraja | व्रज | A cattle camp, and so the cowherds' country round Mathura, now called Braj.
+Dvapara | द्वापर | The third of the four ages, "the age of two".
+Akashavani | आकाशवाणी | "A voice from the sky"; also the name of India's public radio.
+Sankarshana | सङ्कर्षण | "Drawn out", Balarama's first name.
+Nandotsava | नन्दोत्सव | "Nanda's festival", celebrated the day after Janmashtami.
+Kanhaiya | कन्हैया | A loving Braj form of Krishna's name, like Kanha.
+Shrivatsa | श्रीवत्स | The curl of golden hair on Vishnu's chest.
+Godhuli | गोधूलि | "Cow-dust", the hour at dusk when the cows come home; a lucky hour for weddings.
+Agaru | अगरु | Aloewood, a dark fragrant wood burned like incense.
+Nazar | नज़र | The evil eye, kept off a baby with a dot of kajal.
+Makhan | माखन | Fresh white butter; a makhan chor is a butter thief.
+Gopala | गोपाल | "Protector of cows", Krishna as the cowherd boy.
+Damodara | दामोदर | "Rope round the tummy", the name of Krishna tied to the mortar.
+Ulukhala | उलूखल | A wooden mortar for husking rice.
+Vatsa | वत्स | A calf; a vatsapala is a calf-herd.
+Gopashtami | गोपाष्टमी | The festival of cows, on the bright eighth of Kartik.
+Kadamba | कदम्ब | A tree with round golden flowers, loved by Krishna.
+Hrada | ह्रद | A deep pool in a river, like Kaliya's.
+Govinda | गोविन्द | "Lord of the cows", the name Indra and Surabhi gave Krishna.
+Giridhari | गिरिधारी | "The one who holds up the mountain".
+Annakuta | अन्नकूट | "A mountain of food", offered on Govardhan Puja.
+Chhappan bhog | छप्पन भोग | "Fifty-six offerings", for the meals Krishna missed holding up Govardhan.
+Rasa | रास | The circle dance of Krishna and the gopis; Raas in Gujarat.
+Venu | वेणु | The bamboo flute, also murali, now usually bansuri.
+Viraha | विरह | The pain of being apart from the one you love.
+Keshava | केशव | The killer of the horse demon Keshi, or "the one with beautiful hair".
+Gurukula | गुरुकुल | "The teacher's family", studying by living in the teacher's house.
+Panchajanya | पाञ्चजन्य | Krishna's conch, taken from the sea demon Panchajana.
+Bhramara | भ्रमर | A bumblebee; the Bhramara Gita is the gopis' song to the bee.
+Akshauhini | अक्षौहिणी | The largest unit of an ancient army: 21,870 chariots and as many elephants, 65,610 horses and 109,350 foot soldiers.
+Yavana | यवन | At first a Greek, an "Ionian"; later any foreigner from the west.
+Ranchhod | रणछोड़ | "The one who left the battlefield", a proud Gujarati name for Krishna.
+Dwarkadhish | द्वारकाधीश | "The lord of Dwarka".
+Sudharma | सुधर्मा | The assembly hall of the gods, which Indra gave to Dwarka.
+Vitthala | विठ्ठल | "The one who stands on a brick", Vithoba of Pandharpur.
+Warkari | वारकरी | A pilgrim who walks to Pandharpur.
+Tulabhara | तुलाभार | Offering one's own weight in gifts on a pair of scales.
+Syamantaka | स्यमन्तक | The jewel of the Sun that made gold every day.
+Mani | मणि | A jewel or gem.
+Murari | मुरारि | "The enemy of Mura", a name of Krishna.
+Parijata | पारिजात | The tree of heaven; on earth, the night-flowering jasmine.
+Naraka Chaturdashi | नरक चतुर्दशी | "Naraka's fourteenth", the day before Diwali.
+Prithuka | पृथुक | Flattened rice, also poha or aval, Sudama's gift.
+Kuchela | कुचेल | "The one in rags", Sudama's name in the south.
+Grahana | ग्रहण | An eclipse, literally "seizing".
+Samantapanchaka | समन्तपञ्चक | "The five lakes", Parashurama's lakes at Kurukshetra.
+Shadgarbha | षड्गर्भ | Devaki's six lost sons.
+Sankirtan | सङ्कीर्तन | Singing God's names together, often in the streets.
+Pada | पद | A short devotional song.
+Margazhi | மார்கழி | The Tamil month of December and January, the month of Andal's vow.
 
 ## seeds
 # title | text | ref
@@ -958,7 +1035,7 @@ The thirty-three gods | Asked how many gods there are, Yajnavalkya counted down:
 Hanuman's jaw | As a baby, Hanuman mistook the rising sun for a ripe mango and leapt to eat it. Indra's thunderbolt struck his jaw (hanu), and that is how he got his name. | v7c01
 The squirrel's stripes | While monkeys hauled boulders for the bridge to Lanka, a small squirrel rolled in sand and shook it into the gaps. Rama stroked its back in thanks, and squirrels have carried his three stripes ever since. | v7c12
 Berries tasted first | Old Shabari waited years for Rama. When he came, she tasted each berry before offering it, to make sure only the sweet ones reached him. He ate every one. | v6c16
-A handful of rice | Sudama, too poor to bring a gift, carried a bundle of beaten rice to his friend King Krishna. Krishna ate it with tears in his eyes, and Sudama went home to find his hut turned into a palace. | vol8
+A handful of rice | Sudama, too poor to bring a gift, carried a bundle of beaten rice to his friend King Krishna. Krishna ate it with tears in his eyes, and Sudama went home to find his hut turned into a palace. | v8c17
 The thumb | Ekalavya learned archery by practising before a clay image of Drona. When Drona demanded his right thumb as payment, he cut it off without a word. | vol9
 The pole star | A five-year-old named Dhruva, hurt by his stepmother, went to the forest to find God. His stillness shook the heavens, and he became the fixed star the whole sky turns around. | v5c08
 Three steps | A tiny brahmin asked King Bali for land he could cover in three steps, then grew until two steps covered heaven and earth. Bali offered his own head for the third. | v5c11
@@ -1022,6 +1099,17 @@ Even Ravana | Rama vowed to protect anyone who came to him even once saying "I a
 Is Hanuman alive? | On the night the whole army fell, old Jambavan asked only one question, because if Hanuman lived, they all lived. | v7c15
 Hatred ends with death | When Ravana fell, Rama asked Vibhishana to give his brother a king's funeral: enmity ends at death. | v7c16
 As long as the story is told | Offered heaven, Hanuman asked only to stay on earth for as long as Rama's story is told, and to be there listening. | v7c18
+Smaller | Devaki asked the newborn God to hide his four arms and be an ordinary baby, so that she could hold him. He did. | v8c02
+Let her forget | Yashoda saw the universe in her son's mouth, and he let her forget, so that she could go on being his mother. | v8c04
+Two fingers short | Every rope was two fingers short until Krishna saw how tired his mother was. One finger is our effort, the other his grace. | v8c05
+A year of sons | For a year Krishna was every boy in Vrindavan, and every mother loved her son more than ever before. | v8c06
+Room under the mountain | When Indra sent the rain of the end of the world, Krishna held up Govardhan, and there was room for everyone. | v8c08
+Each one was right | In the Rasa, every gopi thought Krishna was beside her alone. Each one was right. | v8c09
+Talking to a bee | A gopi scolded a bumblebee as if it were Krishna's messenger: you talk to anything that might have come from where he is. | v8c11
+The god who ran | Krishna ran from Kalayavana to keep his people safe, and Gujarat proudly calls him Ranchhod. | v8c12
+She wrote her own letter | Promised to a man she did not want, Rukmini chose her husband, wrote to him and planned her own escape. | v8c14
+A tulsi leaf | All the gold in Dwarka could not outweigh Krishna; Rukmini's single tulsi leaf, given with love, did. | v8c16
+Six sons | Devaki lost six babies to Kamsa; long afterwards Krishna brought them back, and she held them at last. | v8c18
 
 === tree kashyapa
 title: The Family of Creation

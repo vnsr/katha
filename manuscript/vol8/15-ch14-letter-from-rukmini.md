@@ -87,7 +87,7 @@ Krishna listened to the letter. And then he took the old brahmin's hand.
 
 "I can't sleep at night," he said, "for thinking of her. I know about her brother, and his plan. I'll go. I'll bring her out of the middle of those kings the way fire is brought out of wood, when you rub two sticks together."
 
-He called his charioteer, **Daruka**, and his fastest horses, and his chariot, and that same night he set off for Vidarbha, with the old brahmin sitting beside him. They drove all night. In the morning they were in Kundina.
+He called his charioteer, and his fastest horses, and his chariot, and that same night he set off for Vidarbha, with the old brahmin sitting beside him. They drove all night. In the morning they were in Kundina.
 
 Balarama heard where his brother had gone, and alone, and why. And he knew Rukmi, and Shishupala, and Jarasandha. So he gathered the whole army of the Yadus, and followed.
 
@@ -131,7 +131,7 @@ And there he was.
 
 His chariot was standing at the edge of the crowd. He was in it, in yellow, with his garland, looking at her.
 
-She walked towards it. And he leaned down, in front of all the kings, and lifted her up into his chariot, as easily as a lion takes his share from the middle of a pack of jackals. And Daruka cracked his whip, and the horses leaped forward, and they were gone, down the road to the west, with the dust rising behind them.
+She walked towards it. And he leaned down, in front of all the kings, and lifted her up into his chariot, as easily as a lion takes his share from the middle of a pack of jackals. And the charioteer cracked his whip, and the horses leaped forward, and they were gone, down the road to the west, with the dust rising behind them.
 
 The kings came to their senses, and screamed with rage, and ran for their chariots.
 
