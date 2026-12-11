@@ -139,7 +139,7 @@ Round the fire at Naimisha, the young bride was crying. The old sage's wife was 
 
 "She came too late," said the younger widow, hard and low. "Thirty years too late."
 
-And the older widow, who almost never spoke, who had spoken on the eighth night only to say *He came*, lifted her head, and said:
+And the older widow, who almost never spoke, who at dawn on the eighth night had said only *He came*, lifted her head, and said:
 
 "She came."
 
