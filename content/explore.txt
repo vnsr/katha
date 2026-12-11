@@ -33,7 +33,7 @@ symbols: Shankha (conch), Sudarshana chakra (discus), Kaumodaki gada (mace), Pad
 mantra: ॐ नमो नारायणाय · Om Namo Narayanaya
 festivals: Vaikuntha Ekadashi; Janmashtami; Ram Navami; Rath Yatra
 temples: Tirumala Venkateswara (Andhra Pradesh); Badrinath (Uttarakhand); Jagannath, Puri (Odisha); Padmanabhaswamy (Kerala); Angkor Wat (Cambodia)
-stories: v1c01 | Asleep on the cosmic ocean; v1c11 | The tortoise under the mountain; v1c14 | Mohini; v1c17 | The fish who towed the ark; v5c03 | The Boar Who Lifted the World; v5c07 | Neither Man Nor Beast; v5c09 | The Elephant and the Crocodile; v5c11 | Three Steps
+stories: v1c01 | Asleep on the cosmic ocean; v1c11 | The tortoise under the mountain; v1c14 | Mohini; v1c17 | The fish who towed the ark; v5c03 | The Boar Who Lifted the World; v5c07 | Neither Man Nor Beast; v5c09 | The Elephant and the Crocodile; v5c11 | Three Steps; v10c15 | The thousand names
 fact: "Vishnu" may come from vish, to pervade: the one who is everywhere. In the Rig Veda he measures the universe in three strides.
 
 === deity shiva
@@ -50,7 +50,7 @@ symbols: Trishula (trident), damaru (drum), linga, rudraksha beads, crescent moo
 mantra: ॐ नमः शिवाय · Om Namah Shivaya
 festivals: Maha Shivaratri; Mondays of Shravan; Kartik Purnima
 temples: Kashi Vishwanath (Varanasi); Somnath (Gujarat); Kedarnath (Uttarakhand); Chidambaram Nataraja (Tamil Nadu); Pashupatinath (Kathmandu)
-stories: v1c03 | Born weeping from Brahma's anger; v1c04 | The Pillar Without End; v1c06 | The moon on his head; v1c12 | The Blue Throat; v2c01 | The Outsider; v2c06 | The Dance of Grief; v2c11 | Half Woman, Half Man; v2c12 | The dance at Chidambaram; v2c14 | The Boy Who Defeated Death; v5c16 | Catching the Ganga in his hair
+stories: v1c03 | Born weeping from Brahma's anger; v1c04 | The Pillar Without End; v1c06 | The moon on his head; v1c12 | The Blue Throat; v2c01 | The Outsider; v2c06 | The Dance of Grief; v2c11 | Half Woman, Half Man; v2c12 | The dance at Chidambaram; v2c14 | The Boy Who Defeated Death; v5c16 | Catching the Ganga in his hair; v10c01 | The hunter on the mountain; v10c14 | The guardian at the gate
 fact: Shiva means "auspicious". He is the only god who keeps the poison of the universe in his throat, neither swallowing it nor spitting it out.
 
 === deity saraswati
@@ -169,7 +169,7 @@ symbols: Purna kumbha (full pot), lotus
 mantra: ॐ नमो गङ्गायै · Om Namo Gangayai
 festivals: Ganga Dussehra; Kumbh Mela; the evening Ganga Aarti at Varanasi and Haridwar
 temples: Gangotri (Uttarakhand); Har ki Pauri (Haridwar); the ghats of Varanasi
-stories: v5c16 | The River from the Sky; v9c01 | The River Wife
+stories: v5c16 | The River from the Sky; v9c01 | The River Wife; v10c09 | Water from the earth for Bhishma; v10c16 | The night the dead came home
 fact: Ganga fell from heaven with such force that only Shiva's hair could break her fall.
 
 === deity ganesha
@@ -254,7 +254,7 @@ symbols: Gada (mace), the Dronagiri mountain, sindoor (vermilion)
 mantra: ॐ हं हनुमते नमः · Om Ham Hanumate Namah
 festivals: Hanuman Jayanti; Tuesdays and Saturdays
 temples: Sankat Mochan (Varanasi); Hanuman Garhi (Ayodhya); Salangpur Hanuman (Gujarat); Jakhu (Shimla)
-stories: v7c01 | The monkey who swallowed the sun; v7c06 | Remember who you are; v7c09 | Under the ashoka tree; v7c10 | Lanka burns; v7c15 | Carrying a mountain; v7i2 | Five faces; vol10 | The Old Monkey on the Path
+stories: v7c01 | The monkey who swallowed the sun; v7c06 | Remember who you are; v7c09 | Under the ashoka tree; v7c10 | Lanka burns; v7c15 | Carrying a mountain; v7i2 | Five faces; v10c02 | The Old Monkey on the Path; v10c13 | Down from the banner
 fact: Hanu means jaw. As a baby he leapt to eat the sun, and Indra's thunderbolt struck his jaw, which gave him his name.
 
 === deity krishna
@@ -271,7 +271,7 @@ symbols: Flute, peacock feather, Sudarshana chakra, the conch Panchajanya, butte
 mantra: ॐ नमो भगवते वासुदेवाय · Om Namo Bhagavate Vasudevaya
 festivals: Janmashtami; Holi; Govardhan Puja; Gita Jayanti
 temples: Dwarkadhish (Dwarka, Gujarat); Ranchhodraiji (Dakor, Gujarat); Banke Bihari (Vrindavan); Shrinathji (Nathdwara); Guruvayur (Kerala); Udupi (Karnataka)
-stories: v8c02 | Midnight in the prison; v8c04 | The universe in his mouth; v8c05 | Tied to a mortar; v8c07 | Dancing on Kaliya; v8c08 | The mountain umbrella; v8c09 | The flute; v8c10 | The end of Kamsa; v8c17 | Sudama's rice; v9c15 | The first honour; v9c18 | One leaf; vol10 | The Song of God
+stories: v8c02 | Midnight in the prison; v8c04 | The universe in his mouth; v8c05 | Tied to a mortar; v8c07 | Dancing on Kaliya; v8c08 | The mountain umbrella; v8c09 | The flute; v8c10 | The end of Kamsa; v8c17 | Sudama's rice; v9c15 | The first honour; v9c18 | One leaf; v10c06 | The shape of God in the hall; v10c08 | The Song of God; v10c11 | Groom in the middle of a battle; v10c17 | The arrow in the heel
 fact: In Gujarat he is lovingly called Ranchhod, "the one who left the battlefield": he retreated from Jarasandha to protect his people and built Dwarka.
 
 === deity radha
@@ -305,7 +305,7 @@ symbols: Vajra (thunderbolt), rainbow, Airavata
 mantra: ॐ इन्द्राय नमः · Om Indraya Namah
 festivals: Indra was once honoured at the end of the monsoon; Krishna replaced that with Govardhan Puja
 temples: Few; he is honoured within the Vedic fire ritual
-stories: v1c05 | The Parade of Ants; v1c09 | Bones of a Sage; v1c10 | The Garland in the Dust; v5c15 | Stealing Sagara's horse; v8c08 | The Mountain Umbrella; v9c06 | Arjuna's father; v9c14 | The burning forest
+stories: v1c05 | The Parade of Ants; v1c09 | Bones of a Sage; v1c10 | The Garland in the Dust; v5c15 | Stealing Sagara's horse; v8c08 | The Mountain Umbrella; v9c06 | Arjuna's father; v9c14 | The burning forest; v10c01 | Arjuna in heaven; v10c07 | The beggar at the river; v10c18 | The chariot at the end of the road
 fact: "Indra" is a title, not a name. Every age of Manu has a different Indra, as Volume 1's parade of ants reveals.
 
 === deity agni
@@ -322,7 +322,7 @@ symbols: Flame, ladle, fire altar
 mantra: ॐ अग्नये स्वाहा · Om Agnaye Svaha
 festivals: Every homa and havan; Lohri and Holi bonfires
 temples: Agni is present wherever there is a sacred fire
-stories: v1c03 | First among the creations; v4c01 | Six Mothers for One Child; v9c12 | Draupadi rises from the fire; v9c14 | The god with indigestion
+stories: v1c03 | First among the creations; v4c01 | Six Mothers for One Child; v9c12 | Draupadi rises from the fire; v9c14 | The god with indigestion; v10c18 | Gandiva goes back to the sea
 fact: The very first word of the Rig Veda is Agni: "Agnim ile purohitam", I praise Agni, the priest.
 
 === deity surya
@@ -339,7 +339,7 @@ symbols: Lotus, chariot, wheel
 mantra: ॐ सूर्याय नमः · Om Suryaya Namah (and the Gayatri mantra)
 festivals: Makar Sankranti; Chhath; Ratha Saptami
 temples: Konark (Odisha); Modhera (Gujarat); Martand (Kashmir)
-stories: v1c15 | Aruna, the dawn; v7c02 | Hanuman's teacher; v9c05 | Karna's father; v9c18 | The copper pot
+stories: v1c15 | Aruna, the dawn; v7c02 | Hanuman's teacher; v9c05 | Karna's father; v9c18 | The copper pot; v10c07 | A warning in a dream; v10c12 | Karna goes into the sun
 fact: Surya's charioteer Aruna is the colour of dawn. Why he has no legs is told in Volume 1, Chapter 15.
 
 === deity chandra
@@ -390,7 +390,7 @@ symbols: Pasha (noose), danda (staff)
 mantra: ॐ यमाय नमः · Om Yamaya Namah
 festivals: Yama Dwitiya (Bhai Dooj); a lamp for Yama on Dhanteras night
 temples: Dharmeshwar shrine in the Chaurasi temples of Bharmour (Himachal Pradesh), one of very few for Yama
-stories: v2c14 | The Boy Who Defeated Death; v9c04 | Born as Vidura; vol10 | Savitri and Satyavan; roots-3 | Nachiketa meets Yama (Learn session)
+stories: v2c14 | The Boy Who Defeated Death; v9c04 | Born as Vidura; v10c03 | The yaksha at the lake; v10c04 | Savitri and Satyavan; v10c18 | The dog at the gate of heaven; roots-3 | Nachiketa meets Yama (Learn session)
 fact: According to the Rig Veda, Yama was the first mortal to die, and so he found the path for everyone after him.
 
 === deity narada
@@ -407,7 +407,7 @@ symbols: Veena, cymbals
 mantra: नारायण नारायण · Narayana, Narayana
 festivals: Narada Jayanti
 temples: Narada is honoured in Vishnu temples
-stories: v1c03 | Born from Brahma, cursed to wander; v1c06 | His trick on Daksha's sons; v5c05 | Teaching Prahlada in the womb; v5c08 | Sending Dhruva to the forest
+stories: v1c03 | Born from Brahma, cursed to wander; v1c06 | His trick on Daksha's sons; v5c05 | Teaching Prahlada in the womb; v5c08 | Sending Dhruva to the forest; v10c04 | Savitri's warning; v10c14 | Between the weapons
 fact: Narada's gossip starts half the stories in the Puranas, and his wisdom ends the other half. He also gave Valmiki the story of Rama.
 
 === deity garuda
@@ -441,7 +441,7 @@ symbols: The coil and the canopy
 mantra: ॐ अनन्ताय नमः · Om Anantaya Namah
 festivals: Anant Chaturdashi; Nag Panchami
 temples: Padmanabhaswamy (Thiruvananthapuram), where Vishnu reclines on him
-stories: v1c01 | The bed of Vishnu; v1c15 | Kadru's eldest son; v6c02 | Born as Lakshmana; v8c01 | Born as Balarama
+stories: v1c01 | The bed of Vishnu; v1c15 | Kadru's eldest son; v6c02 | Born as Lakshmana; v8c01 | Born as Balarama; v10c17 | The white serpent goes home
 fact: Shesha means "remainder": when the universe dissolves, he is what remains.
 
 === deity nandi
@@ -472,7 +472,7 @@ Parashurama | परशुराम | Warrior-sage with an axe | Treta Yuga | Hu
 Rama | राम | Prince of Ayodhya | Treta Yuga | Defeats Ravana and rules as the ideal king | v6c01
 Krishna | कृष्ण | Cowherd, king and charioteer | End of Dvapara Yuga | Defeats Kamsa, guides the Pandavas, sings the Gita | v8c02
 Buddha | बुद्ध | The enlightened sage | Kali Yuga | Teaches compassion and the end of sacrifice; included in many but not all lists | roots-5
-Kalki | कल्कि | Rider on a white horse | End of Kali Yuga | Will end the age of darkness and begin a new Satya Yuga | vol10
+Kalki | कल्कि | Rider on a white horse | End of Kali Yuga | Will end the age of darkness and begin a new Satya Yuga | v10e0
 
 ## mythic
 # when | title | text | ref
@@ -541,11 +541,23 @@ Dvapara Yuga | The house of lac | The Pandavas escape a burning palace through a
 Dvapara Yuga | Draupadi's swayamvara | Arjuna, disguised as a brahmin, wins Draupadi, who marries all five brothers. | v9c12
 Dvapara Yuga | The game of dice | Yudhishthira loses everything, and Draupadi is dragged into the hall. | v9c16
 Dvapara Yuga | The exile | The Pandavas leave for twelve years in the forest and a thirteenth in disguise. | v9c18
-Dvapara Yuga | Kurukshetra | The Gita, and eighteen days of war. | vol10
+Dvapara Yuga | Arjuna and the hunter | Arjuna fights Shiva disguised as a Kirata and wins the Pashupata weapon. | v10c01
+Dvapara Yuga | The yaksha's questions | At a lake in the forest Yudhishthira answers the questions of Dharma. | v10c03
+Dvapara Yuga | The year in disguise | The Pandavas hide at King Virata's court for the thirteenth year. | v10c05
+Dvapara Yuga | Five villages | Krishna's embassy fails; Duryodhana will not give a needle's point of land. | v10c06
+Dvapara Yuga | The Bhagavad Gita | Krishna teaches Arjuna between the armies on the first morning of the war. | v10c08
+Dvapara Yuga | Bhishma falls | On the tenth day Bhishma falls onto a bed of arrows. | v10c09
+Dvapara Yuga | Abhimanyu | Arjuna's son dies inside the wheel formation on the thirteenth day. | v10c10
+Dvapara Yuga | Karna's wheel | Karna's chariot wheel sinks, and Arjuna kills him on the seventeenth day. | v10c12
+Dvapara Yuga | The night raid | Ashwatthama kills the sleeping camp and is cursed to wander for three thousand years. | v10c14
+Dvapara Yuga | Parikshit is born | Krishna brings Abhimanyu's stillborn son to life. | v10c15
+Dvapara Yuga | The night the dead came home | Vyasa calls the dead of Kurukshetra out of the Ganga for one night. | v10c16
 End of the Dvapara Yuga | The scribe | Ganesha breaks his tusk to keep writing the Mahabharata as Vyasa dictates. | v4c09
 An age of kings | The boy with the bell | Ayyappa, son of Shiva and Mohini, kills Mahishi and takes his seat at Sabarimala. | v4c13
-Kali Yuga begins | Krishna leaves the world | By traditional reckoning, Kali Yuga begins in 3102 BCE. | vol10
-End of Kali Yuga | Kalki | A rider on a white horse will begin a new age. | vol10
+Kali Yuga begins | Krishna leaves the world | By traditional reckoning, Kali Yuga begins in 3102 BCE. | v10c17
+Kali Yuga | The road to heaven | Yudhishthira refuses to enter heaven without his dog. | v10c18
+Kali Yuga | Parikshit and the spirit of kali | The first king of the new age spares the age itself, and gives it five places to live. | v10e0
+End of Kali Yuga | Kalki | A rider on a white horse will begin a new age. | v10e0
 
 ## history
 # year | title | text
@@ -561,6 +573,7 @@ c. 200 BCE–400 CE | Sutras and law books | The Yoga Sutras, the Brahma Sutras 
 c. 320–550 CE | The Gupta age | Puranas are compiled; stone temples begin; Kalidasa writes.
 6th century | Elephanta and Badami | Great cave temples are carved for Shiva and Vishnu.
 6th–9th century | Alvars and Nayanars | Tamil poet-saints begin the bhakti movement.
+7th century | Mahabalipuram | Pallava sculptors carve the great seaside relief of Arjuna's (or Bhagiratha's) penance.
 8th century | Adi Shankara | The great teacher of Advaita Vedanta travels India and founds monasteries.
 c. 760 CE | Kailasa temple, Ellora | An entire temple is carved downward out of a single cliff.
 1010 CE | Brihadeeswarar, Thanjavur | Rajaraja Chola completes one of the grandest temples of South India.
@@ -577,6 +590,7 @@ Early 12th century | Angkor Wat | King Suryavarman II builds the largest religio
 1834 | Indenture begins | Indian labourers start arriving in Mauritius; the diaspora begins.
 1875 | Arya Samaj | Dayananda Saraswati calls Hindus "back to the Vedas".
 1893 | Chicago and Ganeshotsav | Vivekananda speaks in Chicago; Tilak turns Ganesh Chaturthi into a public festival in Pune.
+1923 | Gita Press | Founded in Gorakhpur; by 2019 it had printed about 141 million copies of the Gita.
 1950 | Constitution of India | Article 17 abolishes untouchability.
 1951 | Somnath rebuilt | The temple is rebuilt and consecrated on the shore of Prabhas Patan.
 1966 | ISKCON | The Hare Krishna movement is founded in New York.
@@ -604,7 +618,7 @@ Vaidyanath | Jyotirlinga | Deoghar, Jharkhand | Shiva the Physician | Linked to 
 Nageshwar | Jyotirlinga | Near Dwarka, Gujarat | Shiva | Shiva freed his devotee Supriya from the demon Daruka. | v2c16 | 22.336,69.087
 Rameswaram | Jyotirlinga · Char Dham | Ramanathapuram, Tamil Nadu | Shiva | Rama worshipped Shiva here; the temple has some of the longest corridors in India. | v2c16 | 9.288,79.317
 Grishneshwar | Jyotirlinga | Near Ellora, Maharashtra | Shiva | Shiva restored the son of his devotee Ghushma. | v2c16 | 20.025,75.17
-Badrinath | Char Dham | Chamoli, Uttarakhand | Vishnu as Badrinarayan | Where Nara and Narayana performed penance; Lakshmi shaded Vishnu as a badri tree. | vol10 | 30.744,79.493
+Badrinath | Char Dham | Chamoli, Uttarakhand | Vishnu as Badrinarayan | Where Nara and Narayana performed penance; Lakshmi shaded Vishnu as a badri tree. Hanuman Chatti, on the road below, is where Bhima met Hanuman. | v10c02 | 30.744,79.493
 Dwarka | Char Dham | Devbhumi Dwarka, Gujarat | Krishna as Dwarkadhish | Krishna's city on the sea; the temple flag is changed several times a day. | v8c13 | 22.238,68.968
 Puri | Char Dham | Odisha | Jagannath | Home of the Rath Yatra, when the deities ride huge chariots through the street. | v8i2 | 19.805,85.818
 Ambaji | Shakti Peetha | Banaskantha, Gujarat | Amba Mata | Tradition says Sati's heart fell here; worshipped as a yantra, not an image. | v3c16 | 24.335,72.851
@@ -728,10 +742,20 @@ Rajgir | Ancient city | Nalanda, Bihar | Jarasandha | Jarasandha's Girivraja, ri
 Peruviruthy Malanada | Temple | Poruvazhy, Kollam, Kerala | Duryodhana | An open hilltop shrine with no image; the Malakkuda festival comes in March. | v9i2 | 9.102,76.658
 Bhimbetka | World Heritage Site | Raisen, Madhya Pradesh | Bhima | "Bhima's seat": rock shelters with some of India's oldest paintings, found in 1957. | v9i2 | 22.938,77.613
 Sri Mariamman Temple, Singapore | Temple | South Bridge Road, Singapore | Draupadi Amman | Singapore's oldest Hindu temple, where devotees have walked on fire for Draupadi since 1840. | v9i2 | 1.283,103.845
+Mahabalipuram · Arjuna's Penance | World Heritage Site | Chengalpattu, Tamil Nadu | Shiva · Ganga | A 7th-century Pallava relief on two granite boulders, about 29 m by 13 m: Arjuna's penance or Bhagiratha's? A cat does penance too. | v10c01 | 12.618,80.199
+Viratnagar | Ancient city | Kotputli-Behror district, Rajasthan | The Pandavas | Bairat, capital of the old Matsya kingdom, where the Pandavas are said to have hidden; Bhim ki Doongri and Ashoka's edicts nearby. | v10c05 | 27.433,76.182
+Vidur Kuti | Ashram | Near Bijnor, Uttar Pradesh | Vidura | On the Ganga, where Vidura is said to have lived and Krishna to have eaten simple greens with him; a fair at Kartika Purnima. | v10c06 | 29.333,78.109
+Karnaprayag | Sacred confluence | Chamoli, Uttarakhand | Karna · Surya | Where the Pindar meets the Alaknanda; a temple of Karna, who is said to have prayed to the Sun here. | v10c07 | 30.270,79.250
+Jyotisar | Sacred tree | Kurukshetra, Haryana | Krishna | A banyan said to have grown from the tree under which the Gita was spoken; a centre of the Gita Mahotsav. | v10c08 | 29.961,76.771
+Koovagam | Temple village | Kallakurichi, Tamil Nadu | Aravan (Koothandavar) | Every Chithirai, transgender women marry Aravan, Arjuna's son Iravan, and mourn him the next day. | v10c09 | 11.836,79.342
+Khatu Shyam Temple | Temple · Fair | Khatu, Sikar district, Rajasthan | Barbarika as Khatu Shyam | Said to hold the head of Ghatotkacha's son Barbarika; "Haare ka Sahara", support of those who have lost. | v10c11 | 27.365,75.403
+Asirgarh Fort | Fort | Burhanpur, Madhya Pradesh | Shiva (Gupteshwar Mahadev) | A hill fort in the Satpuras whose small Shiva temple, people say, Ashwatthama visits before every dawn. | v10c14 | 21.471,76.294
+Bhalka Tirth | Temple | Veraval, Gir Somnath, Gujarat | Krishna | Where Jara's arrow is said to have struck Krishna under a pipal tree; Dehotsarg is nearby. | v10c17 | 20.912,70.384
+Satopanth Tal | Sacred lake | Above Mana, Chamoli, Uttarakhand | The Pandavas | A triangular glacier lake about 4,600 m up, on the trail from Mana and Bhim Pul that tradition calls the Pandavas' road to heaven. | v10c18 | 30.744,79.357
 
 ## festivals
 # name | hindu month | approx | months | deity | story | how | ref
-Makar Sankranti · Uttarayan · Pongal | Paush–Magh (solar) | Around 14 January | 1 | Surya | The sun begins its northward journey; Bhishma waited on his bed of arrows for this day to die. | Kites over Gujarat, til-gud sweets, Pongal rice boiling over in Tamil Nadu, bonfires for Lohri. | vol10
+Makar Sankranti · Uttarayan · Pongal | Paush–Magh (solar) | Around 14 January | 1 | Surya | The sun begins its northward journey; Bhishma waited on his bed of arrows for this day to die. | Kites over Gujarat, til-gud sweets, Pongal rice boiling over in Tamil Nadu, bonfires for Lohri. | v10c09
 Vasant Panchami | Magha, bright 5th | January–February | 1,2 | Saraswati | The goddess of learning is honoured as spring begins. | Yellow clothes, books and instruments placed before Saraswati; children write their first letters. | v3c12
 Maha Shivaratri | Magha or Phalguna, dark 14th | February–March | 2,3 | Shiva | The night the pillar of light appeared; also the night of Shiva and Parvati's wedding. | Fasting, night-long vigil, water and milk poured on the lingam. | v2e0
 Holi | Phalguna full moon | March | 3 | Vishnu, Krishna | Holika burns while Prahlada survives; Krishna colours Radha's face. | Bonfires the night before, then colours, water and sweets. | v5c06
@@ -754,7 +778,7 @@ Govardhan Puja | Kartik, bright 1st | October–November | 10,11 | Krishna | Kri
 Diwali | Ashvin or Kartik new moon | October–November | 10,11 | Lakshmi, Rama, Krishna | Dhanvantari rises from the ocean; Rama returns home; Krishna defeats Narakasura. | Five days of lamps, rangoli, sweets and new beginnings. | v3c11
 Chhath | Kartik, bright 6th | October–November | 10,11 | Surya, Chhathi Maiya | Thanks to the sun, as in the days of Karna and Draupadi. | Standing in rivers at sunset and sunrise, especially in Bihar. | v1c15
 Dev Deepawali | Kartik full moon | November | 11 | Shiva Tripurari | Shiva destroys the three flying cities. | The ghats of Varanasi lit with countless lamps. | v2c13
-Gita Jayanti | Margashirsha, bright 11th | November–December | 11,12 | Krishna | The day Krishna spoke the Bhagavad Gita to Arjuna. | Gita recitations; celebrations at Kurukshetra. | vol10
+Gita Jayanti | Margashirsha, bright 11th | November–December | 11,12 | Krishna | The day Krishna spoke the Bhagavad Gita to Arjuna. | Gita recitations; celebrations at Kurukshetra. | v10c08
 Vaikuntha Ekadashi | Margashirsha or Pausha, bright 11th | December–January | 12,1 | Vishnu | The gates of Vaikuntha are said to open. | Fasting, night vigil; devotees pass through the "northern gate" of Vishnu temples. | v5c01
 Karthigai Deepam | Karttika full moon (Tamil Karthigai) | November–December | 11,12 | Shiva and Parvati | The pillar of fire; Parvati becomes Shiva's left half at Arunachala. | A beacon on Arunachala hill and rows of clay lamps in every home. | v2c11
 Hartalika Teej | Bhadrapada bright 3rd | August–September | 8,9 | Parvati and Shiva | Parvati's penance to win Shiva. | Women fast, often without water, and worship Shiva and Parvati together. | v2c09
@@ -768,6 +792,11 @@ Narasimha Jayanti | Vaishakha, bright 14th | April–May | 4,5 | Narasimha | Vis
 Ganga Dussehra | Jyeshtha, bright 10th | May–June | 5,6 | Ganga | The Ganga comes down from heaven after Bhagiratha's penance, caught in Shiva's hair. | Bathing in the river, evening aarti and lamps floated on the water at Haridwar and Varanasi. | v5c16
 Vivah Panchami | Margashirsha, bright 5th | November–December | 11,12 | Rama · Sita | The wedding of Rama and Sita in Mithila. | Wedding processions and re-enactments in Janakpur and Ayodhya. | v6c05
 Sita Navami | Vaishakha, bright 9th | April–May | 4,5 | Sita | Sita is found in a furrow by King Janaka. | A fast and worship of Sita and Rama, especially at Sitamarhi and Janakpur. | v6c05
+Vat Savitri · Vat Purnima | Jyeshtha new moon or full moon | May–June | 5,6 | Savitri and Yama | Savitri followed Yama and won Satyavan back under a banyan tree. | Married women fast, tell the story and tie threads round banyan trees; on the new moon in the north, the full moon in Maharashtra, Gujarat and Goa. | v10c04
+Bhishma Ashtami | Magha, bright 8th | January–February | 1,2 | Bhishma | The day Bhishma chose to die on his bed of arrows after the sun turned north. | Tarpana, offerings of water, to Bhishma, who had no children to make them. | v10c09
+Koovagam festival | Chithirai (Tamil solar month) | April–May | 4,5 | Aravan (Koothandavar) | Aravan gave his life before the war and was married to Krishna as Mohini. | Transgender women marry Aravan at Koovagam and break their bangles as widows the next day. | v10c09
+Khatu Shyam Phalgun Mela | Phalguna, bright 6th–12th | February–March | 2,3 | Khatu Shyam (Barbarika) | Ghatotkacha's son Barbarika gave his head to Krishna and watched the whole war. | Millions walk to Khatu in Rajasthan carrying flags, chanting "Haare ka Sahara". | v10c11
+Pitru Paksha | Bhadrapada full moon to Ashvin new moon | September–October | 9,10 | The ancestors | A fortnight for the dead; a popular story says Karna was sent back to feed people. | Offerings of water, sesame and rice balls to the ancestors, often at Gaya. | v10c16
 
 ## glossary
 # term | devanagari | meaning
@@ -1084,6 +1113,63 @@ Amman | அம்மன் | "Mother", a Tamil village goddess; Draupadi Amman i
 Theemithi | தீமிதி | Fire-walking, in honour of Draupadi.
 Saubha | सौभ | Shalva's flying iron city.
 Shara | शर | A reed, and an arrow made from one.
+Kshama | क्षमा | Forgiveness and patience; also a name of the Earth, who bears everything.
+Vidya | विद्या | Knowledge; also a particular secret learning or prayer.
+Kirata | किरात | The hunting peoples of the Himalayan hills; Shiva came to Arjuna as one.
+Pashupata | पाशुपत | The weapon of Shiva as lord of all creatures, never to be used on a weaker foe.
+Saugandhika | सौगन्धिक | The golden, thousand-petalled lotus of Kubera's lake.
+Kadali | कदली | The banana or plantain tree.
+Prashna | प्रश्न | A question; the Yaksha Prashna is the yaksha's questions to Yudhishthira.
+Arani | अरणि | The two sticks rubbed together to light a sacred fire.
+Ajagara | अजगर | A python, literally "goat-swallower".
+Pativrata | पतिव्रता | A wife who keeps a vow of devotion to her husband.
+Vata | वट | The banyan tree, under which Satyavan woke.
+Hamsa | हंस | A swan or goose, the messenger of lovers.
+Sairandhri | सैरन्ध्री | A lady's maid who dresses her mistress's hair; Draupadi's disguise.
+Bahuka | बाहुक | "Short-armed", the name Nala took as a charioteer.
+Shami | शमी | A hardy desert tree that kept the Pandavas' weapons for a year.
+Brihannala | बृहन्नला | The name Arjuna took as a dance teacher.
+Ballava | बल्लव | A cook; Bhima's disguise.
+Vishvarupa | विश्वरूप | "The form that is everything": God shown as the whole universe.
+Prastha | प्रस्थ | A settlement; the source of -pat in Panipat and Sonipat.
+Kanina | कानीन | A son born to an unmarried girl, counted by old law as her future husband's.
+Ratha | रथ | A chariot, and a warrior who fights from one.
+Gita | गीता | A song; the Bhagavad Gita is "the song of the Blessed One".
+Kala | काल | Time, and death.
+Bhashya | भाष्य | A verse-by-verse commentary on a sacred text.
+Anasakti | अनासक्ति | Non-attachment: working without clinging to the result.
+Shara-shayya | शरशय्या | A bed of arrows.
+Iccha-mrityu | इच्छामृत्यु | The power to die only when one chooses; Bhishma's boon.
+Uttarayana | उत्तरायण | The half of the year when the sun moves north.
+Vyuha | व्यूह | A battle formation.
+Chakravyuha | चक्रव्यूह | The wheel formation that Abhimanyu broke into.
+Samshaptaka | संशप्तक | A warrior bound by an oath to conquer or die.
+Mrityu | मृत्यु | Death, and the weeping goddess of death in Vyasa's story.
+Ardha-satya | अर्धसत्य | A half-truth.
+Narayanastra | नारायणास्त्र | The weapon of Narayana, which strikes only those who resist it.
+Ratha-chakra | रथचक्र | A chariot wheel.
+Anjalika | अञ्जलिक | The arrow with which Arjuna killed Karna.
+Shapa | शाप | A curse.
+Gada-yuddha | गदायुद्ध | Fighting with the mace, with no blows below the navel.
+Uru | ऊरु | The thigh; Urubhanga is "the breaking of the thighs".
+Tirtha-yatra | तीर्थयात्रा | A pilgrimage to holy bathing places.
+Sauptika | सौप्तिक | "Of the sleepers": the book of the night raid.
+Brahmashira | ब्रह्मशिरस् | A weapon that can burn the world.
+Haridra | हरिद्रा | Turmeric, used for centuries to clean wounds.
+Dharma-yuddha | धर्मयुद्ध | A war fought by the rules.
+Kuta-yuddha | कूटयुद्ध | "Crooked war", fought by tricks.
+Raja-dharma | राजधर्म | The duties of a king.
+Sahasranama | सहस्रनाम | "A thousand names", as in the Vishnu Sahasranama.
+Saktu | सक्तु | Flour of roasted barley.
+Vanaprastha | वानप्रस्थ | The stage of life when the old go to the forest.
+Pitri | पितृ | The ancestors.
+Shraddha | श्राद्ध | Rites done with faith for the dead.
+Musala | मुसल | A pestle or club; the Mausala Parva is named after one.
+Eraka | एरका | The reed that grew from the powdered iron club and turned to iron.
+Mahaprasthana | महाप्रस्थान | "The great departure", the last journey.
+Svarga | स्वर्ग | Heaven, Indra's world.
+Shri | श्री | Fortune and beauty; the goddess Lakshmi.
+Vyasasana | व्यासासन | "Vyasa's seat": the teller's seat, from which the old stories are told.
 
 ## seeds
 # title | text | ref
@@ -1193,6 +1279,20 @@ Share it equally | A mother called from the kitchen without looking up: "Share i
 Four little birds | In a burning forest, four baby birds who could not fly sang to the fire, and the fire went round their tree. | v9c14
 She was not won | When nobody in the hall would answer Draupadi's question, a young prince called Vikarna stood up and said it: she was not won. | v9c17
 One leaf | Ten thousand hungry sages were fed when Krishna ate a single leaf left in an empty pot. | v9c18
+Something you cannot lift | An old monkey lay across a path and let the strongest man in the world fail to lift his tail. It was good for him. | v10c02
+Not a trader | Draupadi asked why anyone should do right; Yudhishthira said he did right because it was right, not for a reward. | v10p0
+The greatest wonder | Every day people see others die, and the rest live as if they never will. | v10c03
+The one with the shadow | Faced with five Nalas, Damayanti chose the one who blinked, sweated and cast a shadow. | v10c04
+Clothes for dolls | Arjuna put the whole Kuru army to sleep, and remembered to bring back silk for a little girl's dolls. | v10c05
+At the foot of the bed | Duryodhana sat at Krishna's head and Arjuna stood at his feet; Krishna woke and saw Arjuna first. | v10c06
+Still five | Karna promised his mother he would spare four of her sons, so that whatever happened she would still have five. | v10c07
+Do as you wish | At the end of the Gita, Krishna told Arjuna to think it over and then do as he wished. | v10c08
+A pillow of arrows | Bhishma turned away the silk pillows and asked his grandson for three arrows. | v10c09
+Half a lie | Yudhishthira said "Ashwatthama is dead" aloud and "the elephant" under his breath, and his chariot touched the ground. | v10c11
+Oil for the wound | The cook left warm oil and turmeric on a stone for a man nobody is allowed to speak to. | v10c14
+A handful of flour | A mongoose said the greatest sacrifice in the world was not as great as a poor family's gift of a handful of flour. | v10c15
+Not without the dog | A king refused heaven rather than leave behind a dog that had trusted him. | v10c18
+Rise | The storyteller's father did not rise when someone came to the fire. The storyteller always does. | v10e0
 
 === tree kashyapa
 title: The Family of Creation
@@ -1263,8 +1363,9 @@ ref: v9c04
       - Dhritarashtra (with Gandhari): Duryodhana, Duhshasana and the hundred Kauravas; daughter Dushala
       - Pandu (with Kunti and Madri): the five Pandavas
         - Yudhishthira (son of Dharma)
-        - Bhima (son of Vayu) → with Hidimbi: Ghatotkacha
-        - Arjuna (son of Indra) → with Subhadra: Abhimanyu → Parikshit → Janamejaya
+        - Bhima (son of Vayu) → with Hidimbi: Ghatotkacha → in later tradition, Barbarika
+        - Arjuna (son of Indra) → with Subhadra: Abhimanyu → with Uttarā: Parikshit → Janamejaya
         - Nakula and Sahadeva (sons of the Ashvins)
+        - with Draupadi: five sons, one by each brother, killed in the night raid
       - Vidura, the wise counsellor, son of a palace maid
 - Kunti's first son, by Surya: Karna, raised by a charioteer

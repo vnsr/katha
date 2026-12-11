@@ -471,4 +471,65 @@ DESCRIPTION:Sita is found in a furrow by King Janaka. A fast and worship of
  er Ram Navami.
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:vat-savitri-vat-purnima-2027-06-04@katha
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:Vat Savitri / Vat Purnima
+DESCRIPTION:Savitri followed Yama and won Satyavan back under a banyan tree
+ . Married women fast\, tell the story and tie threads round banyan trees\;
+  on the new moon in the north\, the full moon in Maharashtra\, Gujarat and
+  Goa. Vat Savitri on the new moon in the north\; Vat Purnima on the full m
+ oon in Maharashtra\, Gujarat and Goa.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vat-savitri-vat-purnima-2027-06-18@katha
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:Vat Savitri / Vat Purnima
+DESCRIPTION:Savitri followed Yama and won Satyavan back under a banyan tree
+ . Married women fast\, tell the story and tie threads round banyan trees\;
+  on the new moon in the north\, the full moon in Maharashtra\, Gujarat and
+  Goa. Vat Savitri on the new moon in the north\; Vat Purnima on the full m
+ oon in Maharashtra\, Gujarat and Goa.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bhishma-ashtami-2027-02-14@katha
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Bhishma Ashtami
+DESCRIPTION:The day Bhishma chose to die on his bed of arrows after the sun
+  turned north. Tarpana\, offerings of water\, to Bhishma\, who had no chil
+ dren to make them. Magha bright eighth.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:khatu-shyam-phalgun-mela-2027-03-18@katha
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:Khatu Shyam Phalgun Mela
+DESCRIPTION:Ghatotkacha's son Barbarika gave his head to Krishna and watche
+ d the whole war. Millions walk to Khatu in Rajasthan carrying flags\, chan
+ ting "Haare ka Sahara". Main day\, the bright eleventh of Phalguna (Amalak
+ i Ekadashi)\; the fair runs for several days around it.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pitru-paksha-2027-09-15@katha
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270930
+SUMMARY:Pitru Paksha
+DESCRIPTION:A fortnight for the dead\; a popular story says Karna was sent 
+ back to feed people. Offerings of water\, sesame and rice balls to the anc
+ estors\, often at Gaya. Main day: 29 September. Ends with Sarva Pitru Amav
+ asya.
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
