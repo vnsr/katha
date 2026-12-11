@@ -256,7 +256,8 @@ era: End of Dvapara Yuga, dawn of Kali Yuga
 motif: wheel
 c1: #6b4a12
 c2: #241805
-status: writing
+status: ready
+print_pages: 347
 tagline: On the first morning of the war, the greatest archer alive put down his bow. What his charioteer told him next became the Bhagavad Gita.
 synopsis: Twelve years in the forest bring the Pandavas face to face with Shiva as a hunter, with Hanuman as an old monkey blocking the path, with a python who was once king of heaven, and with a lake that kills anyone who drinks without answering. Peace is offered and refused. On the field of Kurukshetra Krishna sings the Gita, and then eighteen days unmake a generation. The saga ends with a broken arrow in Krishna's heel, the sea swallowing Dwarka, a dog walking beside a king to heaven, and the first morning of our own age.
 ch: 1 | The Hunter on the Mountain | Arjuna fights Shiva disguised as a Kirata, and earns a curse in heaven.

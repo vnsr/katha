@@ -9,9 +9,9 @@ Everything runs on the phone. There are no accounts, no tracking and no server. 
 
 | Area | Features |
 |---|---|
-| **Library** | The ten-volume *Sanatana Saga*, from creation to the dawn of Kali Yuga. Volume 1, *The Churning* (≈52,000 words, 276 pages in print) and Volume 2, *The Lord of Kailash* (≈45,000 words, 235 pages) are complete. Volumes 3–10 show their full chapter plans. |
+| **Library** | The complete ten-volume *Sanatana Saga*, from creation to the dawn of Kali Yuga: from *The Churning* to *Kurukshetra*, about 534,000 words and 2,767 pages in print. Every volume can also be made into a print PDF and an EPUB with `tools/make_book.py`. |
 | **Search** | One search box over everything: chapters (with the matching passage, opening the reader near it), characters, gods, places, festivals, glossary words, story seeds and sessions. Accents and common spellings are ignored, so *Siva*, *Shiva* and *Śiva* all match. |
-| **Who's who** | 89 characters (gods, goddesses, sages, mortals, asuras, creatures and the storytellers), each with a one-line description, other names, and every chapter they appear in, found automatically from the manuscripts. |
+| **Who's who** | 435 characters (gods, goddesses, sages, mortals, asuras, creatures and the storytellers), each with a one-line description, other names, and every chapter they appear in, found automatically from the manuscripts. |
 | **Pilgrim map** | An offline map of South Asia with every sacred place (pinch, drag, zoom, labels when zoomed in), filters by kind, a page for each place, and an "I have been here" tracker. Land shapes from Natural Earth (public domain), no political borders. |
 | **Festival calendar** | A "next festival" card on Home, an upcoming list with real dates from December 2026 to December 2027, and a calendar file (`data/festivals.ics`) that adds them all to the phone's calendar. |
 | **Share cards** | Turn a story seed, chapter, character, place or festival into a picture and share it through the phone's share sheet. |
@@ -20,7 +20,7 @@ Everything runs on the phone. There are no accounts, no tracking and no server. 
 | **Learn** | 19 interactive sessions in four tracks: **Roots** (Indus cities to the Bhakti saints), **Big Ideas** (dharma, karma, the self, one god or many, cyclic time), **The Divine Family** (Trimurti, reading a murti, the ten avatars), **Living Hinduism Today** (festivals, samskaras, temples and the Kumbh, the global Hindu family, modern voices). Step types: story cards, reveal, multiple choice, true/false, put-in-order, matching and private reflection prompts. |
 | **Daily cards** | Spaced-repetition flashcards for Sanskrit words, gods and avatars (Leitner boxes). |
 | **Quick quiz** | Seven mixed questions drawn from sessions, chapters and the reference data. |
-| **Explore** | 27 god and goddess profiles (recognition, vahana, consort, symbols, mantra, festivals, temples, links to the stories); the Dashavatara; mythic and historical timelines; 51 sacred places; 26 festivals; family trees; a 105-word glossary with Devanagari; 40 one-minute story seeds. |
+| **Explore** | 27 god and goddess profiles (recognition, vahana, consort, symbols, mantra, festivals, temples, links to the stories); the Dashavatara; mythic and historical timelines; 146 sacred places; 42 festivals; family trees; a 370-word glossary with Devanagari; 120 one-minute story seeds. |
 | **Progress** | XP and six levels (Jijnasu → Rishi), daily streak, a 12-week activity map, 16 badges, statistics, places visited, bookmarks and a reflection journal. |
 | **Backup** | Export and import progress as a JSON file (for example via iCloud Drive) to move to another phone. |
 
@@ -47,14 +47,14 @@ tools/build.py           turns content + manuscript into data/*.json and sw.js, 
 tools/make_map.mjs       draws the pilgrim map (run `npm install` in tools/ once; build.py calls it)
 tools/make_book.py       renders a volume as a print PDF (WeasyPrint) and EPUB (pandoc)
 tools/make_plan.py       writes SERIES_PLAN.md
-VERSION                  app version; bump it so phones fetch the update
+VERSION                  app version (the service worker adds a hash of the content, so phones fetch every update)
 ```
 
 ## Editing and adding content
 
 1. Edit the text files in `content/` or `manuscript/`. Chapter files use front matter (`id`, `kind`, `num`, `part`, `title`, `era`, `teaser`) and a small Markdown dialect: `:::roots`, `:::today`, `:::word`, `:::aside`, `:::remember` boxes, `* * *` scene breaks, and a `:::quiz` block (`?` question, `-` wrong option, `*` right option, `=` explanation).
 2. To publish a new volume: add `manuscript/volN/*.md` with ids `vNc01`, `vNc02`…, set `status: ready` for that volume in `content/series.txt`.
-3. Run `python3 tools/build.py` (it reports broken references, quiz questions without answers, unclosed boxes, characters who appear nowhere, bad festival dates and places missing from the map), bump `VERSION`, commit and push.
+3. Run `python3 tools/build.py` (it reports broken references, quiz questions without answers, unclosed boxes, characters who appear nowhere, bad festival dates and places missing from the map), then commit and push. Bump `VERSION` for a new release.
 4. New sacred place: add it to `content/explore.txt` with its `lat,lon`; with Node installed, the build redraws `data/map.json`. Each year, update `content/festival_dates.txt` from a published panchang.
 5. Optional: `python3 tools/make_book.py N books/ FONTDIR` for the PDF and EPUB of volume N.
 

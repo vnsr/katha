@@ -438,9 +438,16 @@ def main():
     assets = ['./', 'index.html', 'manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'icon-512.png',
               'data/series.json', 'data/learn.json', 'data/explore.json', 'data/map.json', 'data/festivals.ics'] + vol_files
     sw = open(os.path.join(ROOT, 'tools/sw.template.js'), encoding='utf-8').read()
-    sw = sw.replace('__VERSION__', VERSION).replace('__ASSETS__', json.dumps(assets))
+    # the cache name carries a hash of every cached file, so any change to the content reaches installed phones
+    import hashlib
+    digest = hashlib.sha256()
+    for a in assets:
+        if a != './':
+            digest.update(a.encode() + b'\0' + open(os.path.join(ROOT, a), 'rb').read())
+    build_id = digest.hexdigest()[:10]
+    sw = sw.replace('__VERSION__', f'{VERSION}-{build_id}').replace('__ASSETS__', json.dumps(assets))
     open(os.path.join(ROOT, 'sw.js'), 'w', encoding='utf-8').write(sw)
-    print(f'version {VERSION}; total manuscript words {total_words:,}')
+    print(f'version {VERSION} (cache {build_id}); total manuscript words {total_words:,}')
     if errors:
         print('\nPROBLEMS:'); [print(' -', e) for e in errors]; sys.exit(1)
     print('OK')
