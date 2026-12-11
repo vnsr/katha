@@ -256,24 +256,24 @@ era: End of Dvapara Yuga, dawn of Kali Yuga
 motif: wheel
 c1: #6b4a12
 c2: #241805
-status: planned
+status: writing
 tagline: On the first morning of the war, the greatest archer alive put down his bow. What his charioteer told him next became the Bhagavad Gita.
 synopsis: Twelve years in the forest bring the Pandavas face to face with Shiva as a hunter, with Hanuman as an old monkey blocking the path, with a python who was once king of heaven, and with a lake that kills anyone who drinks without answering. Peace is offered and refused. On the field of Kurukshetra Krishna sings the Gita, and then eighteen days unmake a generation. The saga ends with a broken arrow in Krishna's heel, the sea swallowing Dwarka, a dog walking beside a king to heaven, and the first morning of our own age.
-ch: 1 | The Hunter on the Mountain | Arjuna fights Shiva disguised as a Kirata.
+ch: 1 | The Hunter on the Mountain | Arjuna fights Shiva disguised as a Kirata, and earns a curse in heaven.
 ch: 2 | The Old Monkey on the Path | Bhima tries to lift Hanuman's tail.
 ch: 3 | The Python and the Lake | Nahusha's riddle and the Yaksha's questions.
-ch: 4 | Stories in the Forest | Savitri, Nala and Damayanti, told by Markandeya.
-ch: 5 | The Year in Disguise | A eunuch dance teacher, a cook and a queen's maid.
-ch: 6 | The Last Embassy | Krishna's peace mission and Karna's secret.
-ch: 7 | The Song of God | The Bhagavad Gita on the battlefield.
-ch: 8 | The Bed of Arrows | Bhishma falls but does not die.
-ch: 9 | The Wheel of Death | Abhimanyu enters the Chakravyuha.
-ch: 10 | Sunset | Jayadratha, Ghatotkacha and "Ashwatthama is dead".
-ch: 11 | The Chariot Wheel | Karna, Arjuna and the earth that held a wheel.
-ch: 12 | The Mace and the Thigh | Duryodhana's last stand.
-ch: 13 | The Night Raid | Ashwatthama's massacre and his endless curse.
-ch: 14 | A Mother's Curse | Gandhari, Krishna and Bhishma's last teachings.
-ch: 15 | The Arrow in the Heel | The fall of the Yadavas and the end of Krishna's life on earth.
-ch: 16 | The Road to Heaven | Five brothers, a wife and a dog.
-ch: 17 | The Age of Kali | Parikshit, the first day of Kali Yuga and the promise of Kalki.
-ch: 18 | Epilogue: The Storyteller Rises | The circle closes at Naimisha.
+ch: 4 | Stories in the Forest | Savitri and Yama, Nala and Damayanti.
+ch: 5 | The Year in Disguise | A dance teacher, a cook and a queen's maid.
+ch: 6 | Five Villages | Krishna's choice, Krishna's embassy, and a needle's point of land.
+ch: 7 | The Mother by the River | Karna's armour, Karna's secret, Karna's promise.
+ch: 8 | The Song of God | The Bhagavad Gita on the battlefield.
+ch: 9 | The Bed of Arrows | Bhishma falls but does not die.
+ch: 10 | The Wheel of Death | Abhimanyu enters the Chakravyuha.
+ch: 11 | Sunset | Jayadratha, Ghatotkacha and "Ashwatthama is dead".
+ch: 12 | The Chariot Wheel | Karna, Arjuna and the earth that held a wheel.
+ch: 13 | The Mace and the Thigh | Duryodhana's last stand.
+ch: 14 | The Night Raid | Ashwatthama's massacre and his endless curse.
+ch: 15 | A Mother's Curse | Gandhari, Krishna, and Bhishma's last teachings.
+ch: 16 | The Night the Dead Came Home | The old ones go to the forest, and the river gives back the dead for one night.
+ch: 17 | The Arrow in the Heel | The fall of the Yadavas and the end of Krishna's life on earth.
+ch: 18 | The Road to Heaven | Five brothers, a wife and a dog.
