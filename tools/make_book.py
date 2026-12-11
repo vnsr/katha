@@ -83,13 +83,34 @@ def quiz_html(qs):
 
 # ------------------------------------------------------------------ cover art (same motif as the app)
 def motif_svg(m, size=260):
-    churn = ('<path d="M50 16 L64 76 L36 76 Z" fill="none" stroke="#e9c46a" stroke-width="1.6"/>'
-             '<ellipse cx="50" cy="38" rx="20" ry="4.5" fill="none" stroke="#e9c46a" stroke-width="1.6"/>'
-             '<ellipse cx="50" cy="52" rx="23" ry="5" fill="none" stroke="#e9c46a" stroke-width="1.6"/>'
-             '<ellipse cx="50" cy="66" rx="26" ry="5.5" fill="none" stroke="#e9c46a" stroke-width="1.6"/>'
-             '<path d="M4 82q7.7-6 15.3 0t15.3 0 15.3 0 15.3 0 15.3 0 15.3 0M4 91q7.7-6 15.3 0t15.3 0 15.3 0 15.3 0 15.3 0 15.3 0" fill="none" stroke="#e9c46a" stroke-width="1.6"/>'
-             '<circle cx="50" cy="10" r="4" fill="#e9c46a"/>')
-    return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="{size}" height="{size}">{churn}</svg>'
+    """The volume's emblem, drawn as in the app (index.html, MOTIF), in gold."""
+    import math
+    f = lambda x: f'{x:.1f}'
+    M = {
+        'trident': '<path d="M50 8V92M30 14c0 22 9 30 20 30s20-8 20-30M30 14l-4 6m4-6 4 6M70 14l-4 6m4-6 4 6M50 8l-4 7m4-7 4 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M42 58h16l-16 14h16z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M14 30a14 14 0 1 0 14-16 11 11 0 1 1-14 16z" fill="currentColor"/>',
+        'lamp': '<path d="M22 62q28 30 56 0z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><path d="M50 22c10 14 10 26 0 34-10-8-10-20 0-34z" fill="currentColor"/><path d="M50 8v6M30 18l4 5M70 18l-4 5M20 36h6M74 36h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M30 86h40" stroke="currentColor" stroke-width="2"/>',
+        'om': '<circle cx="50" cy="50" r="38" fill="none" stroke="currentColor" stroke-width="1.6"/><text x="50" y="68" text-anchor="middle" font-size="50" fill="currentColor" font-family="Tiro Devanagari Sanskrit,Noto Serif Devanagari,serif">ॐ</text>',
+        'bow': '<path d="M34 10Q78 50 34 90" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M34 10V90" stroke="currentColor" stroke-width="1.2"/><path d="M14 50H88M88 50l-8-5M88 50l-8 5M14 50l-5-5M14 50l-5 5M20 50l-5-5M20 50l-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>',
+        'mace': '<circle cx="50" cy="30" r="17" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M50 13v34M36 22q14 8 28 0M36 38q14-8 28 0" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M50 47V88" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><circle cx="50" cy="6" r="3" fill="currentColor"/><path d="M42 70h16M42 78h16" stroke="currentColor" stroke-width="1.6"/>',
+        'dice': '<g transform="rotate(-14 36 46)"><rect x="18" y="28" width="34" height="34" rx="6" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="27" cy="37" r="2.8" fill="currentColor"/><circle cx="35" cy="45" r="2.8" fill="currentColor"/><circle cx="43" cy="53" r="2.8" fill="currentColor"/></g><g transform="rotate(12 64 60)"><rect x="47" y="43" width="34" height="34" rx="6" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="56" cy="52" r="2.8" fill="currentColor"/><circle cx="72" cy="52" r="2.8" fill="currentColor"/><circle cx="56" cy="68" r="2.8" fill="currentColor"/><circle cx="72" cy="68" r="2.8" fill="currentColor"/></g>',
+    }
+    M['churn'] = ('<path d="M50 16 L64 76 L36 76 Z" fill="none" stroke="currentColor" stroke-width="1.6"/>'
+                  '<ellipse cx="50" cy="38" rx="20" ry="4.5" fill="none" stroke="currentColor" stroke-width="1.6"/>'
+                  '<ellipse cx="50" cy="52" rx="23" ry="5" fill="none" stroke="currentColor" stroke-width="1.6"/>'
+                  '<ellipse cx="50" cy="66" rx="26" ry="5.5" fill="none" stroke="currentColor" stroke-width="1.6"/>'
+                  '<path d="M4 82q7.7-6 15.3 0t15.3 0 15.3 0 15.3 0 15.3 0 15.3 0M4 91q7.7-6 15.3 0t15.3 0 15.3 0 15.3 0 15.3 0 15.3 0" fill="none" stroke="currentColor" stroke-width="1.6"/>'
+                  '<circle cx="50" cy="10" r="4" fill="currentColor"/>')
+    p = lambda r, t: f'{f(50 + r * math.cos(t))} {f(50 + r * math.sin(t))}'
+    M['discus'] = ('<circle cx="50" cy="50" r="27" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="50" cy="50" r="7" fill="currentColor"/>'
+                   + ''.join(f'<path d="M50 50L{p(27, i * math.pi / 6)}" stroke="currentColor" stroke-width="1.6"/>' for i in range(12))
+                   + ''.join(f'<path d="M{p(29, i * math.pi / 12)}L{p(37, i * math.pi / 12 + math.pi / 24)}L{p(29, (i + 1) * math.pi / 12)}" fill="none" stroke="currentColor" stroke-width="1.6"/>' for i in range(24)))
+    M['flute'] = ('<path d="M14 74L84 42" stroke="currentColor" stroke-width="7" stroke-linecap="round"/>'
+                  + ''.join(f'<circle cx="{40 + i * 8}" cy="{62 - i * 3.65:.2f}" r="1.6" fill="#0b1320"/>' for i in range(5))
+                  + '<ellipse cx="64" cy="22" rx="9" ry="14" transform="rotate(25 64 22)" fill="none" stroke="currentColor" stroke-width="2"/><ellipse cx="64" cy="22" rx="4" ry="6.5" transform="rotate(25 64 22)" fill="currentColor"/><path d="M60 35Q55 50 50 58" fill="none" stroke="currentColor" stroke-width="1.6"/>')
+    M['wheel'] = ('<circle cx="50" cy="50" r="36" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="50" cy="50" r="30" fill="none" stroke="currentColor" stroke-width="1.4"/><circle cx="50" cy="50" r="8" fill="none" stroke="currentColor" stroke-width="2.4"/>'
+                  + ''.join(f'<path d="M{p(8, i * math.pi / 4)}L{p(30, i * math.pi / 4)}" stroke="currentColor" stroke-width="2"/>' for i in range(8)))
+    art = M.get(m, M['churn']).replace('currentColor', '#e9c46a')
+    return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="{size}" height="{size}">{art}</svg>'
 
 def cover_html(standalone=False):
     body = f'''<div class="cv">

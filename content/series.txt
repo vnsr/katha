@@ -14,7 +14,7 @@ motif: churn
 c1: #12355b
 c2: #071628
 status: ready
-print_pages: 276
+print_pages: 288
 tagline: Before the first dawn, a god slept on a serpent. Then the universe woke up hungry.
 synopsis: A lotus rises from a sleeping god and a creator opens his eyes with no idea who he is. Two demons are born from a god's ear. A pillar of fire with no top and no bottom humbles Brahma and Vishnu. The moon is cursed, the gods lose their luck, and the oldest family feud in the universe ends in the greatest group project ever attempted: churning an ocean of milk with a mountain and a serpent. Out come poison, a goddess, a doctor, a horse, a moon, a pot of immortality and a war. And at the end of the age, a tiny fish asks a king for protection and tows his ship through the flood that begins our own age.
 
@@ -26,7 +26,7 @@ motif: trident
 c1: #3a3f58
 c2: #15172a
 status: ready
-print_pages: 235
+print_pages: 248
 tagline: The gods built a world of rules. Then the outsider on the mountain married the daughter of the man who made them.
 synopsis: Who is the ash-smeared yogi the proper gods do not invite to dinner? Sati defies her father to marry him, and her father's sacrifice becomes a funeral pyre. Grief turns Shiva into a storm, and the pieces of Sati become India's holiest shrines. Then a mountain princess called Parvati sets out to win back the god who has forgotten how to love, even if it costs her everything. After the strangest wedding in creation come his many forms: half woman and half man, the dancer who humbles proud sages, the archer of the three flying cities, the god who kicks Death to save a boy, the Lord of Kashi and the twelve pillars of light. And all night, at the edge of the firelight, a silent stranger smeared with ash is listening.
 ch: 1 | The Outsider | The wild god of the Vedas, the howler at the edge of the sacrifice.
@@ -54,7 +54,7 @@ motif: lamp
 c1: #7a1c1c
 c2: #2e0a0a
 status: ready
-print_pages: 253
+print_pages: 266
 tagline: The gods had weapons. They did not have her.
 synopsis: When a buffalo demon who can be killed by no man and no god takes heaven, the fury of all the gods pours into one blazing form: Durga, riding a lion, ten arms, ten weapons. Nine nights of battle become Navratri. Then come Kali, who drinks a demon's blood before it can multiply, the ten Great Wisdoms, Lakshmi and Saraswati, Shakambhari who feeds a starving world from her own body, the warrior queen of Madurai, and Amba of the Arasur hills, whose lamp-lit Garba circles still turn every autumn.
 ch: 1 | The King, the Merchant and the Sage | A deposed king asks why he still loves those who betrayed him.
@@ -82,7 +82,7 @@ motif: om
 c1: #b5541c
 c2: #4a1d06
 status: ready
-print_pages: 223
+print_pages: 235
 tagline: One son was born of fire and six mothers. The other was made from turmeric by a lonely goddess.
 synopsis: The gods need a general, and only a son of Shiva can defeat the demon Taraka; Kartikeya is born to win that war. Meanwhile Parvati shapes a boy from turmeric paste to guard her door, and the son who will not let Shiva pass ends up with an elephant's head and the first place in every prayer. Races around the world, a cursed moon, a broken tusk that writes the Mahabharata, eight demons who are really eight vices, and the god who brought the festival onto the streets.
 ch: 1 | Six Mothers for One Child | Agni, Ganga, a reed forest and the Krittika stars.
@@ -110,7 +110,7 @@ motif: discus
 c1: #1f5f5b
 c2: #0a2321
 status: ready
-print_pages: 237
+print_pages: 248
 tagline: Two gatekeepers were cursed to be born as Vishnu's enemies. They chose to be born three times as his enemies rather than seven times as his friends.
 synopsis: Jaya and Vijaya's curse sets off a chain that runs through the whole saga. A boar dives to the bottom of the cosmic ocean, a lion-man bursts from a pillar at twilight, and a dwarf measures the universe in three steps. Prahlada, Dhruva, Gajendra and Ambarisha show what devotion can do. Then the line of the Sun: Harishchandra who would not lie, Trishanku hanging upside down in his private heaven, sixty thousand princes burned to ash, and Bhagiratha bringing the Ganga down from the sky. And far to the south, a ten-headed child is born.
 ch: 1 | The Cursed Gatekeepers | Jaya and Vijaya bar the door to the wrong visitors.
@@ -139,7 +139,7 @@ motif: bow
 c1: #2f5d2a
 c2: #0f230d
 status: ready
-print_pages: 249
+print_pages: 259
 tagline: A prince wakes up on his coronation day and walks into the forest instead, for fourteen years.
 synopsis: Dasharatha has everything but an heir; then he has four. Rama learns from Vishvamitra, frees a woman turned to stone and lifts a bow no king could string. A servant's whisper and two old promises turn the crowning into an exile, and Rama, Sita and Lakshmana walk into Dandaka forest. There they meet sages, demons, a lovestruck rakshasi, a golden deer and a vulture who gives his life. The book ends with the abduction, and with an old woman's berries.
 ch: 1 | The King Without an Heir | Dasharatha's sacrifice and the pot of sweet rice.
@@ -167,7 +167,7 @@ motif: mace
 c1: #b23a12
 c2: #3d1205
 status: ready
-print_pages: 292
+print_pages: 302
 tagline: As a baby he tried to eat the sun. As a hero he forgot his own strength, until an old bear reminded him.
 synopsis: Hanuman, son of Anjana and the wind god, grows up mischievous, cursed to forget his powers until the moment the world needs them. He meets Rama in the forest of Kishkindha and becomes the bridge between a broken prince and a monkey kingdom. Then the leap across the ocean, Sita under the ashoka tree, Lanka in flames, a floating bridge, a sleeping giant, a mountain carried through the night and a ten-headed king who will not give in. And after victory, the hardest chapter of all.
 ch: 1 | The Monkey Who Swallowed the Sun | Hanuman's birth and his breakfast in the sky.
@@ -197,7 +197,7 @@ motif: flute
 c1: #1b3a6b
 c2: #07152b
 status: ready
-print_pages: 316
+print_pages: 323
 tagline: He was born in a prison at midnight and carried across a flooded river in a basket. The tyrant never saw him coming.
 synopsis: A voice from the sky tells Kamsa that his sister's eighth child will kill him, so he locks her away and murders six babies. The eighth is smuggled to a village of cowherds, where he steals butter, swallows forest fires, dances on a serpent's hoods and lifts a mountain like an umbrella. His flute empties every house in Vrindavan. Then the chariot comes to take him to Mathura, and the boy of the forest becomes a king, a strategist and the friend who never forgot a poor classmate.
 ch: 1 | The Voice in the Sky | Kamsa hears his death foretold at his sister's wedding.
@@ -227,7 +227,7 @@ motif: dice
 c1: #5a2a6e
 c2: #1f0c27
 status: ready
-print_pages: 339
+print_pages: 344
 tagline: One terrible vow, one forgotten promise, one throw of the dice. That is how you start a war.
 synopsis: A king falls in love with a river, and his son gives up the throne and every hope of children so his father can marry again. That vow casts its shadow over three generations. Princesses are abducted, a sun-child is set adrift, a blind king and a pale king raise rival sons, a tribal archer gives his thumb, a house of lac burns and a princess with five husbands is dragged into a hall of men who say nothing. The dice decide everything.
 ch: 1 | The River Wife | Shantanu, Ganga and the seven drowned sons.

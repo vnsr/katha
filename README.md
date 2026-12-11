@@ -9,7 +9,7 @@ Everything runs on the phone. There are no accounts, no tracking and no server. 
 
 | Area | Features |
 |---|---|
-| **Library** | The complete ten-volume *Sanatana Saga*, from creation to the dawn of Kali Yuga: from *The Churning* to *Kurukshetra*, about 534,000 words and 2,767 pages in print. Every volume can also be made into a print PDF and an EPUB with `tools/make_book.py`. |
+| **Library** | The complete ten-volume *Sanatana Saga*, from creation to the dawn of Kali Yuga: from *The Churning* to *Kurukshetra*, about 534,000 words and 2,860 pages in print. Every volume can also be made into a print PDF and an EPUB with `tools/make_book.py`. |
 | **Search** | One search box over everything: chapters (with the matching passage, opening the reader near it), characters, gods, places, festivals, glossary words, story seeds and sessions. Accents and common spellings are ignored, so *Siva*, *Shiva* and *Śiva* all match. |
 | **Who's who** | 435 characters (gods, goddesses, sages, mortals, asuras, creatures and the storytellers), each with a one-line description, other names, and every chapter they appear in, found automatically from the manuscripts. |
 | **Pilgrim map** | An offline map of South Asia with every sacred place (pinch, drag, zoom, labels when zoomed in), filters by kind, a page for each place, and an "I have been here" tracker. Land shapes from Natural Earth (public domain), no political borders. |
